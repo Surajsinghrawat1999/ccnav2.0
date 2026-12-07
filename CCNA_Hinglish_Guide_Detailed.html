@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="hi-Latn"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CCNA Hinglish Guide – Zero Se Expert</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@400;600;700&display=swap">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f4f0e4;--card:#fffdf7;--tx:#2b3a2f;--mu:#6b7566;--ac:#2f7d5b;--ac2:#c9704a;--bd:#e3dcc6;--code:#23312a;--cf:#e6f2d9}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#131a16;--card:#1c2621;--tx:#e8efe6;--mu:#9fb0a3;--ac:#7fcf9f;--ac2:#e39a77;--bd:#2d3b33;--code:#0d1411;--cf:#d4ecd0}}
+:root[data-theme="dark"]{--bg:#131a16;--card:#1c2621;--tx:#e8efe6;--mu:#9fb0a3;--ac:#7fcf9f;--ac2:#e39a77;--bd:#2d3b33;--code:#0d1411;--cf:#d4ecd0}
+*{box-sizing:border-box}html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);background-image:radial-gradient(circle at 8% 0,rgba(168,198,134,.22),transparent 35%),radial-gradient(circle at 100% 45%,rgba(201,112,74,.1),transparent 40%);background-attachment:fixed;color:var(--tx);font:16px/1.75 Nunito,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:1px solid var(--bd);padding:10px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;box-shadow:0 2px 14px rgba(40,60,40,.08)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
+header b{color:var(--ac);font:700 18px Fraunces,Georgia,serif}header input{flex:1;min-width:140px;padding:8px 14px;border:1px solid var(--bd);border-radius:99px;background:var(--bg);color:var(--tx)}
+.wrap{display:flex;max-width:1200px;margin:0 auto}
+nav{width:270px;flex:none;position:sticky;top:60px;align-self:flex-start;max-height:calc(100vh - 70px);overflow:auto;padding:14px;font-size:14px}
+nav h4{margin:14px 0 4px;color:var(--mu);font-size:12px;text-transform:uppercase}
+nav a{display:block;padding:4px 10px;color:var(--tx);text-decoration:none;border-radius:99px;transition:.2s}nav a:hover{background:color-mix(in srgb,var(--ac) 15%,transparent);color:var(--ac);transform:translateX(3px)}
+nav a.dn2::after{content:" ✓";color:var(--ac)}
+main{flex:1;min-width:0;padding:16px}
+.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 88% 15%,rgba(255,232,170,.5),transparent 38%),linear-gradient(135deg,#2c6a51,#4f8f68 55%,#86ad6c);color:#fff;border-radius:22px;padding:30px 26px;margin-bottom:22px;box-shadow:0 12px 32px rgba(47,111,85,.28)}
+.hero h1{margin:0 0 6px;font:700 28px/1.25 Fraunces,Georgia,serif;text-shadow:0 1px 6px rgba(0,0,0,.25)}.hero p{margin:4px 0;text-shadow:0 1px 4px rgba(0,0,0,.25)}
+h2.mod{margin:44px 0 12px;font:700 22px/1.3 Fraunces,Georgia,serif;display:flex;align-items:center;gap:10px;padding:12px 18px;border-radius:16px;background:color-mix(in srgb,var(--mc,var(--ac2)) 16%,var(--card));border:1px solid color-mix(in srgb,var(--mc,var(--ac2)) 40%,transparent)}
+.card{background:var(--card);border:1px solid var(--bd);border-top:4px solid var(--mc,var(--ac2));border-radius:16px;padding:16px 20px;margin:14px 0;box-shadow:0 2px 8px rgba(40,60,40,.06)}
+.card h3{margin:0 0 8px;font:700 20px/1.3 Fraunces,Georgia,serif;color:var(--ac)}
+.card h4{margin:18px 0 4px;font:700 16px Nunito,sans-serif;color:var(--ac2)}
+.card ul,.card ol{margin:6px 0;padding-left:22px}.card li{margin:3px 0}
+.tip,.warn,.exam{padding:8px 14px;border-radius:10px;margin:12px 0;font-size:14.5px}
+.tip{background:rgba(201,112,74,.11);border-left:4px solid var(--ac2)}
+.warn{background:rgba(200,60,60,.1);border-left:4px solid #c83c3c}
+.exam{background:rgba(47,125,91,.12);border-left:4px solid var(--ac)}
+.tip::before{content:"💡 ";}.warn::before{content:"⚠️ Galti se bacho: ";font-weight:700}.exam::before{content:"🎯 Exam Point: ";font-weight:700}
+pre{background:var(--code);color:var(--cf);padding:12px;border-radius:8px;overflow-x:auto;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;margin:8px 0;white-space:pre}
+code{background:color-mix(in srgb,var(--ac) 14%,transparent);padding:1px 6px;border-radius:5px;font:13px ui-monospace,Menlo,Consolas,monospace}pre code{background:none;padding:0}
+.sc{overflow-x:auto}svg{max-width:100%;height:auto}svg text{fill:var(--tx);font:12px system-ui}
+.box{fill:var(--card);stroke:var(--ac);stroke-width:1.5}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid var(--bd);padding:5px 8px;text-align:left;vertical-align:top}th{background:var(--bg)}
+.tbl{overflow-x:auto;margin:8px 0}
+.lab summary,.qz summary{cursor:pointer;font-weight:700;color:var(--ac)}.lab{padding:12px 18px}
+.lvl{font-size:11px;background:var(--ac);color:#fff;border-radius:10px;padding:1px 8px;margin-left:6px}
+.qa{border:1px solid var(--bd);border-radius:10px;padding:8px 12px;margin:8px 0;background:var(--bg)}.qa summary{font-weight:600;color:var(--tx)}.qa div{margin-top:6px;color:var(--ac)}
+.hide{display:none}
+#bar{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:linear-gradient(90deg,var(--ac),var(--ac2));transition:width .4s}
+.pc{font-size:12px;color:var(--mu);white-space:nowrap}
+.leaf{position:absolute;font-size:34px;opacity:.55;animation:fl 6s ease-in-out infinite}.l1{right:24px;top:14px}.l2{right:84px;bottom:10px;animation-delay:-3s}
+@keyframes fl{50%{transform:translateY(-8px) rotate(12deg)}}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.chips span{background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.4);padding:3px 12px;border-radius:99px;font-size:13px}
+.card{animation:up .5s both}
+@keyframes up{from{opacity:0;transform:translateY(10px)}}
+.dn{display:block;margin-top:14px;padding:5px 14px;border-radius:99px;border:1px solid var(--ac);background:transparent;color:var(--ac);cursor:pointer;font:700 13px Nunito,system-ui}
+.ok .dn{background:var(--ac);color:var(--card)}.ok{border-top-color:var(--ac)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:800px){nav{display:none}}
+</style></head><body>
+<header><div id="bar"></div>🌿 <b>CCNA</b> Hinglish Guide<input id="q" placeholder="Topic search karo (OSPF, VLAN, NAT, subnetting...)"><span id="pc" class="pc"></span><button id="th" style="padding:7px 10px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--tx)">🌓</button></header>
+<div class="wrap"><nav id="nav"></nav><main>
+<div class="hero"><span class="leaf l1">🍃</span><span class="leaf l2">🌿</span><h1>🌱 CCNA 200-301 – Zero Se Expert (Hinglish)</h1><div class="chips"><span>Zero knowledge se start</span><span>Detail + Brief</span><span>20 Labs</span><span>Practice Q&amp;A</span><span>Cheat Sheet</span></div>
+<p>Aise padhao jaise tumhe networking ka kuch nahi pata. Har topic: <b>Kya hai → Kyun chahiye → Kaise kaam karta hai → Config → Verify → Exam point</b>.</p>
+<p style="font-size:14px;opacity:.92">Note: Official exam naam <b>CCNA 200-301</b> hai (blueprint v1.1). "v2.0" ke naam se jo syllabus milta hai, uske topics isi mein cover hain. Exam se pehle Cisco ki official exam-topics page ek baar check kar lena, kyunki Cisco blueprint update karta rehta hai.</p></div>
+<div class="card"><h3>📖 Is guide ko kaise padhein</h3><ol><li><b>Module 0</b> se shuru karo, chahe tumhe lagta ho tumhe pata hai. Wahan binary aur CLI hai jo baad mein kaam aayega.</li><li>Ek topic padho → <b>turant Packet Tracer mein try karo</b> → "✓ Padh liya" dabao.</li><li>Subnetting ko roz practice karo. Ye CCNA ki reedh ki haddi hai.</li><li>Har module ke end mein <b>Practice Q&amp;A</b> section hai. Pehle khud jawab socho, phir answer kholo.</li><li>Aakhri 2 hafte: saare labs bina dekhe dobara karo + mock tests.</li></ol></div>
+<div id="app"></div>
+</main></div>
+<script>
+const P=s=>`<p>${s}</p>`;
+const tbl=r=>`<div class="tbl"><table>${r.map((x,i)=>'<tr>'+x.map(c=>i?`<td>${c}</td>`:`<th>${c}</th>`).join('')+'</tr>').join('')}</table></div>`;
+function D(w,h,b,l,t){let s=`<div class="sc"><svg viewBox="0 0 ${w} ${h}" width="${w}">`;l.forEach(a=>s+=`<line x1="${a[0]}" y1="${a[1]}" x2="${a[2]}" y2="${a[3]}" stroke="var(--ac)" stroke-width="1.5"${a[4]?' stroke-dasharray="5 4"':''}/>`);b.forEach(a=>s+=`<rect x="${a[0]}" y="${a[1]}" width="${a[2]}" height="${a[3]}" rx="6" class="box"/><text x="${a[0]+a[2]/2}" y="${a[1]+a[3]/2+4}" text-anchor="middle">${a[4]}</text>`);(t||[]).forEach(a=>s+=`<text x="${a[0]}" y="${a[1]}"${a[3]?` text-anchor="${a[3]}"`:''}>${a[2]}</text>`);return s+'</svg></div>'}
+const M=[],L=[],QZ=[];
+M.push(["0. Zero Se Start (Pehle Yeh Padho)",[
+["Network Kya Hota Hai? Kyun Chahiye?",P("Socho tumhare ghar mein 2 mobile, 1 laptop aur 1 printer hai. Tum chahte ho sab ek hi internet connection use karein aur sab ek printer se print nikalein. Jab <b>2 ya zyada devices aapas mein jud ke data share karte hain</b>, use <b>Network</b> kehte hain.")+`<ul><li><b>Data</b> = koi bhi information: message, photo, video, website.</li><li><b>Device (Host/Node)</b> = mobile, laptop, server, printer, router.</li><li><b>Medium</b> = data ka raasta: cable (wired) ya hawa mein signal (wireless).</li><li><b>Protocol</b> = baat karne ke rules. Jaise do log ek hi bhasha bolein tabhi samjhenge, waise devices ko same protocol chahiye (HTTP, TCP, IP...).</li></ul><div class="tip"><b>Analogy:</b> Network ek <b>sadak ka jaal</b> hai. Devices ghar hain, cable sadak hai, data gaadiyan hain, aur protocols traffic rules hain.</div><h4>Network ke fayde</h4><ul><li>Resources share (printer, files, internet).</li><li>Communication (email, call, chat).</li><li>Ek jagah se control aur backup.</li><li>Paisa bachta hai: ek printer 50 log use karte hain.</li></ul><h4>Network ke types (size ke hisaab se)</h4>`+tbl([["Type","Matlab","Example"],["PAN","Personal Area Network, bahut chhota","Mobile + Bluetooth earbuds"],["LAN","Local Area Network, ek building/office/ghar. Tez aur sasta, apna owner","Tumhara office ya ghar ka Wi-Fi"],["CAN","Campus Area Network, kai buildings","University campus"],["MAN","Metropolitan, poora sheher","City ka cable network"],["WAN","Wide Area Network, bade distance ke LANs jodta hai. ISP se lena padta hai","Internet sabse bada WAN hai"]])+`<h4>Client-Server vs Peer-to-Peer</h4><ul><li><b>Server</b>: jo service deta hai (Google ka web server). <b>Client</b>: jo maangta hai (tumhara browser). Restaurant mein tum client ho, kitchen server hai.</li><li><b>Peer-to-Peer</b>: sab devices barabar, koi fixed server nahi (do laptops ka direct file share).</li></ul>`+`<h4>Internet kya hai?</h4><p>Internet koi ek computer ya company nahi hai. Ye <b>hazaaron networks ka network</b> hai jo routers se jude hain. Tumhara ISP (Jio, Airtel, BSNL) tumhe is bade network se jodta hai. <b>Intranet</b> = sirf company ke andar ka private network. <b>Extranet</b> = company ka network jo partners ko limited access deta hai.</p>`],
+
+["Data Kaise Jaata Hai: Bits, Packets, Speed",P("Network pe jo bhi jaata hai (photo, video, message), wo asal mein <b>0 aur 1</b> ka stream hota hai. Ek 0/1 = <b>1 bit</b>. 8 bits = <b>1 byte</b>.")+`<h4>Data tukdon mein kyun jaata hai?</h4><p>Maan lo 1 GB ki movie bhejni hai. Agar ek hi bada tukda bheja aur beech mein error aa gaya to pura dobara bhejna padega. Isliye data ko chhote <b>packets</b> mein todte hain. Har packet pe address (kahan se, kahan) likha hota hai. Receiver sab packets ko sahi order mein jod leta hai. Ye <b>packet switching</b> hai.</p><h4>Speed ke 3 shabd (confuse mat hona)</h4>`+tbl([["Shabd","Matlab","Analogy"],["Bandwidth","Link ki maximum capacity (Mbps/Gbps)","Sadak kitni chaudi hai"],["Throughput","Asal mein kitna data ja raha hai","Abhi kitni gaadiyan chal rahi hain"],["Latency (delay)","Data ko pahunchne mein kitna time (ms)","Ek gaadi ko A se B tak kitni der lagi"],["Jitter","Delay mein utaar-chadhaav","Gaadi kabhi 10 min, kabhi 30 min. Voice/video ke liye bura"]])+`<div class="tip">Bandwidth <b>bits</b> mein napte hain (Mbps), file size <b>bytes</b> mein (MB). 100 Mbps = lagbhag 12.5 MB/s.</div><h4>Duplex</h4><ul><li><b>Simplex</b>: sirf ek taraf (TV broadcast).</li><li><b>Half-duplex</b>: dono taraf, par ek time pe ek hi (walkie-talkie). Collision ho sakta hai.</li><li><b>Full-duplex</b>: dono taraf ek saath (phone call). Modern switch ports full-duplex hote hain. Collision nahi.</li></ul><h4>Communication ke types</h4><ul><li><b>Unicast</b>: 1 se 1 (tum aur ek dost call par).</li><li><b>Broadcast</b>: 1 se sabko (class mein teacher ki announcement).</li><li><b>Multicast</b>: 1 se ek group ko (WhatsApp group message).</li><li><b>Anycast</b> (IPv6): kai devices ka same address, nearest ko jaata hai.</li></ul>`],
+
+["Binary aur Hexadecimal (Subnetting Ki Neev)",P("Computer ko sirf <b>0/1</b> aate hain. IP address, MAC address, mask sab asal mein bits hain. Isliye binary seekhna <b>zaroori</b> hai, warna subnetting ratta ban jayegi.")+`<h4>Binary → Decimal</h4><p>8 bits ki positions ki value (right se left, har baar double):</p><pre>Position :  1    2    3    4    5    6    7    8
+Value    : 128   64   32   16    8    4    2    1</pre><p>Jahan <b>1</b> hai wahan ki value jod do.</p><ul><li>11000000 = 128 + 64 = <b>192</b></li><li>10101000 = 128 + 32 + 8 = <b>168</b></li><li>00001010 = 8 + 2 = <b>10</b></li><li>11111111 = 128+64+32+16+8+4+2+1 = <b>255</b></li></ul><h4>Decimal → Binary</h4><p>Left se check karo: kya ye value bachi hui sankhya mein fit hoti hai? Haan → 1 likho aur ghata do. Nahi → 0.</p><p><b>Example: 200</b></p><pre>128 fit? 200-128=72  → 1
+ 64 fit?  72-64=8    → 1
+ 32 fit?  8 &lt; 32      → 0
+ 16 fit?  8 &lt; 16      → 0
+  8 fit?  8-8=0      → 1
+  4,2,1   0 bacha    → 0 0 0
+Answer: 11001000</pre><div class="tip">Ek octet (8 bits) ki range <b>0 se 255</b> hai. Isiliye IP address mein koi number 255 se bada nahi hota.</div><h4>Subnet mask ke 9 yaad rakhne wale octets</h4>`+tbl([["Binary","Decimal","Kitne 1 bits"],["00000000","0","0"],["10000000","128","1"],["11000000","192","2"],["11100000","224","3"],["11110000","240","4"],["11111000","248","5"],["11111100","252","6"],["11111110","254","7"],["11111111","255","8"]])+`<p>Mask hamesha <b>pehle 1s phir 0s</b> hota hai (1 0 1 jaisa nahi). Ye 9 numbers ratt lo.</p><h4>Hexadecimal (base 16)</h4><p>MAC aur IPv6 hex mein likhe jaate hain. Digits: 0-9 aur A=10, B=11, C=12, D=13, E=14, F=15. <b>1 hex digit = 4 bits.</b></p><ul><li>F = 1111, A = 1010, 5 = 0101</li><li>2 hex digit = 1 byte. <b>C0</b> = 1100 0000 = 192.</li></ul><p><b>Practice:</b> 172, 100, 64, 250 ko binary mein likho. <br>Answers: 10101100, 01100100, 01000000, 11111010.</p><p><b>Practice 2:</b> 11100000, 10010110, 00110011 ko decimal mein likho.<br>Answers: 224, 150, 51.</p>`],
+
+["Teen Address: MAC, IP aur Port",P("Data sahi jagah pahunchane ke liye 3 address use hote hain. Courier ka example lo:")+tbl([["Address","Analogy","Size","Kaam","Kaun use karta hai"],["MAC (Layer 2)","Aadhaar number, device ki pehchaan","48-bit, hex (00:1A:2B:3C:4D:5E)","Same network ke andar delivery","Switch"],["IP (Layer 3)","Ghar ka pata (jagah badle to badalta hai)","32-bit (IPv4) ya 128-bit (IPv6)","Alag networks ke beech delivery","Router"],["Port (Layer 4)","Ghar ka room/flat number","16-bit (0-65535)","Kaunsa program/app","TCP/UDP"]])+`<p>MAC ke pehle 24 bits = <b>OUI</b> (manufacturer, jaise Cisco ya Dell). Baaki 24 bits = device ka serial.</p><h4>Example: tum google.com kholte ho (poori kahani)</h4><ol><li>Tum browser mein <b>google.com</b> likhte ho. Computer ko IP chahiye, naam se kaam nahi chalta.</li><li><b>DNS</b> server (phone-book jaisa) bolta hai: google.com = 142.250.x.x.</li><li>PC dekhta hai: ye IP mere network ka nahi hai. Isliye packet <b>default gateway</b> (router) ko bhejna hai.</li><li>Router ka MAC jaanne ke liye PC <b>ARP</b> broadcast karta hai: "192.168.1.1 ka MAC kya hai?" Router jawab deta hai.</li><li>PC packet banata hai: <b>Dest IP = Google, Dest MAC = router ka MAC</b>.</li><li>Router MAC hata ke naya MAC lagata hai aur agle router ko bhejta hai. <b>IP wahi rehta hai, MAC har hop pe badalta hai</b>.</li><li>Kai routers paar karke Google server tak pahunchta hai. Wapas bhi aise hi aata hai.</li></ol><div class="exam">Ye line ratt lo: <b>IP end-to-end rehta hai, MAC har hop (link) pe badalta hai.</b> Exam mein baar baar poochha jaata hai.</div>`],
+
+["Devices Simple Bhasha Mein",tbl([["Device","Simple explanation","Layer"],["Modem","ISP ke cable/fiber signal ko useful data mein badalta hai. Internet ka darwaza","1"],["Hub (purana)","Bewakoof: ek port ka data sab ports pe bhej deta hai. Collision hote hain","1"],["Switch","Smart: MAC dekh ke sirf sahi port pe bhejta hai. Building ka corridor","2"],["Router","Alag networks ko jodta hai, IP dekh ke raasta chunta hai. Colony ka gate + guard","3"],["L3 Switch","Switch jo routing bhi karta hai (VLAN ke beech)","2+3"],["Access Point","Wired ko Wi-Fi mein badalta hai","2"],["Firewall","Security guard: rules ke hisaab se traffic allow/deny","3-7"],["Default Gateway","Apne network se bahar jaane ka darwaza (router ka IP)","3"]])+`<h4>Ghar ka network</h4>`+D(600,90,[[10,25,70,36,"ISP"],[110,25,70,36,"Modem"],[210,25,90,36,"Router+AP"],[340,10,80,30,"Laptop"],[340,50,80,30,"Mobile"],[460,25,90,36,"Smart TV"]],[[80,43,110,43],[180,43,210,43],[300,43,340,25],[300,43,340,65],[300,43,460,43,1]],[[430,50,"Wi-Fi (dashed)","start"]])+P("Office mein bhi yehi hota hai, bas devices alag alag hote hain: Router, Switch, Firewall, AP, Servers.")],
+
+["Cisco CLI Kaise Use Karte Hain (Labs Se Pehle Zaroor)",P("Cisco router/switch ko <b>commands type karke</b> chalate hain (CLI = Command Line Interface). Real device pe <b>console cable</b> (rollover/USB) se laptop connect karke PuTTY/Tera Term se baat hoti hai (9600 baud). Packet Tracer mein device pe click → <b>CLI</b> tab.")+`<h4>Modes (sabse zaroori)</h4>`+tbl([["Mode","Prompt","Kaise jaate","Kaam"],["User EXEC","Router&gt;","Default","Bahut limited dekhna"],["Privileged EXEC","Router#","<code>enable</code>","Saare show commands, save, reload"],["Global Config","Router(config)#","<code>configure terminal</code>","Poore device ki settings"],["Interface Config","Router(config-if)#","<code>interface g0/0</code>","Ek port ki settings"],["Line Config","Router(config-line)#","<code>line vty 0 4</code>","Console/SSH/Telnet access"],["Router Config","Router(config-router)#","<code>router ospf 1</code>","Routing protocol"]])+`<pre>Router&gt; enable                         (privileged mode)
+Router# configure terminal              (global config)
+Router(config)# hostname R1             (naam badla)
+R1(config)# interface g0/0
+R1(config-if)# ip address 192.168.1.1 255.255.255.0
+R1(config-if)# no shutdown              (port ON)
+R1(config-if)# description LAN-Side
+R1(config-if)# exit                     (ek level peeche)
+R1(config)# end                         (seedha # mode, Ctrl+Z bhi)
+R1# copy running-config startup-config  (save)</pre><h4>Running-config vs Startup-config</h4><ul><li><b>running-config</b> = RAM mein, abhi chal rahi config. Reboot pe <b>udd jaati hai</b>.</li><li><b>startup-config</b> = NVRAM mein, save ki hui. Boot pe load hoti hai.</li><li>Save: <code>write memory</code> ya <code>copy running-config startup-config</code>. Mitaana: <code>erase startup-config</code> phir <code>reload</code>.</li></ul><h4>Shortcuts jo time bachate hain</h4><ul><li><b>?</b> = options dikhata hai. <code>show ?</code>, <code>ip ?</code>. Adhoora command + ? bhi chalta hai: <code>sh?</code>.</li><li><b>Tab</b> = command complete. Short form: <code>conf t</code>, <code>int g0/0</code>, <code>sh ip int br</code>.</li><li><b>↑ / Ctrl+P</b> pichhla command. <b>Ctrl+A</b> line ki shuruaat, <b>Ctrl+E</b> end, <b>Ctrl+C / Ctrl+Z</b> config se bahar.</li><li><b>no</b> + command = usko hata do. <code>no shutdown</code>, <code>no ip route ...</code>.</li><li><code>do show ...</code> = config mode ke andar se show command chalao.</li><li>Error samjho: <code>% Incomplete command</code> (kuch kam hai), <code>% Invalid input detected at ^</code> (^ jahan galti hai), <code>% Ambiguous command</code> (adhoora, kai match).</li></ul><h4>Kaam ke show commands</h4><pre>show running-config          show startup-config
+show ip interface brief      show interfaces g0/0
+show version                 show ip route
+show vlan brief              show mac address-table
+show cdp neighbors           show history
+show running-config | include ospf     (filter: include, begin, section)</pre><h4>Pehli baar device ko ye basic config do</h4><pre>hostname R1
+no ip domain-lookup                 (galat command type ho to DNS wait nahi karega)
+enable secret Cisco@123             (privileged mode password, encrypted)
+service password-encryption
+banner motd #Sirf Authorized Log#
+line console 0
+ password cisco
+ login
+ logging synchronous                (output beech mein type ko nahi todega)
+ exec-timeout 0 0                   (lab mein timeout band)
+line vty 0 4
+ password cisco
+ login
+end
+write memory</pre><div class="warn">Router ke ports by default <b>shutdown</b> hote hain. <code>no shutdown</code> bhoolne se 50% students ka lab fail hota hai. Switch ke ports by default ON hote hain.</div>`],
+
+["Packet Tracer / GNS3 Setup Aur Practice Ka Tarika",P("<b>Packet Tracer (PT)</b> Cisco ka free simulator hai (Cisco NetAcad ka free 'Intro to Packet Tracer' course karke account banao, phir download). CCNA ke 90% labs PT mein ho jaate hain. <b>GNS3</b> asli IOS image chalata hai (legally Cisco account/image chahiye) aur zyada advanced hai. Beginner ke liye pehle PT.")+`<h4>PT mein pehla lab banane ke steps</h4><ol><li>Neeche se device category chuno (Routers/Switches/End Devices), drag karke canvas pe daalo.</li><li><b>Connections</b> (bijli ke taar jaisa icon) chuno. Router↔Switch ya PC↔Switch ke liye <b>Copper Straight-Through</b>. Router↔Router, Switch↔Switch, PC↔Router ke liye <b>Copper Cross-Over</b> (PT mein "Automatically choose" bhi hai).</li><li>Console se config karna ho to <b>Console</b> cable (light blue) PC ke RS232 se device ke Console port tak.</li><li>Device pe click → <b>CLI</b> tab → commands.</li><li>PC pe click → <b>Desktop</b> → <b>IP Configuration</b> (IP, mask, gateway) aur <b>Command Prompt</b> (ping).</li><li>Link ki dono taraf <b>green dot</b> aana chahiye. Red = port band ya cable galat. Orange = STP abhi forwarding mein nahi gaya (thoda ruko).</li></ol><div class="tip"><b>Seekhne ka sahi tarika:</b> (1) Topic padho. (2) Lab khud banao. (3) Config <i>bina copy-paste</i> khud type karo. (4) Jaan boojh ke galti karo aur troubleshoot karo (jaise VLAN galat do). Troubleshooting se asli samajh aati hai.</div><h4>Real exam mein labs hote hain?</h4><p>CCNA 200-301 mein simulation (sim) type questions aa sakte hain, jahan CLI mein config/verify karna padta hai. Isliye commands type karne ki practice zaroori hai, sirf padhna kaafi nahi.</p>`],
+
+["CCNA Exam Ke Baare Mein + Study Plan",P("<b>CCNA 200-301</b> ek hi exam hai jo poora CCNA cover karta hai (pehle alag ICND1/ICND2 hote the).")+tbl([["Detail","Info (Cisco ki official page se confirm kar lena)"],["Exam code","200-301 CCNA"],["Time","120 minutes"],["Questions","Lagbhag 100-120 (MCQ, drag-drop, simulation, lab)"],["Passing score","Cisco publicly nahi batata, aam taur pe ~825/1000 maana jata hai"],["Fee","Region ke hisaab se badalti hai (Pearson VUE se book karo)"],["Validity","3 saal"]])+`<h4>Domains aur weightage</h4>`+tbl([["#","Domain","Weight","Is guide mein"],["1","Network Fundamentals","20%","Module 1"],["2","Network Access","20%","Module 2"],["3","IP Connectivity","25%","Module 3"],["4","IP Services","10%","Module 4"],["5","Security Fundamentals","15%","Module 5"],["6","Automation &amp; Programmability","10%","Module 6"]])+`<h4>10 hafte ka plan</h4><ul><li><b>Week 1</b>: Module 0 + OSI/TCP-IP, devices, cables.</li><li><b>Week 2-3</b>: IPv4, <b>Subnetting (roz 15 questions)</b>, VLSM, IPv6.</li><li><b>Week 4</b>: VLAN, trunk, inter-VLAN, STP, EtherChannel.</li><li><b>Week 5</b>: Wireless + Routing basics + static routes.</li><li><b>Week 6</b>: OSPF + FHRP.</li><li><b>Week 7</b>: NAT, DHCP, DNS, NTP, SNMP, Syslog, QoS.</li><li><b>Week 8</b>: Security (ACL, port security, AAA, VPN, wireless security).</li><li><b>Week 9</b>: Automation + saare labs dobara.</li><li><b>Week 10</b>: Mock exams, weak topics, time management.</li></ul><div class="exam">Tip: Subnetting aur troubleshooting <b>speed</b> pe test hote hain. 120 minute mein ~100 questions = ~1 minute per question. Subnetting 30 second mein karni aani chahiye.</div>`],
+
+["Glossary: Important Shabd",tbl([["Shabd","Matlab"],["Packet","Layer 3 ka data tukda (IP header + data)"],["Frame","Layer 2 ka data tukda (MAC header + data + FCS)"],["Segment","Layer 4 ka tukda (TCP/UDP header + data)"],["Protocol","Rules/bhasha jisse devices baat karte hain"],["Interface / Port","Device ka connection point"],["Hop","Ek router paar karna"],["Next-hop","Agla router jiske paas packet bhejna hai"],["Subnet","Bade network ka chhota hissa"],["Subnet mask","Batata hai IP ka kitna hissa network ka, kitna host ka"],["Gateway","Network ka bahar ka darwaza"],["Broadcast domain","Wo area jahan ek broadcast sab tak pahunchta hai"],["Collision domain","Wo area jahan 2 devices ek saath bolein to takrao ho"],["Redundancy","Backup raasta/device, taki ek fail ho to dusra chale"],["Convergence","Network ke sab devices ka naye changes par agree ho jana"],["ISP","Internet dene wali company"],["Topology","Network ka layout/naksha"],["Latency","Delay"],["QoS","Zaroori traffic ko priority dena"],["Encapsulation","Data par headers lagana (upar se neeche)"],["De-encapsulation","Headers hatana (neeche se upar)"],["Control plane","Router/switch ka 'dimaag' (routes, tables banana)"],["Data plane","Router/switch ka 'haath' (packets forward karna)"]])]
+]]);
+M.push(["1. Network Fundamentals (20%)",[
+["Network Components: Router, Switch, Firewall, AP...",P("Pehle har device ka kaam clear karo. Ye exam ka base hai.")+`<ul><li><b>Router (L3)</b>: Alag-alag networks ko jodta hai. <b>Destination IP</b> dekh ke <b>routing table</b> se best raasta chunta hai. Har interface ek alag <b>broadcast domain</b>. Broadcast ko aage nahi bhejta. LAN ko WAN/Internet se jodta hai.</li><li><b>L2 Switch</b>: Same network ke devices jodta hai. <b>Destination MAC</b> dekh ke <b>MAC address table (CAM)</b> se sahi port chunta hai. Har port ek <b>collision domain</b>. VLAN na ho to poora switch ek broadcast domain.</li><li><b>L3 Switch</b>: Switch + routing. VLANs ke beech routing <b>SVI</b> (Switch Virtual Interface) se karta hai, hardware (ASIC) mein, isliye router se tez. Campus mein distribution/core pe lagta hai. Routed port bhi ban sakta hai (<code>no switchport</code>).</li><li><b>Firewall</b>: Rules (ACL, state) ke hisaab se traffic allow/deny. <b>Stateful</b> firewall connection ko yaad rakhta hai: andar se gayi request ka jawab apne aap allow.</li><li><b>NGFW (Next-Gen Firewall)</b>: Firewall + application visibility (Facebook allow, game block), user identity, IPS, malware protection, URL filtering.</li><li><b>IPS (Intrusion Prevention System)</b>: Traffic ko attack patterns ke liye scan karke <b>block</b> karta hai. (IDS sirf alert deta hai, block nahi.)</li><li><b>Access Point (AP)</b>: Wi-Fi clients ko wired network se jodta hai. <b>Lightweight AP</b> ko <b>WLC</b> (Wireless LAN Controller) manage karta hai.</li><li><b>Controller (Cisco DNA Center)</b>: Poore campus network ko ek dashboard se manage/automate/monitor karta hai. <b>Cisco Catalyst Center</b> uska naya naam hai.</li><li><b>Endpoints</b>: PC, laptop, phone, IP phone, camera, printer. <b>Servers</b>: web, mail, DNS, DHCP, file server.</li></ul><h4>PoE (Power over Ethernet)</h4><p>Ethernet cable se hi <b>data + bijli</b> milti hai. AP, IP phone, camera ke liye alag power adapter nahi chahiye. Switch <b>PSE</b> (Power Sourcing Equipment) hai, device <b>PD</b> (Powered Device). Standards: 802.3af (15.4W), 802.3at/PoE+ (30W), 802.3bt/PoE++ (60-100W).</p><pre>show power inline</pre><div class="exam">"Kaun si device packet ko MAC dekh ke forward karti hai?" = Switch. "IP dekh ke?" = Router. Ye difference pakka rakho.</div>`],
+
+["Collision Domain vs Broadcast Domain",P("Ye do concepts har baar confuse karte hain. Seedhe samjho:")+`<ul><li><b>Collision domain</b>: Wo hissa jahan 2 devices ek saath data bheje to <b>takrao (collision)</b> ho. <b>Hub</b> pe sab ports ek collision domain. <b>Switch</b> pe <b>har port alag</b> collision domain. Full-duplex mein collision hota hi nahi.</li><li><b>Broadcast domain</b>: Wo hissa jahan ek <b>broadcast</b> frame (FF:FF:FF:FF:FF:FF) sab tak pahunchta hai. Switch broadcast ko <b>flood</b> karta hai, isliye poora switch ek domain. <b>Router</b> broadcast ko <b>rokta</b> hai, har router interface alag domain. <b>VLAN</b> bhi switch ko kai broadcast domains mein todta hai.</li></ul>`+tbl([["Device","Collision domains","Broadcast domains"],["Hub (4 port)","1 (sabka ek)","1"],["Switch (4 port, no VLAN)","4 (har port ka)","1"],["Switch (VLAN 10, 20)","4","2"],["Router (3 interface)","3","3"]])+`<h4>CSMA/CD (half-duplex mein)</h4><p>Carrier Sense Multiple Access / Collision Detection: bolne se pehle suno (line free hai?), collision ho to dono ruk ke <b>random time</b> baad dobara try. Aaj ke full-duplex switches mein iski zaroorat nahi. Wi-Fi mein <b>CSMA/CA</b> (Collision Avoidance) hota hai kyunki wireless mein collision detect nahi ho sakta.</p><div class="exam">Example sawal: 1 router (3 interface), 2 switch, 1 hub, sab ek VLAN. Kitne broadcast domains? Router ke 3 interface = <b>3 broadcast domains</b>.</div>`],
+
+["Network Topologies aur Architectures",P("<b>Physical topology</b> = cable kaise lagi hai. <b>Logical topology</b> = data kaise flow karta hai.")+`<h4>Basic topologies</h4><ul><li><b>Star</b>: Sab devices ek central switch se. <b>Aaj ka standard</b>. Ek device fail to baaki theek, par central switch fail to sab band.</li><li><b>Full Mesh</b>: Har device har dusre se juda. Bahut reliable, bahut mehnga. Links = n(n-1)/2. 5 devices = 10 links.</li><li><b>Partial Mesh</b>: Kuch links redundant. Practical.</li><li><b>Bus, Ring</b>: Purane, sirf concept.</li><li><b>Point-to-point</b>: do devices ke beech seedha link (WAN link).</li></ul><h4>Campus LAN architectures</h4>`+D(560,200,[[220,10,120,30,"Core"],[120,75,110,30,"Distribution 1"],[330,75,110,30,"Distribution 2"],[40,150,90,30,"Access 1"],[170,150,90,30,"Access 2"],[300,150,90,30,"Access 3"],[430,150,90,30,"Access 4"]],[[280,40,175,75],[280,40,385,75],[175,105,85,150],[175,105,215,150],[385,105,345,150],[385,105,475,150],[175,105,385,105,1]],[[10,30,"Core: tez backbone"],[10,95,"Distribution: policy, VLAN routing"],[10,172,"Access: users"]])+`<ul><li><b>3-Tier</b>: <b>Access</b> (users yahan jude, PoE, port security) → <b>Distribution</b> (VLAN routing, ACL, QoS, redundancy, access switches ko aggregate karta hai) → <b>Core</b> (sirf tez forward, koi policy nahi). Bade campus ke liye.</li><li><b>2-Tier / Collapsed Core</b>: Core + Distribution ek layer. Chhote/medium network ke liye sasta aur simple.</li><li><b>Spine-Leaf</b>: <b>Data center</b> ke liye. Har <b>leaf</b> har <b>spine</b> se juda hota hai, leaf-leaf ya spine-spine direct nahi. Servers leaf se jude. Server-to-server (<b>east-west</b>) traffic har baar same hops (leaf→spine→leaf), predictable aur fast. Scale karna aasan (naya leaf/spine jodo).</li></ul><h4>WAN options</h4><ul><li><b>Leased line</b>: Dedicated point-to-point, mehnga, guaranteed.</li><li><b>MPLS</b>: ISP ka private network, labels se traffic forward, QoS support.</li><li><b>Metro Ethernet</b>: Sheher mein Ethernet WAN.</li><li><b>Internet + VPN</b>: Sasta. Site-to-site IPsec VPN se encrypted tunnel.</li><li>Dual-homed / redundancy: 2 ISP lena.</li></ul><h4>SOHO aur Cloud</h4><ul><li><b>SOHO</b> (Small Office Home Office): ek hi device (Wi-Fi router) jo router+switch+AP+firewall sab hai.</li><li><b>On-premises</b>: apna server room, apni maintenance, upfront kharcha (CapEx).</li><li><b>Cloud</b>: AWS/Azure/GCP, pay-as-you-go (OpEx), jaldi scale. Models: <b>IaaS</b> (sirf virtual hardware, jaise EC2), <b>PaaS</b> (platform, tum sirf code), <b>SaaS</b> (ready software, jaise Gmail). Types: <b>Public, Private, Hybrid, Community</b>.</li></ul>`],
+
+["OSI Model (7 Layers) Detail Mein",D(560,250,[[10,10,200,28,"7 Application"],[10,42,200,28,"6 Presentation"],[10,74,200,28,"5 Session"],[10,106,200,28,"4 Transport"],[10,138,200,28,"3 Network"],[10,170,200,28,"2 Data Link"],[10,202,200,28,"1 Physical"],[300,10,200,92,"TCP/IP Application"],[300,106,200,28,"TCP/IP Transport"],[300,138,200,28,"TCP/IP Internet"],[300,170,200,60,"TCP/IP Network Access"]],[],[[250,125,"⇄"],[300,246,"TCP/IP model (4 layer)"],[10,246,"OSI model (7 layer)"]])+P("<b>OSI</b> ek <b>blueprint/reference model</b> hai. Ye batata hai ki data ek computer ki app se dusre ki app tak 7 steps mein kaise jaata hai. Fayda: troubleshooting aasan (problem kis layer mein hai), vendors same standard follow karte hain.")+`<p><b>Yaad rakhne ka trick (7→1):</b> <b>A</b>ll <b>P</b>eople <b>S</b>eem <b>T</b>o <b>N</b>eed <b>D</b>ata <b>P</b>rocessing. Ya (1→7): <b>P</b>lease <b>D</b>o <b>N</b>ot <b>T</b>hrow <b>S</b>ausage <b>P</b>izza <b>A</b>way.</p>`+tbl([["Layer","Kaam","PDU","Protocols/Devices"],["7 Application","User ke software ko network service deta hai","Data","HTTP, HTTPS, FTP, SMTP, DNS, DHCP, SSH, Telnet, SNMP"],["6 Presentation","Data format, <b>encryption</b>, compression","Data","SSL/TLS, JPEG, ASCII, MPEG"],["5 Session","Session shuru, maintain, khatam","Data","NetBIOS, RPC, API sockets"],["4 Transport","End-to-end delivery, <b>ports</b>, reliability, flow control","<b>Segment</b> (UDP: datagram)","TCP, UDP"],["3 Network","<b>IP addressing</b>, routing, best path","<b>Packet</b>","IP, ICMP, OSPF. <b>Router</b>, L3 switch"],["2 Data Link","<b>MAC addressing</b>, same-link delivery, error detection (FCS)","<b>Frame</b>","Ethernet, 802.11, ARP(2/3). <b>Switch</b>, AP, NIC"],["1 Physical","Bits ko signal banake bhejna","<b>Bits</b>","Cable, fiber, radio, hub, repeater"]])+`<h4>Layer 2 ke 2 sublayers</h4><ul><li><b>LLC</b> (Logical Link Control): upar wali layer se baat.</li><li><b>MAC</b>: media access, addressing.</li></ul><h4>Encapsulation (bhejne wale ke paas)</h4><pre>App Data
+   └─ + TCP header (src/dst port, seq)      = SEGMENT      (L4)
+        └─ + IP header (src/dst IP)         = PACKET       (L3)
+             └─ + Eth header (MAC) + FCS    = FRAME        (L2)
+                  └─ bits (0101...)         = BITS         (L1)</pre><p>Receiver ulta karta hai: <b>De-encapsulation</b>: bits → frame (MAC check) → packet (IP check) → segment (port check) → data app ko.</p><h4>Same-layer communication</h4><p>Sender ki Layer 4 sirf receiver ki Layer 4 se "baat" karti hai (headers ke through). Isse <b>peer-to-peer layer communication</b> kehte hain.</p><div class="exam">Typical sawal: "Switch kis layer pe kaam karta hai?" = Layer 2. "Router?" = Layer 3. "TCP/UDP?" = Layer 4. "Encryption?" = Layer 6. "Frame?" = L2 PDU. "Packet?" = L3 PDU.</div>`],
+
+["TCP/IP Model, TCP vs UDP aur Ports",P("TCP/IP real internet ka asli model hai. OSI ke 7 layers yahan 4 mein: <b>Application</b> (OSI 5-7), <b>Transport</b> (4), <b>Internet</b> (3), <b>Network Access</b> (1-2). Kuch jagah 5-layer (Physical, Data Link alag) bhi padhaya jaata hai.")+`<h4>TCP (Transmission Control Protocol)</h4><ul><li><b>Connection-oriented</b>: pehle connection banta hai, phir data.</li><li><b>Reliable</b>: har segment ka ACK. Nahi mila to <b>retransmit</b>. Sequence numbers se order sahi.</li><li><b>Flow control (windowing)</b>: receiver batata hai ek baar mein kitna le sakta hai (window size).</li><li>Header bada (20 byte), slow par bharosemand. Use: web, email, file transfer, SSH.</li></ul>`+D(500,170,[[30,10,100,30,"Client"],[370,10,100,30,"Server"]],[[80,40,80,150],[420,40,420,150]],[[100,70,"SYN →"],[290,70,"SYN →","middle"],[150,100,"SYN-ACK ←"],[290,100,"← SYN-ACK","middle"],[100,130,"ACK →"],[290,130,"ACK →","middle"],[150,160,"Connection established"]])+`<p><b>3-way handshake</b>: Client <b>SYN</b> bhejta hai → Server <b>SYN-ACK</b> → Client <b>ACK</b>. Band karne ke liye <b>FIN</b> / <b>RST</b>. TCP flags: SYN, ACK, FIN, RST, PSH, URG.</p><h4>UDP (User Datagram Protocol)</h4><ul><li><b>Connectionless</b>, koi handshake nahi, koi ACK nahi, retransmit nahi. <b>"Fire and forget"</b>.</li><li>Header chhota (8 byte), bahut fast, kam overhead.</li><li>Use: voice (VoIP), video streaming, DNS, DHCP, TFTP, SNMP, NTP, online games. Thoda data khoya to chalega, delay nahi chalega.</li></ul>`+tbl([["Feature","TCP","UDP"],["Connection","Haan (handshake)","Nahi"],["Reliability","ACK + retransmit","Nahi"],["Ordering","Sequence numbers","Nahi"],["Speed","Slower","Faster"],["Header","20 bytes","8 bytes"],["Use","HTTP, HTTPS, FTP, SSH, SMTP, Telnet","DNS, DHCP, TFTP, SNMP, NTP, VoIP"]])+`<h4>Port numbers (ratt lo, exam favourite)</h4>`+tbl([["Port","Protocol","TCP/UDP"],["20, 21","FTP (data, control)","TCP"],["22","SSH","TCP"],["23","Telnet","TCP"],["25","SMTP (mail bhejna)","TCP"],["53","DNS","UDP (zone transfer TCP)"],["67, 68","DHCP (server, client)","UDP"],["69","TFTP","UDP"],["80","HTTP","TCP"],["110","POP3","TCP"],["123","NTP","UDP"],["143","IMAP","TCP"],["161, 162","SNMP (get, trap)","UDP"],["443","HTTPS","TCP"],["514","Syslog","UDP"],["3389","RDP","TCP"]])+`<p>Ranges: <b>Well-known 0-1023</b>, <b>Registered 1024-49151</b>, <b>Dynamic/Ephemeral 49152-65535</b> (client ka temporary source port). <b>Socket = IP + Port</b>.</p>`],
+
+["Physical Layer: Cables, Fiber, Interface Issues",P("Bina cable ya signal ke koi network nahi. Ye topic chhota lagta hai par 3-4 sawal pakke aate hain.")+`<h4>Copper (UTP / STP)</h4><ul><li><b>UTP</b> (Unshielded Twisted Pair): 8 taar, 4 pair, twisted taaki interference kam ho. Connector <b>RJ-45</b>. Max distance <b>100 meter</b>.</li><li>Categories: Cat5e (1 Gbps), Cat6 (1G, 10G short), Cat6a (10G, 100m).</li><li><b>Straight-through</b>: alag type devices ke beech (PC↔Switch, Router↔Switch, AP↔Switch). <b>Crossover</b>: same type (Switch↔Switch, PC↔PC, Router↔PC, Hub↔Switch). Modern devices <b>Auto-MDIX</b> se khud adjust kar lete hain.</li><li><b>Rollover (console)</b>: PC se router/switch console tak.</li><li>Problems: <b>EMI</b> (interference), <b>attenuation</b> (signal kamzor, 100m se zyada), <b>crosstalk</b>.</li></ul><h4>Fiber Optic</h4><p>Light se data. EMI nahi hota, bahut door aur bahut tez, par mehnga.</p>`+tbl([["","Single-mode (SMF)","Multi-mode (MMF)"],["Core","Bahut patla (9 µm)","Mota (50/62.5 µm)"],["Light","Laser","LED"],["Distance","Bahut door (km, 10-100+)","Chhota (550 m tak)"],["Use","WAN, campus links","Building ke andar, data center"],["Cost","Mehnga","Sasta"]])+`<p>Connectors: SC, LC, ST. Transceivers: <b>SFP</b> (1G), <b>SFP+</b> (10G).</p><h4>Ethernet standards</h4>`+tbl([["Naam","Speed","Medium"],["10BASE-T","10 Mbps","Cat3+ UTP"],["100BASE-TX (Fast Ethernet)","100 Mbps","Cat5 UTP"],["1000BASE-T (Gigabit)","1 Gbps","Cat5e UTP"],["1000BASE-LX/SX","1 Gbps","Fiber"],["10GBASE-T","10 Gbps","Cat6a"]])+`<h4>Interface problems (troubleshooting)</h4><pre>show interfaces g0/1
+GigabitEthernet0/1 is up, line protocol is up
+  ...
+  5 input errors, 5 CRC, 0 frame, 0 overrun
+  0 runts, 0 giants, 0 collisions</pre>`+tbl([["Status","Matlab / Kya check karo"],["up / up","Sab theek"],["up / down","Layer 2 problem: encapsulation, clock rate (serial), duplex/speed mismatch, keepalive"],["down / down","Layer 1: cable nahi, galat cable, samne wala port band, device off"],["administratively down / down","Tumne (ya kisi ne) <code>shutdown</code> kiya hai. <code>no shutdown</code> karo"]])+`<ul><li><b>CRC errors / input errors</b>: kharab cable, interference, duplex mismatch.</li><li><b>Runts</b>: 64 byte se chhote frame (collision ka natija). <b>Giants</b>: 1518 byte se bade (MTU mismatch).</li><li><b>Late collisions</b>: duplex mismatch ka pakka sign.</li><li><b>Duplex mismatch</b>: ek taraf full, doosri half. Link up hota hai par slow, errors, collisions. Fix: dono taraf auto ya dono manual same.</li></ul><pre>interface g0/1
+ speed 100
+ duplex full
+ description Link-to-SW2</pre><div class="warn">Sirf ek taraf manual speed/duplex mat lagao. Dono taraf same karo ya dono pe auto rakho.</div>`],
+
+["Ethernet Frame, Switching aur ARP",P("Switch ka poora kaam samajhna zaroori hai: VLAN, STP, port security sab isi pe bante hain.")+`<h4>Ethernet frame ka structure</h4><pre>| Preamble | Dest MAC | Src MAC | Type | Data (46-1500 B) | FCS |
+|  8 byte  |  6 byte  | 6 byte  | 2 B  |                  | 4 B |</pre><ul><li><b>Dest/Src MAC</b>: 6-6 byte. <b>Type</b>: upar kaunsa protocol (0x0800 = IPv4, 0x86DD = IPv6, 0x0806 = ARP).</li><li><b>FCS</b> (Frame Check Sequence): error check. Galat frame <b>drop</b> hota hai.</li><li>Minimum frame 64 byte, maximum 1518 (VLAN tag ke saath 1522). <b>MTU = 1500</b>.</li></ul><h4>Switch ke 3 kaam (MAC learning)</h4>`+D(560,150,[[10,50,70,34,"PC-A"],[200,40,130,50,"Switch"],[450,50,70,34,"PC-B"]],[[80,67,200,67],[330,67,450,67]],[[100,50,"Fa0/1"],[400,50,"Fa0/2"],[10,120,"PC-A ka MAC = AAAA, PC-B ka MAC = BBBB"]])+`<ol><li><b>Learn</b>: Frame aaya to <b>source MAC</b> ko us port ke saath MAC table mein likh leta hai (AAAA → Fa0/1).</li><li><b>Forward</b>: <b>Destination MAC</b> table mein mila to sirf us port pe bhejta hai.</li><li><b>Flood</b>: Destination <b>unknown unicast</b>, <b>broadcast</b> ya <b>multicast</b> ho to jis port se aaya use chhod ke baaki sab pe bhejta hai.</li><li><b>Filter</b>: Source aur destination same port pe hon to frame drop.</li><li><b>Aging</b>: Entry 300 second (default) baad hat jaati hai agar frame na aaye.</li></ol><pre>show mac address-table
+show mac address-table dynamic
+clear mac address-table dynamic</pre><h4>Switching methods</h4><ul><li><b>Store-and-forward</b>: poora frame le ke FCS check, phir bhejta hai. Cisco default. Error nahi failta.</li><li><b>Cut-through</b>: sirf destination MAC padh ke turant bhejta hai. Tez par errors bhi forward.</li></ul><h4>ARP (Address Resolution Protocol)</h4><p>Problem: PC ko dusre PC ka IP pata hai par MAC nahi. Frame mein MAC chahiye. Solution: <b>ARP Request</b> broadcast: "192.168.1.5 kiska hai? Apna MAC batao." Jiska IP hai wo <b>ARP Reply</b> unicast mein apna MAC deta hai. Result <b>ARP cache</b> mein save.</p><pre>C:\\&gt; arp -a                 (Windows)
+Router# show ip arp</pre><div class="tip">Agar destination <b>dusre network</b> mein hai to PC us IP ke liye ARP nahi karta. Wo <b>default gateway ke IP</b> ke liye ARP karta hai aur packet gateway ke MAC pe bhejta hai.</div><p><b>Gratuitous ARP</b>: device apna hi IP-MAC sab ko bata deta hai (IP conflict check, failover).</p>`],
+
+["IPv4 Addressing: Basics Se",P("<b>IP address</b> = network pe device ka logical address. IPv4 mein <b>32 bits</b>, 4 octets (8-8 bit), dot se alag: <code>192.168.1.10</code>. Total ~4.3 billion addresses.")+`<p>Har IP ke <b>2 hisse</b>: <b>Network part</b> (kaunsi colony) + <b>Host part</b> (kaunsa ghar). Ye split <b>subnet mask</b> batata hai. Mask ke 1s = network, 0s = host.</p><pre>IP    : 192.168.1.10   = 11000000.10101000.00000001.00001010
+Mask  : 255.255.255.0  = 11111111.11111111.11111111.00000000  (/24)
+        |---- network (24 bit) ----|-- host (8) --|</pre><p><b>CIDR notation</b>: /24 = 24 ones wala mask.</p><h4>Classful addressing (purani, par exam mein aati hai)</h4>`+tbl([["Class","1st octet","Default mask","Use"],["A","1-126","255.0.0.0 (/8)","Bade networks, 16M hosts"],["B","128-191","255.255.0.0 (/16)","Medium, 65534 hosts"],["C","192-223","255.255.255.0 (/24)","Chhote, 254 hosts"],["D","224-239","-","Multicast"],["E","240-255","-","Experimental"]])+`<p>127.x.x.x <b>loopback</b> hai (apne aap ko test: 127.0.0.1), isliye A class 1-126.</p><h4>Private IPs (RFC 1918) – internet pe route nahi hote</h4>`+tbl([["Range","CIDR","Class"],["10.0.0.0 – 10.255.255.255","10.0.0.0/8","A"],["172.16.0.0 – 172.31.255.255","172.16.0.0/12","B"],["192.168.0.0 – 192.168.255.255","192.168.0.0/16","C"]])+`<p>Inhe internet pe bhejne ke liye <b>NAT</b> chahiye (Module 4).</p><h4>Special addresses</h4><ul><li><b>Network address</b>: host bits sab 0 (192.168.1.0). Network ko represent karta hai, device ko nahi de sakte.</li><li><b>Broadcast address</b>: host bits sab 1 (192.168.1.255). Us subnet ke sabko message.</li><li><b>Loopback</b>: 127.0.0.0/8 (127.0.0.1) - apna device test.</li><li><b>APIPA / Link-local</b>: 169.254.0.0/16 - DHCP nahi mila to Windows khud ye address leta hai. Ye dikhe to matlab DHCP fail.</li><li><b>Default route</b>: 0.0.0.0/0 - "baaki sab".</li><li><b>Multicast</b>: 224.0.0.0/4. Jaise 224.0.0.5 (OSPF routers), 224.0.0.9 (RIPv2), 224.0.0.10 (EIGRP).</li><li><b>Limited broadcast</b>: 255.255.255.255.</li></ul><h4>Kisi PC ki IP config ke 4 zaroori parts</h4><ol><li>IP address</li><li>Subnet mask</li><li>Default gateway (bahar jaane ke liye)</li><li>DNS server (naam → IP)</li></ol><pre>C:\\&gt; ipconfig /all      (Windows)       $ ip addr   (Linux)</pre>`]
+]]);
+M[M.length-1][1].push(
+["Subnetting Step-by-Step (Sabse Important Topic)",P("<b>Subnetting</b> = ek bade network ko chhote networks (subnets) mein todna. <b>Kyun?</b> (1) IP waste na ho, (2) broadcast domain chhota ho, network fast, (3) security aur management aasan, (4) alag departments alag subnet.")+`<p>Socho tumhare paas ek bada plot (192.168.1.0/24) hai aur 4 dukaanon ko dena hai. Plot ko 4 barabar hisse mein baant do. Wahi subnetting hai.</p><h4>Basic formulas</h4><ul><li><b>Host bits</b> = 32 − prefix. /26 → 6 host bits.</li><li><b>Usable hosts</b> = 2<sup>host bits</sup> − 2 (ek <b>network address</b>, ek <b>broadcast</b> reserved). /26 → 2⁶−2 = <b>62</b>.</li><li><b>Subnets</b> = 2<sup>borrowed bits</sup> (host se uthaye hue bits).</li><li><b>Block size (magic number)</b> = 256 − mask ka "interesting octet".</li></ul><h4>Cheat table (yaad kar lo)</h4>`+tbl([["CIDR","Mask","Block size","Total IPs","Usable hosts"],["/24","255.255.255.0","256","256","254"],["/25","255.255.255.128","128","128","126"],["/26","255.255.255.192","64","64","62"],["/27","255.255.255.224","32","32","30"],["/28","255.255.255.240","16","16","14"],["/29","255.255.255.248","8","8","6"],["/30","255.255.255.252","4","4","2"],["/31","255.255.255.254","2","2","2 (point-to-point, RFC 3021)"],["/32","255.255.255.255","1","1","1 host route"]])+`<h4>5-step method (kisi bhi question ke liye)</h4><ol><li>Prefix se <b>mask</b> nikalo. Wo octet dhoondo jo na 0 hai na 255 (<b>interesting octet</b>).</li><li><b>Block size</b> = 256 − interesting octet value.</li><li>Us octet mein block ke multiples likho (0, 64, 128, 192...).</li><li>Given IP kis block mein girti hai? Wo block ka start = <b>Network address</b>.</li><li><b>Broadcast</b> = agle block ka start − 1. <b>Hosts</b> = network+1 se broadcast−1.</li></ol><div class="tip"><b>Example 1:</b> 192.168.10.77/26<br>Mask .192, block = 256−192 = 64. Blocks: 0, 64, 128, 192. 77 → 64 block mein.<br><b>Network = 192.168.10.64, First host = .65, Last host = .126, Broadcast = .127, Hosts = 62.</b></div><div class="tip"><b>Example 2:</b> 172.16.5.200/27<br>/27 = .224, block 32. Blocks: 0,32,64,96,128,160,<b>192</b>,224. 200 → 192 block.<br><b>Network 172.16.5.192, Hosts .193–.222, Broadcast .223, Hosts = 30.</b></div><div class="tip"><b>Example 3 (interesting octet 3rd):</b> 10.1.77.9/20<br>/20 = 255.255.<b>240</b>.0. Block = 16 (3rd octet). 77 → 64–79 block.<br><b>Network 10.1.64.0, Broadcast 10.1.79.255, Range 10.1.64.1 – 10.1.79.254, Hosts = 2¹²−2 = 4094.</b></div><div class="tip"><b>Example 4:</b> 192.168.1.130/25<br>Block 128: 0, 128. 130 → 128 block. <b>Network .128, Hosts .129–.254, Broadcast .255, Hosts 126.</b></div><div class="tip"><b>Example 5:</b> 172.20.100.5/22<br>/22 = 255.255.<b>252</b>.0, block 4 (3rd octet). 100 ka block: 100–103. <b>Network 172.20.100.0, Broadcast 172.20.103.255, Hosts 1022.</b></div><h4>Design questions</h4><ul><li><b>"Mujhe X subnets chahiye":</b> 2<sup>n</sup> ≥ X. 6 subnets chahiye → n=3 (8 subnets). 192.168.1.0/24 + 3 bits = <b>/27</b>, block 32, har subnet mein 30 hosts.</li><li><b>"Mujhe Y hosts chahiye":</b> 2<sup>h</sup> − 2 ≥ Y. 500 hosts → h=9 (510) → prefix = 32−9 = <b>/23</b>.</li></ul><p><b>192.168.1.0/24 ko 4 subnets mein todo:</b> 2 bits borrow → /26. Subnets: 192.168.1.0/26, .64/26, .128/26, .192/26. Har ek mein 62 hosts.</p><h4>Wildcard mask (ACL aur OSPF mein kaam aata hai)</h4><p>Wildcard = <b>255.255.255.255 − subnet mask</b>. /24 → 0.0.0.255. /26 → 0.0.0.63. /30 → 0.0.0.3. 0 = "match karo", 1 = "ignore".</p><h4>Practice (pehle khud karo, phir answer dekho)</h4><details class="qa"><summary>1) 192.168.5.100/28 ka network, broadcast aur host range?</summary><div>Block 16 → 96-111. Network .96, Broadcast .111, Hosts .97–.110 (14).</div></details><details class="qa"><summary>2) 10.10.10.200/29</summary><div>Block 8 → 200 = 25×8 → Network .200, Broadcast .207, Hosts .201–.206 (6).</div></details><details class="qa"><summary>3) 172.16.45.9/21</summary><div>/21 = 255.255.248.0, block 8 (3rd octet). 45 → 40–47. Network 172.16.40.0, Broadcast 172.16.47.255.</div></details><details class="qa"><summary>4) 192.168.0.50/30</summary><div>Block 4 → 48–51. Network .48, Hosts .49 aur .50, Broadcast .51.</div></details><details class="qa"><summary>5) 100 hosts ke liye minimum kaunsa prefix?</summary><div>2⁷−2 = 126 ≥ 100 → host bits 7 → /25.</div></details><details class="qa"><summary>6) Kya 192.168.1.64/26 ek valid host IP hai?</summary><div>Nahi. 64 us subnet ka <b>network address</b> hai.</div></details><details class="qa"><summary>7) 10.0.0.0/8 ko /16 subnets mein todo to kitne subnets?</summary><div>16−8 = 8 bits borrowed → 2⁸ = 256 subnets.</div></details><div class="exam">Exam mein subnetting aise aata hai: "Kaunsa IP same subnet mein hai?", "Is host ka broadcast kya?", "Kitne hosts?", "VLSM design". Speed practice karo.</div>`],
+
+["VLSM aur Route Summarization",P("<b>Problem:</b> Agar har subnet ko same size dein (jaise /26) to chhote links (router-to-router, sirf 2 IP chahiye) par bhi 62 IP waste honge. <b>VLSM (Variable Length Subnet Mask)</b> mein har subnet ko <b>uski zaroorat ke size</b> ka dete hain.")+`<h4>VLSM ka rule</h4><ol><li>Requirements ko <b>bade se chhote</b> sort karo.</li><li>Sabse bade ko pehle address do (usko sahi prefix chuno).</li><li>Agla subnet pichhle ke <b>turant baad</b> se shuru karo. Overlap nahi hona chahiye.</li></ol><div class="tip"><b>Example:</b> 192.168.1.0/24 se ye banao: A=100 hosts, B=50, C=25, D=2 (WAN), E=2 (WAN).<br>A: 100 → /25 (126) → <b>192.168.1.0/25</b> (0–127)<br>B: 50 → /26 (62) → <b>192.168.1.128/26</b> (128–191)<br>C: 25 → /27 (30) → <b>192.168.1.192/27</b> (192–223)<br>D: 2 → /30 → <b>192.168.1.224/30</b> (224–227)<br>E: 2 → /30 → <b>192.168.1.228/30</b> (228–231)<br>Baaki 232–255 future ke liye bacha hai.</div><h4>Route Summarization (Supernetting)</h4><p>Kai chhote routes ko ek bade route mein jodna. Fayda: <b>routing table chhoti</b>, updates kam, CPU/memory bachti hai.</p><p><b>Method:</b> Saare networks ko binary mein likho, jahan tak bits same hain wahi tak prefix.</p><div class="tip"><b>Example 1:</b> 192.168.0.0/24, .1.0/24, .2.0/24, .3.0/24<br>3rd octet: 0=00000000, 1=00000001, 2=00000010, 3=00000011. Pehle 6 bits same → 16+6 = <b>/22</b> → <b>192.168.0.0/22</b>.</div><div class="tip"><b>Example 2:</b> 10.1.8.0/24 se 10.1.15.0/24 (8 networks)<br>8 = 00001000 ... 15 = 00001111. Pehle 5 bits same → <b>/21</b> → <b>10.1.8.0/21</b>.</div><div class="warn">Summary tabhi karo jab saare networks <b>continuous</b> hon aur block size ke multiple se shuru hon (8 se shuru hone wala 8 ka group, 4 wala 4 ka). 10.1.1.0 se 10.1.4.0 ko ek route mein nahi daal sakte.</div>`],
+
+["IPv6 (Poori Detail)",P("<b>Kyun?</b> IPv4 ke ~4.3 billion addresses khatam ho gaye (NAT se kaam chalaya). IPv6 mein <b>128-bit</b> address, matlab 3.4×10³⁸ addresses. Har cheez ko public IP mil sakta hai.")+`<h4>Format</h4><p>8 groups × 4 hex digits, colon (:) se alag. Example: <code>2001:0DB8:0000:0000:0000:0000:0000:0001</code></p><h4>Short karne ke 2 rules</h4><ol><li><b>Leading zeros hata do</b> har group se: 0DB8 → DB8, 0000 → 0.</li><li><b>Ek ya zyada continuous all-zero groups</b> ko <code>::</code> se badlo, <b>poore address mein sirf ek baar</b> (warna ambiguity).</li></ol><pre>2001:0DB8:0000:0000:0000:0000:0000:0001
+→ 2001:DB8:0:0:0:0:0:1
+→ 2001:DB8::1
+
+FE80:0000:0000:0000:0202:B3FF:FE1E:8329 → FE80::202:B3FF:FE1E:8329</pre><p>Prefix: /64 normal LAN. Network 64 bit + Interface ID 64 bit. ISP aam taur pe /48 ya /56 deta hai.</p><h4>Address types</h4>`+tbl([["Type","Range","Matlab"],["Global Unicast","2000::/3 (2xxx, 3xxx)","Public, internet pe route hota hai"],["Unique Local","FC00::/7 (practically FD00::/8)","Private (IPv4 192.168 jaisa), internet pe nahi"],["Link-Local","FE80::/10","Sirf same link pe, <b>har IPv6 interface pe automatic</b>, router se bahar nahi jaata. Routing protocols aur NDP isse use karte hain"],["Multicast","FF00::/8","FF02::1 = all nodes, FF02::2 = all routers, FF02::5 = OSPF routers, FF02::A = EIGRP"],["Anycast","Unicast range se","Kai devices ka same address, nearest ko packet"],["Loopback","::1/128","Apna device"],["Unspecified","::/128","Abhi address nahi mila"],["Default route","::/0","Baaki sab"]])+`<h4>Interface ko address kaise milta hai</h4><ul><li><b>Static</b>: manual config.</li><li><b>SLAAC</b> (Stateless Address Auto-Configuration): Router <b>RA</b> (Router Advertisement) mein prefix batata hai, host khud interface ID banake address bana leta hai. DHCP server nahi chahiye.</li><li><b>Stateless DHCPv6</b>: address SLAAC se, DNS jaisi extra info DHCPv6 se.</li><li><b>Stateful DHCPv6</b>: poora address DHCPv6 server se (IPv4 DHCP jaisa).</li></ul><h4>EUI-64 (MAC se interface ID)</h4><p>MAC 48 bit hai, interface ID 64 bit. Steps: (1) MAC ko beech se do hisson mein todo. (2) Beech mein <b>FFFE</b> daalo. (3) <b>7th bit flip</b> karo (U/L bit).</p><pre>MAC:        00:1A:2B:3C:4D:5E
+Split:      001A2B | 3C4D5E
+FFFE:       001A2B FFFE 3C4D5E  → 001A:2BFF:FE3C:4D5E
+7th bit flip: pehla byte 00 = 0000 0000 → 0000 0010 = 02
+Interface ID: 021A:2BFF:FE3C:4D5E
+Prefix 2001:DB8:1:1::/64 → 2001:DB8:1:1:21A:2BFF:FE3C:4D5E</pre><h4>IPv4 se kya alag hai</h4><ul><li><b>Broadcast nahi</b>. Uski jagah multicast.</li><li><b>ARP nahi</b>, uski jagah <b>NDP</b> (Neighbor Discovery Protocol, ICMPv6 use karta hai): <b>NS</b>/<b>NA</b> (MAC dhoondna, ARP jaisa), <b>RS</b>/<b>RA</b> (router discovery), <b>DAD</b> (Duplicate Address Detection). Solicited-node multicast FF02::1:FFxx:xxxx.</li><li>Header <b>fixed 40 byte</b>, simple. Fragmentation sirf source karta hai. Header checksum nahi.</li><li>NAT ki zaroorat nahi (par NAT64 transition ke liye).</li></ul><h4>Transition methods (IPv4 se IPv6)</h4><ul><li><b>Dual stack</b>: device pe dono IPv4 aur IPv6 (sabse common).</li><li><b>Tunneling</b>: IPv6 packet ko IPv4 ke andar daal ke bhejna.</li><li><b>Translation (NAT64)</b>: IPv6 ↔ IPv4 badalna.</li></ul><h4>Config aur verify</h4><pre>R1(config)# ipv6 unicast-routing                (router ko IPv6 route karne do, zaroori!)
+R1(config)# interface g0/0
+R1(config-if)# ipv6 address 2001:db8:1::1/64
+R1(config-if)# ipv6 address fe80::1 link-local   (manual link-local)
+R1(config-if)# ipv6 address 2001:db8:1::/64 eui-64
+R1(config-if)# no shutdown
+R1(config)# ipv6 route 2001:db8:2::/64 2001:db8:12::2     (static route)
+R1(config)# ipv6 route ::/0 2001:db8:12::2                 (default)
+
+R1# show ipv6 interface brief
+R1# show ipv6 route
+R1# show ipv6 neighbors
+R1# ping 2001:db8:2::1</pre><div class="exam"><code>ipv6 unicast-routing</code> ke bina router sirf host ki tarah behave karta hai, route nahi karta. Link-local FE80::/10 hai. Global unicast 2000::/3.</div>`],
+
+["ICMP, Ping aur Traceroute (Verification Tools)",P("<b>ICMP</b> (Internet Control Message Protocol) network ka <b>messenger</b> hai. Ye data nahi le jaata, balki errors aur status batata hai. IP ke upar chalta hai (Layer 3).")+`<h4>Ping kaise kaam karta hai</h4><p>Ping ek <b>ICMP Echo Request</b> (type 8) bhejta hai. Samne wala <b>Echo Reply</b> (type 0) deta hai. Reply aaya = us tak raasta aur wapsi dono theek.</p><h4>Router pe ping ke symbols</h4>`+tbl([["Symbol","Matlab"],["!","Reply mila, success"],[".","Timeout, reply nahi aaya (raasta kharab, ACL, device off)"],["U","Destination unreachable (router ke paas us network ka route nahi)"],["M","Could not fragment"],["?","Unknown packet"]])+`<h4>Traceroute</h4><p>Raaste mein har router (hop) dikhata hai. <b>Trick:</b> Pehla packet <b>TTL=1</b> ke saath. Pehla router TTL ghata ke 0 kar deta hai, drop karta hai aur <b>ICMP Time Exceeded</b> bhejta hai (isse router ka IP pata chalta hai). Phir TTL=2, 3... Aise har hop ka pata. <b>TTL</b> (Time To Live) loop se bachata hai, har router pe 1 ghatta hai, 0 hone par packet drop.</p><pre>Router# ping 10.0.12.2
+Router# ping 10.0.12.2 source g0/0          (extended: kis interface se bhejna)
+Router# traceroute 8.8.8.8
+C:\\&gt; ping 8.8.8.8      C:\\&gt; tracert 8.8.8.8      C:\\&gt; ping -t 8.8.8.8 (lagatar)</pre><h4>Common ICMP types</h4>`+tbl([["Type","Naam"],["0","Echo Reply"],["3","Destination Unreachable"],["5","Redirect"],["8","Echo Request"],["11","Time Exceeded (TTL 0)"]])+`<h4>Troubleshooting ka sahi order (bottom-up)</h4><ol><li>Pehle <b>127.0.0.1</b> ping (apna TCP/IP stack theek?).</li><li>Apna IP ping (NIC theek).</li><li><b>Default gateway</b> ping (local network theek).</li><li><b>Remote IP</b> ping (e.g. 8.8.8.8): routing theek.</li><li><b>Naam</b> ping (google.com): DNS theek.</li></ol><p>Jahan fail hua wahi problem hai. Is tarike ko <b>bottom-up</b> (Layer 1 se upar) kehte hain. Alternatives: <b>top-down</b> (application se neeche), <b>divide-and-conquer</b> (beech se shuru).</p>`],
+
+["Wireless Fundamentals",P("Wireless mein data <b>radio waves</b> (electromagnetic signal) se hawa mein jaata hai. Cable nahi, isliye mobility milti hai, par security aur interference ki problem hoti hai.")+`<h4>Frequency bands</h4>`+tbl([["","2.4 GHz","5 GHz","6 GHz (Wi-Fi 6E)"],["Range","Zyada (deewar paar karta hai)","Kam","Aur kam"],["Speed","Kam","Zyada","Sabse zyada"],["Channels","Sirf 3 non-overlapping: <b>1, 6, 11</b>","Bahut zyada non-overlapping","Aur zyada"],["Interference","Bahut (microwave, Bluetooth, padosi ka Wi-Fi)","Kam","Bahut kam"]])+`<p><b>Channel</b>: band ka ek hissa. Padosi APs ko alag channel dena chahiye warna <b>co-channel interference</b>. 2.4 GHz mein channels overlap karte hain, isliye <b>1, 6, 11</b> hi use karo.</p><h4>Wi-Fi standards (IEEE 802.11)</h4>`+tbl([["Standard","Naam","Band","Max speed (approx)","Khaas"],["802.11a","-","5 GHz","54 Mbps","Pehla 5 GHz"],["802.11b","-","2.4 GHz","11 Mbps","Purana"],["802.11g","-","2.4 GHz","54 Mbps","b ke saath compatible"],["802.11n","Wi-Fi 4","2.4 + 5","600 Mbps","<b>MIMO</b> (kai antenna)"],["802.11ac","Wi-Fi 5","5 GHz","~3.5-6.9 Gbps","<b>MU-MIMO</b> (downlink)"],["802.11ax","Wi-Fi 6/6E","2.4, 5 (6E: +6)","~9.6 Gbps","<b>OFDMA</b>, MU-MIMO up+down, efficient, bheed mein better"]])+`<h4>Zaroori shabd</h4><ul><li><b>SSID</b>: Wi-Fi network ka naam (jo tum list mein dekhte ho).</li><li><b>BSSID</b>: AP ke radio ka MAC address.</li><li><b>BSS</b> (Basic Service Set): ek AP + uske clients. <b>ESS</b> (Extended): kai APs, same SSID, roaming possible. <b>IBSS</b> (ad-hoc): bina AP ke seedha device-to-device.</li><li><b>Roaming</b>: client ek AP se dusre pe jaata hai bina connection toote. Same SSID + overlap ~15-20% coverage.</li><li><b>RSSI</b>: signal strength (dBm, −30 behtar, −80 kharab). <b>SNR</b> (Signal-to-Noise Ratio): signal minus noise, jitna zyada utna acha.</li><li><b>Channel width</b>: 20/40/80/160 MHz. Chauda = tez par interference zyada.</li><li><b>Antenna</b>: <b>Omnidirectional</b> (sab taraf, ghar/office), <b>Directional</b> (Yagi, patch - ek taraf, long-range point-to-point). <b>dBi</b> gain.</li></ul><h4>Client AP se kaise jude (association)</h4><ol><li><b>Probe/Beacon</b>: AP beacon bhejta hai ya client probe request.</li><li><b>Authentication</b> (open ya security key).</li><li><b>Association</b>: client AP ke saath jud jaata hai.</li></ol><p>Wi-Fi <b>half-duplex</b> hai aur <b>CSMA/CA</b> use karta hai: bolne se pehle suno, ack lo.</p><div class="exam">"Kaun se channels 2.4 GHz mein non-overlapping hain?" = 1, 6, 11. "Kaun sa standard OFDMA use karta hai?" = 802.11ax (Wi-Fi 6).</div>`],
+
+["Virtualization, Containers aur Cloud",P("<b>Virtualization</b> = ek physical machine pe kai virtual machines (VM) chalana. Har VM ko lagta hai ki wo alag computer hai. Fayda: hardware/bijli bachti hai, jaldi naya server, easy backup.")+`<ul><li><b>Hypervisor</b>: wo software jo VMs banata/chalata hai. <b>Type 1</b> (bare-metal, seedha hardware pe): VMware ESXi, Hyper-V, KVM, Xen. Data center mein. <b>Type 2</b> (OS ke upar chalta hai): VirtualBox, VMware Workstation. Laptop pe.</li><li><b>VM</b>: poora guest OS + apps. Bhaari (GBs), minutes mein boot.</li><li><b>Container</b> (Docker, Kubernetes): sirf app + libraries, <b>host OS ka kernel share</b>. Halka (MBs), seconds mein start. Microservices ke liye.</li><li><b>Virtual switch (vSwitch)</b>: hypervisor ke andar VMs ko jodta hai. <b>VRF</b>: ek router mein kai alag virtual routing tables (alag customers).</li></ul><h4>Cloud computing</h4>`+tbl([["Service","Tum kya manage karte ho","Example"],["<b>IaaS</b>","OS, apps, data (provider: hardware)","AWS EC2, Azure VM"],["<b>PaaS</b>","Sirf app + data","Heroku, Azure App Service"],["<b>SaaS</b>","Kuch nahi, sirf use karo","Gmail, Office 365, Salesforce"]])+`<p><b>Cloud ki khasiyat</b>: on-demand self-service, broad access, resource pooling, rapid elasticity, measured service (pay-as-you-go). <b>Deployment</b>: Public, Private, Hybrid (dono ka mix), Community.</p>`],
+
+["Basic Verification Commands (Cheat)",tbl([["Command","Kya dikhata hai"],["<code>show ip interface brief</code>","Saare interfaces ka IP aur status (sabse zyada use hone wala)"],["<code>show interfaces</code>","Detail, errors, duplex, speed"],["<code>show running-config</code>","Abhi ki config"],["<code>show version</code>","IOS version, uptime, RAM, config register"],["<code>show ip route</code>","Routing table"],["<code>show mac address-table</code>","Switch ki MAC table"],["<code>show vlan brief</code>","VLANs aur unke ports"],["<code>show cdp neighbors</code>","Direct padosi devices"],["<code>ping / traceroute</code>","Reachability, path"],["<code>show arp</code>","ARP table"],["<code>show flash:</code>","IOS files"],["<code>show history</code>","Pichhle commands"]])]
+);
+M.push(["2. Network Access (20%)",[
+["VLAN: Poori Kahani",D(560,210,[[210,10,140,36,"Switch SW1"],[20,150,100,34,"PC1 VLAN10"],[150,150,100,34,"PC2 VLAN10"],[310,150,100,34,"PC3 VLAN20"],[440,150,100,34,"PC4 VLAN20"]],[[230,46,70,150],[250,46,200,150],[310,46,360,150],[330,46,490,150]],[[30,120,"Sales (VLAN 10)"],[350,120,"HR (VLAN 20)"]])+P("<b>Problem:</b> Ek office mein ek switch pe 100 PCs (Sales, HR, Accounts). Switch ek hi <b>broadcast domain</b> banata hai. Koi bhi ek PC broadcast kare (ARP, DHCP) to <b>saare 100 PC</b> ko milta hai. Network slow, aur security kharab (Sales wala HR ka traffic sniff kar sakta hai).")+P("<b>Solution: VLAN (Virtual LAN).</b> Ek physical switch ko software se kai <b>virtual switches</b> mein baant do. Jaise ek building ke alag floors: ek floor ki awaaz dusre floor tak nahi jaati.")+`<h4>VLAN ke fayde</h4><ul><li><b>Broadcast kam</b>: har VLAN ka apna broadcast domain.</li><li><b>Security</b>: alag departments alag VLANs, beech mein router/firewall rules.</li><li><b>Flexibility</b>: user kahin bhi baithe, VLAN same. Physical shifting nahi.</li><li><b>Easy management</b>: logical grouping.</li></ul><h4>Rules</h4><ul><li><b>1 VLAN = 1 IP subnet</b> (VLAN10 = 192.168.10.0/24, VLAN20 = 192.168.20.0/24).</li><li>Alag VLAN ke devices ek dusre se <b>sirf router/L3 switch</b> ke through baat kar sakte hain.</li><li>VLAN IDs: <b>1-1005 normal</b>, 1006-4094 extended. VLAN 1 default hai (sab ports usi mein). 1002-1005 reserved. Real network mein VLAN 1 use na karo.</li></ul><h4>VLAN ke types</h4>`+tbl([["Type","Kaam"],["Data VLAN","Normal users"],["Default VLAN","VLAN 1, shuru mein sab ports isi mein"],["Native VLAN","Trunk pe bina tag ke jaane wala VLAN"],["Management VLAN","Switch ka remote IP (SSH karne ke liye)"],["Voice VLAN","IP phone ka traffic, QoS ke saath"],["Black-hole VLAN","Unused ports ko yahan daal ke shutdown (security)"]])+`<h4>Config (step by step)</h4><ol><li>VLAN banao + naam. 2. Port ko <b>access</b> mode. 3. Port ko VLAN assign. 4. Verify.</li></ol><pre>SW1(config)# vlan 10
+SW1(config-vlan)# name SALES
+SW1(config-vlan)# vlan 20
+SW1(config-vlan)# name HR
+SW1(config-vlan)# exit
+SW1(config)# interface range fa0/1 - 5
+SW1(config-if-range)# switchport mode access
+SW1(config-if-range)# switchport access vlan 10
+
+SW1# show vlan brief
+SW1# show interfaces fa0/1 switchport</pre><h4>Voice VLAN (IP phone + PC ek port pe)</h4><pre>interface fa0/10
+ switchport mode access
+ switchport access vlan 10         (PC ke liye data VLAN)
+ switchport voice vlan 150         (phone ke liye)</pre><div class="warn">(1) VLAN assign kiya par banaya nahi: modern IOS khud bana deta hai par naam nahi hota. (2) VLAN database <b>vlan.dat</b> file mein hota hai (flash mein), running-config mein nahi. Mitane ke liye <code>delete flash:vlan.dat</code> + reload. (3) Port ko VLAN dene par us VLAN mein jo PCs hain unka subnet alag rakhna na bhoolo.</div>`],
+
+["Trunking, 802.1Q aur DTP",P("<b>Sawal:</b> 2 switches mein dono ke paas VLAN10 aur VLAN20 hai. Kya har VLAN ke liye alag cable? 100 VLAN = 100 cables? Nahi. Ek hi cable pe saari VLANs bhejte hain, usse <b>Trunk</b> kehte hain.")+P("Par receiver ko kaise pata chale frame kis VLAN ka hai? Frame par ek <b>tag</b> lagate hain, jaise courier parcel pe pin-code sticker.")+`<h4>802.1Q tagging</h4><ul><li>Ethernet frame mein <b>4 byte ka tag</b> insert hota hai: <b>12-bit VLAN ID</b> (isliye 4096 VLANs) + 3-bit priority (CoS, QoS ke liye) + 1 bit DEI + 16-bit TPID (0x8100).</li><li>Sender switch tag lagata hai, receiver switch padh ke sahi VLAN mein deta hai aur <b>tag hata deta hai</b>. End device ko tag kabhi nahi dikhta.</li><li>Cisco ka purana ISL ab nahi chalta, sirf <b>802.1Q</b> (open standard).</li></ul><h4>Native VLAN</h4><p>Trunk par ek VLAN ka traffic <b>bina tag</b> ke jaata hai: Native VLAN (default VLAN 1). Dono taraf <b>same</b> hona chahiye, warna "native VLAN mismatch" (CDP error) aur <b>VLAN hopping attack</b> ka risk. Best practice: ek unused VLAN (99) native banao.</p><h4>Trunk config</h4><pre>SW1(config)# interface g0/1
+SW1(config-if)# switchport mode trunk
+SW1(config-if)# switchport trunk native vlan 99
+SW1(config-if)# switchport trunk allowed vlan 10,20,99
+SW1(config-if)# switchport nonegotiate         (DTP band)
+
+SW1# show interfaces trunk
+SW1# show interfaces g0/1 switchport</pre><p>Naye IOS (3560/3750 etc.) mein pehle <code>switchport trunk encapsulation dot1q</code> bhi lagani pad sakti hai. 2960 mein ye command nahi hoti (sirf dot1q).</p><h4>DTP (Dynamic Trunking Protocol)</h4><p>Cisco ka protocol jo dono switches ke beech khud trunk bana deta hai (negotiate).</p>`+tbl([["Mode","Matlab"],["dynamic auto","Samne wala bole to trunk, khud pehle nahi bolta (passive)"],["dynamic desirable","Khud trunk banane ki koshish (active)"],["trunk","Hamesha trunk (aur DTP frames bhejta hai)"],["access","Hamesha access"]])+tbl([["Switch A \\ B","auto","desirable","trunk","access"],["<b>auto</b>","Access","Trunk","Trunk","Access"],["<b>desirable</b>","Trunk","Trunk","Trunk","Access"],["<b>trunk</b>","Trunk","Trunk","Trunk","Mismatch (galat)"]])+`<div class="exam">auto + auto = <b>access</b> (trunk nahi banta). Security ke liye dono taraf <code>mode trunk</code> + <code>nonegotiate</code>, aur user ports pe <code>mode access</code>.</div><h4>Trunk troubleshooting checklist</h4><ol><li>Interface up/up? 2. Dono taraf mode trunk? 3. Native VLAN same? 4. Allowed VLAN list mein VLAN hai? 5. VLAN dono switches par exist karti hai?</li></ol>`],
+
+["Inter-VLAN Routing: ROAS aur SVI",P("VLAN10 aur VLAN20 alag subnets hain. Unke beech baat <b>Layer 3</b> device (router ya L3 switch) hi kara sakta hai. 3 tarike:")+`<ol><li><b>Legacy</b>: router ke har VLAN ke liye alag physical port (bekaar, ports waste).</li><li><b>Router-on-a-Stick (ROAS)</b>: router ka ek physical port, switch se <b>trunk</b>. Router par har VLAN ke liye <b>sub-interface</b>.</li><li><b>L3 Switch SVI</b>: switch khud routing karta hai (best, tez).</li></ol><h4>1) Router-on-a-Stick</h4>`+D(560,150,[[10,50,70,34,"PC1 V10"],[10,100,70,34,"PC2 V20"],[200,60,100,40,"Switch"],[430,60,110,40,"Router (ROAS)"]],[[80,67,200,75],[80,117,200,90],[300,80,430,80]],[[320,70,"Trunk"],[320,100,"g0/0.10 + g0/0.20"]])+`<pre>! Switch: router wala port trunk
+SW1(config)# interface g0/24
+SW1(config-if)# switchport mode trunk
+
+! Router: physical interface ON, IP nahi. Sub-interfaces par IP
+R1(config)# interface g0/0
+R1(config-if)# no shutdown
+R1(config)# interface g0/0.10
+R1(config-subif)# encapsulation dot1q 10
+R1(config-subif)# ip address 192.168.10.1 255.255.255.0
+R1(config)# interface g0/0.20
+R1(config-subif)# encapsulation dot1q 20
+R1(config-subif)# ip address 192.168.20.1 255.255.255.0
+! Native VLAN ho to: encapsulation dot1q 99 native
+
+R1# show ip route
+R1# show ip interface brief</pre><p>PC1 ka gateway = 192.168.10.1, PC2 ka = 192.168.20.1. Sub-interface number VLAN se match karna zaroori nahi par achhi practice hai. <b>Drawback:</b> ek link sab VLAN ka traffic le jaata hai, bottleneck.</p><h4>2) L3 Switch with SVI</h4><pre>SW1(config)# ip routing                       (L3 switch mein routing ON, zaroori)
+SW1(config)# vlan 10
+SW1(config)# vlan 20
+SW1(config)# interface vlan 10
+SW1(config-if)# ip address 192.168.10.1 255.255.255.0
+SW1(config-if)# no shutdown
+SW1(config)# interface vlan 20
+SW1(config-if)# ip address 192.168.20.1 255.255.255.0
+SW1(config-if)# no shutdown
+
+! Routed port (router jaisa port) banana
+SW1(config)# interface g0/1
+SW1(config-if)# no switchport
+SW1(config-if)# ip address 10.0.0.1 255.255.255.252</pre><div class="warn">SVI tabhi UP hota hai jab (1) VLAN exist kare aur (2) us VLAN mein kam se kam ek active access port ya trunk allowed ho. Aur <code>ip routing</code> bhoolna mat.</div><h4>Troubleshooting</h4><ul><li>Same VLAN ping hota hai par alag VLAN nahi? Gateway check, sub-interface encapsulation, trunk allowed vlan.</li><li>PC ka gateway galat/nahi diya? Alag subnet ko ping fail.</li></ul>`],
+
+["STP: Spanning Tree Protocol (Loop Se Bachaav)",P("<b>Problem:</b> Redundancy ke liye 2 switches ke beech 2 cables lagate hain, ek fail ho to dusra chale. Par Layer 2 mein ek badi dikkat hai: Ethernet frame mein <b>TTL hota hi nahi</b>. Loop bana to broadcast frame <b>hamesha ghoomta rahega</b>.")+`<h4>Loop se kya bigadta hai</h4><ul><li><b>Broadcast storm</b>: ek broadcast ghoom-ghoom ke copies badhata hai, bandwidth/CPU khatam, network band.</li><li><b>MAC table instability</b>: ek hi MAC alag-alag ports se baar baar seekhi jaati hai.</li><li><b>Duplicate frames</b>.</li></ul><p><b>Solution: STP (802.1D)</b>. Physical redundancy rakhta hai par <b>kuch ports ko logically block</b> karke loop-free <b>tree</b> banata hai. Active link fail ho to blocked port khul jaata hai.</p><h4>STP 3 steps mein</h4><ol><li><b>Root Bridge</b> chuno (poore network ka boss).</li><li>Har non-root switch par <b>1 Root Port</b> (root tak sabse sasta raasta).</li><li>Har segment (link) par <b>1 Designated Port</b>. Bacha hua = <b>Blocked/Alternate</b>.</li></ol><h4>Step 1: Root Bridge election</h4><p>Switches <b>BPDU</b> (Bridge Protocol Data Unit) har 2 second mein bhejte hain. <b>Bridge ID = Priority (default 32768) + VLAN ID (extended system ID) + MAC address</b>. <b>Sabse chhota Bridge ID jeetta hai</b>. Priority same ho to sabse chhota MAC.</p>`+D(560,190,[[220,10,120,34,"SW1 (ROOT)"],[40,130,120,34,"SW2"],[400,130,120,34,"SW3"]],[[260,44,110,130],[300,44,450,130],[160,147,400,147,1]],[[150,90,"Root port"],[390,90,"Root port"],[250,170,"Blocked port yahan (SW3 side)"]])+`<div class="tip"><b>Example:</b> SW1 (32768, MAC AAAA), SW2 (32768, BBBB), SW3 (4096, CCCC). Winner = <b>SW3</b> (priority sabse kam). Priority hamesha <b>4096 ke multiples</b> mein (0, 4096, 8192...).</div><h4>Step 2 &amp; 3: Roles</h4><ul><li><b>Root Port (RP)</b>: non-root switch par root tak lowest <b>total path cost</b> wala port. Tie: lowest sender BID, phir lowest sender port ID.</li><li><b>Designated Port (DP)</b>: har segment par root tak sabse sasta port. <b>Root bridge ke saare ports DP</b> hote hain.</li><li><b>Non-designated / Alternate (Blocked)</b>: baaki. Frames forward nahi, sirf BPDU sunte.</li></ul><p><b>Cost</b> (link jitni tez, utni kam cost):</p>`+tbl([["Speed","STP cost (short)","RSTP cost (long)"],["10 Mbps","100","2,000,000"],["100 Mbps","19","200,000"],["1 Gbps","4","20,000"],["10 Gbps","2","2,000"]])+`<h4>Port states (classic STP)</h4>`+tbl([["State","Kaam","Time"],["Blocking","Sirf BPDU sunta","20 s (Max Age)"],["Listening","BPDU bhejta/sunta, MAC seekhta nahi","15 s (Forward Delay)"],["Learning","MAC seekhta, frame forward nahi","15 s"],["Forwarding","Normal kaam","-"],["Disabled","Admin down","-"]])+`<p>Classic STP converge hone mein <b>30-50 second</b> leta hai (bahut slow).</p><h4>Is topic ko padhna (show spanning-tree)</h4><pre>SW2# show spanning-tree vlan 1
+VLAN0001
+  Root ID    Priority 4097  Address 0001.AAAA...   ← root ki jaankari
+             Cost 19  Port 1(Fa0/1)               ← mera root port
+  Bridge ID  Priority 32769 (32768 + vlan 1)      ← meri apni BID
+Interface  Role Sts Cost Prio.Nbr Type
+Fa0/1      Root FWD 19   128.1   P2p
+Fa0/2      Altn BLK 19   128.2   P2p</pre><p>"This bridge is the root" likha ho to wo root hai. Role: Root/Desg/Altn. Status: FWD/BLK.</p>`],
+
+["RSTP aur STP Protection Features",P("<b>RSTP (802.1w)</b> = fast STP. Convergence <b>kuch second</b> mein (kabhi 1-2 s).")+`<h4>RSTP vs STP</h4><ul><li>Port states sirf 3: <b>Discarding</b> (STP ke Blocking+Listening+Disabled), <b>Learning</b>, <b>Forwarding</b>.</li><li>Naye roles: <b>Alternate</b> (root port ka backup, turant forwarding), <b>Backup</b> (designated port ka backup, same segment).</li><li>Switches <b>BPDU khud generate</b> karte hain har hello (2 s). 3 hello miss = neighbor dead (6 s).</li><li>Edge ports (PortFast) turant forwarding. Point-to-point link par proposal/agreement se tez.</li></ul><h4>Cisco versions</h4>`+tbl([["Mode","Matlab"],["<b>PVST+</b>","Har VLAN ka alag STP instance, classic speed (Cisco default)"],["<b>Rapid PVST+</b>","Har VLAN ka alag RSTP. <b>CCNA mein yehi config karte hain</b>"],["MST (802.1s)","Kai VLANs ko ek instance mein map, resource bachata hai"]])+`<p><b>Load balancing:</b> Rapid PVST+ mein VLAN 10 ka root SW1 aur VLAN 20 ka root SW2 rakho. Dono uplinks use honge, koi idle nahi.</p><h4>Protection features</h4><ul><li><b>PortFast</b>: end-device (PC/server) port ko turant forwarding mein daalta hai, 30 sec wait nahi. Sirf access ports par.</li><li><b>BPDU Guard</b>: PortFast port par agar BPDU aaye (kisi ne switch laga diya) to port <b>err-disable</b> (shutdown) ho jaata hai. Loop se bachata hai.</li><li><b>BPDU Filter</b>: BPDU bhejna/lena band (dhyaan se).</li><li><b>Root Guard</b>: kisi bahari/galat switch ko root banne se rokta hai (superior BPDU aaye to port root-inconsistent).</li><li><b>Loop Guard</b>: BPDU achanak aana band ho jaye (unidirectional link) to blocked port ko forwarding mein jaane se rokta hai.</li></ul><pre>SW1(config)# spanning-tree mode rapid-pvst
+SW1(config)# spanning-tree vlan 1,10,20 root primary      (priority 24576 ya kam kar deta hai)
+SW1(config)# spanning-tree vlan 10 priority 4096            (manual)
+SW2(config)# spanning-tree vlan 20 root secondary
+
+SW1(config)# interface range fa0/1 - 20
+SW1(config-if-range)# spanning-tree portfast
+SW1(config-if-range)# spanning-tree bpduguard enable
+! ya globally:
+SW1(config)# spanning-tree portfast default
+SW1(config)# spanning-tree portfast bpduguard default
+
+SW1# show spanning-tree summary
+SW1# show spanning-tree interface fa0/1 detail
+! err-disable se wapas:
+SW1(config-if)# shutdown
+SW1(config-if)# no shutdown</pre><div class="exam">Sawal style: "Naya switch lagaya aur network down ho gaya." Reason: naye switch ki priority kam thi aur wo root ban gaya. Fix: root bridge manually fix karo (primary/priority) + Root Guard.</div>`],
+
+["EtherChannel: Links Ko Jodna",P("<b>Problem:</b> 2 switches ke beech 4 cables. STP 3 ko block karta hai, sirf 1 chalta hai. Paisa waste. <b>Solution:</b> 4 cables ko ek <b>logical link</b> (Port-Channel) bana do. STP ise ek link samajhta hai, isliye kuch block nahi hota.")+`<h4>Fayde</h4><ul><li><b>Bandwidth badhta hai</b>: 4×1 Gbps = 4 Gbps (traffic hash se alag links pe baantta hai, ek single flow ek hi link use karta hai).</li><li><b>Redundancy</b>: ek cable toota to baaki chalte rehte hain, STP recalculate nahi.</li><li>Ek hi Port-channel interface par config.</li></ul><h4>Teen protocols</h4>`+tbl([["Protocol","Standard","Modes","Kab banta hai"],["<b>LACP</b> (802.3ad)","Open","active, passive","active-active ya active-passive"],["<b>PAgP</b>","Cisco","desirable, auto","desirable-desirable ya desirable-auto"],["<b>Static</b>","-","on","on-on (negotiation nahi, risky)"]])+`<div class="exam">passive-passive aur auto-auto kabhi nahi banta (dono sunte rehte, koi shuru nahi karta). <b>on</b> sirf <b>on</b> ke saath. LACP aur PAgP aapas mein mix nahi hote.</div><h4>Rules</h4><ul><li>Saare member ports ki <b>speed, duplex, VLAN/trunk mode, native VLAN, allowed VLANs</b> same.</li><li>Max <b>8 active</b> links ek bundle mein (LACP mein 16 par 8 standby).</li><li>Port-channel interface par config karo, member ports par nahi (baad mein).</li></ul><pre>SW1(config)# interface range g0/1 - 2
+SW1(config-if-range)# channel-group 1 mode active          (LACP)
+SW1(config-if-range)# exit
+SW1(config)# interface port-channel 1
+SW1(config-if)# switchport mode trunk
+SW1(config-if)# switchport trunk allowed vlan 10,20
+
+SW1# show etherchannel summary
+SW1# show interfaces port-channel 1
+SW1# show etherchannel port-channel
+! Load-balancing method
+SW1(config)# port-channel load-balance src-dst-ip</pre><p><b>show etherchannel summary</b> flags: <b>SU</b> = Layer 2 + In use (sahi). <b>SD</b> = down. <b>P</b> = bundled in port-channel. <b>I</b> = stand-alone (galat config). <b>s</b> = suspended.</p><div class="warn">Ek taraf active, doosri taraf on rakhoge to nahi banega. Dono taraf channel-group number same hona zaroori nahi par achha rakho. Members ki settings mismatch hone par port <b>suspended</b>.</div>`],
+
+["CDP aur LLDP (Padosi Ko Pehchano)",P("Kabhi tumhe ek switch mile aur pata na ho ki wo kis se juda hai. <b>Neighbor discovery protocols</b> <b>directly connected</b> devices ki info batate hain: naam, model, port, IP, IOS version.")+tbl([["","CDP","LLDP"],["Owner","Cisco (proprietary)","IEEE 802.1AB (open, multi-vendor)"],["Layer","2 (multicast frame)","2"],["Update timer","60 s","30 s"],["Hold timer","180 s","120 s"],["Default","ON (Cisco devices)","OFF (enable karo)"]])+`<pre>show cdp neighbors
+show cdp neighbors detail         (neighbor ka IP, IOS bhi)
+show cdp interface
+Switch(config)# no cdp run           (poori tarah band)
+Switch(config-if)# no cdp enable     (ek port par band)
+
+Switch(config)# lldp run
+Switch(config-if)# lldp transmit
+Switch(config-if)# lldp receive
+show lldp neighbors detail</pre><div class="tip"><b>Security:</b> CDP/LLDP attacker ko network ka naksha de sakte hain. Internet-facing aur user ports par band rakho. CDP sirf directly connected neighbor dikhata hai (do hop door nahi). Isse <b>topology discovery</b> aur troubleshooting aasan hoti hai.</div>`],
+
+["Wireless Architectures aur AP Modes",P("Ek ghar mein ek hi AP chalta hai. Bade campus mein 500 APs ko ek ek karke config karna pagalpan hai. Isliye alag-alag architectures hain.")+`<h4>3 architectures</h4>`+tbl([["Type","Kaise","Kab"],["<b>Autonomous AP</b>","Har AP khud independent. Alag alag config. Management mushkil","Chhote ghar/shop"],["<b>Cloud-based AP</b>","AP cloud se manage hote hain (Cisco Meraki). Dashboard","Distributed offices, jaldi setup"],["<b>Split-MAC / Controller-based</b>","<b>Lightweight AP (LAP)</b> + <b>WLC</b>. Real-time kaam AP, management kaam WLC","Bade enterprise campus"]])+`<h4>Split-MAC (Lightweight AP + WLC)</h4><ul><li><b>AP</b>: real-time kaam: beacons, probe response, frames encrypt/decrypt, RF.</li><li><b>WLC</b>: management kaam: authentication, roaming, RF management (channel, power), security policies, QoS.</li><li>AP aur WLC ke beech <b>CAPWAP</b> tunnels (UDP 5246 control, 5247 data). Control encrypted (DTLS).</li><li>Fayda: central config, seamless roaming, auto RF.</li></ul>`+D(560,190,[[210,10,140,34,"WLC"],[210,70,140,34,"Switch"],[30,140,110,34,"AP1 (LAP)"],[225,140,110,34,"AP2 (LAP)"],[420,140,110,34,"AP3 (LAP)"]],[[280,44,280,70],[250,104,85,140],[280,104,280,140],[310,104,475,140]],[[300,60,"CAPWAP tunnels"]])+`<h4>AP modes (WLC ke saath)</h4>`+tbl([["Mode","Kaam"],["<b>Local</b>","Default. Client ko serve karta hai + background mein channels scan. Traffic WLC tak tunnel"],["<b>FlexConnect</b>","WAN fail ho to bhi local switching, branch office ke liye"],["<b>Monitor</b>","Sirf scan karta hai (rogue AP, attack detection), clients ko serve nahi"],["<b>Sniffer</b>","Packets capture karke analyzer ko bhejta hai"],["<b>Rogue Detector</b>","Wired network se rogue MACs match karta hai"],["<b>Bridge/Mesh</b>","Do jagah ko wirelessly jodta hai"],["<b>SE-Connect</b>","Spectrum analysis"]])+`<h4>AP ko power aur connect</h4><p>Lightweight AP ko <b>PoE</b> switch se jodo. AP boot hoke DHCP se IP leta hai, WLC ka pata (DHCP option 43 / DNS) leke join karta hai. AP ka switch port <b>access</b> mode (aur FlexConnect/trunk mein trunk).</p><h4>WLC ke ports</h4><ul><li><b>Service port</b>: out-of-band management.</li><li><b>Distribution system ports</b>: data, switch se trunk.</li><li><b>Console</b>, <b>Redundancy port</b>.</li><li><b>LAG</b>: WLC ke ports ko EtherChannel jaisa bundle.</li></ul>`],
+
+["WLC Config aur Management Access",P("WLC ko GUI se configure karna CCNA mein aata hai (screens ke screenshots sawal mein diye jaate hain).")+`<h4>WLC ko access karne ke tarike</h4><ul><li><b>Console</b> (rollover) - first-time setup.</li><li><b>HTTP / HTTPS</b> (web GUI, HTTPS secure).</li><li><b>Telnet / SSH</b> (CLI).</li><li><b>SNMP</b>, aur <b>service port</b> (dedicated management).</li></ul><h4>Naya WLAN (Wi-Fi network) banana, GUI steps</h4><ol><li>Controller GUI mein login.</li><li><b>WLANs → Create New → Go</b>.</li><li><b>Profile name</b> aur <b>SSID</b> daalo, <b>ID</b> number do.</li><li><b>General tab</b>: Status Enabled. <b>Interface/Interface Group</b> = us VLAN ka dynamic interface (jaise vlan10). Pehle <b>Controller → Interfaces</b> mein dynamic interface bana rakho (VLAN ID + IP).</li><li><b>Security tab</b> → <b>Layer 2</b>: <b>WPA2 + AES</b>, Auth Key Mgmt: <b>PSK</b> ya <b>802.1X</b>. PSK mein password daalo (ASCII).</li><li><b>QoS tab</b>: profile (Platinum=voice, Gold=video, Silver=best-effort default, Bronze=background).</li><li><b>Apply</b> karo.</li></ol>`+tbl([["Security option","Kaise","Use"],["WPA2-Personal (PSK)","Ek shared password","Ghar, chhota office"],["WPA2-Enterprise (802.1X)","Har user ka apna username/password, RADIUS server (ISE) se","Company"],["WPA3","SAE, naya aur safe","Naye devices"]])+`<div class="tip">Samjho: SSID → WLAN → Interface (VLAN) → Subnet. Client Wi-Fi se juda, WLC us client ko ek VLAN/subnet mein daalta hai.</div>`]
+]]);
+M.push(["3. IP Connectivity (25%)",[
+["Routing Basics: Router Packet Ko Kaise Bhejta Hai",P("Ye module CCNA ka <b>sabse bada hissa (25%)</b> hai. Routing = packet ko source se destination tak sahi raaste se pahunchana.")+`<h4>Router ka decision (step by step)</h4><ol><li>Packet aaya. Router frame ka <b>Layer 2 header hata</b> deta hai (MAC check hua).</li><li><b>Destination IP</b> padhta hai.</li><li><b>Routing table</b> mein is IP ke liye <b>best match</b> dhoondta hai.</li><li>Match mila to <b>next-hop</b> aur <b>exit interface</b> pata chalta hai. Match nahi mila aur default route bhi nahi to packet <b>drop</b> + ICMP unreachable.</li><li>TTL 1 ghatata hai, naya Layer 2 header (next-hop ka MAC, ARP se) lagata hai, bahar bhejta hai.</li></ol><h4>Routing table mein routes kahan se aate hain</h4><ul><li><b>Connected</b> (C): router ke interface ka network (interface up + IP ho to khud aa jaata hai).</li><li><b>Local</b> (L): interface ka /32 host route (khud ka IP).</li><li><b>Static</b> (S): admin ne manually daala.</li><li><b>Dynamic</b>: routing protocol (OSPF=O, EIGRP=D, RIP=R, BGP=B) se seekha.</li></ul><h4>show ip route padhna</h4><pre>R1# show ip route
+Codes: C - connected, S - static, O - OSPF, D - EIGRP, R - RIP, B - BGP, L - local
+       * - candidate default
+
+Gateway of last resort is 10.0.12.2 to network 0.0.0.0
+
+S*    0.0.0.0/0 [1/0] via 10.0.12.2
+      10.0.0.0/8 is variably subnetted, 4 subnets, 2 masks
+C        10.0.12.0/30 is directly connected, GigabitEthernet0/1
+L        10.0.12.1/32 is directly connected, GigabitEthernet0/1
+O        10.0.23.0/30 [110/2] via 10.0.12.2, 00:05:21, GigabitEthernet0/1
+C     192.168.1.0/24 is directly connected, GigabitEthernet0/0</pre><p><b>[110/2]</b> = [Administrative Distance / Metric]. <b>via 10.0.12.2</b> = next-hop. <b>00:05:21</b> = route kitni purani. <b>Gateway of last resort</b> = default route.</p><div class="exam">Connected route tabhi table mein aata hai jab interface <b>up/up</b> ho aur IP laga ho. Interface down to route gayab.</div><h4>Router ke planes</h4><ul><li><b>Control plane</b>: routing table banata (OSPF, ARP...).</li><li><b>Data plane</b>: packets ko table se forward karta (fast hardware).</li><li><b>Management plane</b>: SSH, SNMP, syslog.</li></ul>`],
+
+["Route Selection: Longest Prefix, AD aur Metric",P("Agar ek hi destination ke liye table mein kai routes hon to router kaise chunta hai? <b>3 level</b> ka decision:")+`<ol><li><b>Longest Prefix Match</b>: jiska mask sabse lamba (zyada specific) wahi jeetega, <b>chahe AD ya metric kuch bhi ho</b>.</li><li>Prefix same ho to <b>lowest Administrative Distance (AD)</b> (kaun sa source zyada bharosemand).</li><li>AD bhi same ho (same protocol) to <b>lowest Metric</b>.</li><li>Sab same ho to <b>ECMP</b>: load-balance (OSPF 4 equal-cost paths default).</li></ol><div class="tip"><b>Example:</b> Destination 192.168.1.130. Table mein: 192.168.1.0/24 (OSPF), 192.168.1.128/25 (static), 0.0.0.0/0. Match /25 hai sabse lamba (25 bit). <b>/25 wala route jeetega</b>, chahe OSPF ka AD alag ho.</div><h4>Administrative Distance (AD): chhota = behtar</h4>`+tbl([["Source","AD"],["Connected","0"],["Static (next-hop/interface)","1"],["eBGP","20"],["EIGRP (internal)","90"],["<b>OSPF</b>","<b>110</b>"],["IS-IS","115"],["<b>RIP</b>","<b>120</b>"],["EIGRP (external)","170"],["iBGP","200"],["Unknown/Unusable","255"]])+`<h4>Metric (ek hi protocol ke andar)</h4>`+tbl([["Protocol","Metric"],["RIP","Hop count (max 15, 16 = unreachable)"],["OSPF","Cost = reference bandwidth / interface bandwidth"],["EIGRP","Bandwidth + Delay (default), composite"],["BGP","Path attributes (AS-path, local pref...)"]])+`<h4>Floating static route</h4><p>Static route ka AD badha do (jaise 200) taaki wo sirf tab use ho jab main (OSPF 110) route na ho. Backup ke liye.</p><pre>ip route 192.168.2.0 255.255.255.0 10.0.99.2 200</pre><div class="exam">Kai baar sawal: "OSPF aur static dono se same network mil raha hai, kaun jeetega?" Static (AD 1) &lt; OSPF (110). Par agar <b>prefix length alag</b> hai to longest prefix pehle.</div>`],
+
+["Static Routing aur Default Route",P("<b>Static route</b> = admin manually batata hai ki kisi network tak kaise jana hai. Chhote networks ke liye achha, bahut control, koi protocol overhead nahi, par bade/badalte network mein mushkil (har change manual).")+`<h4>Syntax</h4><pre>ip route &lt;destination-network&gt; &lt;mask&gt; &lt;next-hop-IP  ya  exit-interface&gt; [AD]</pre>`+D(560,110,[[10,35,70,34,"PC1"],[110,35,80,34,"R1"],[270,35,80,34,"R2"],[450,35,70,34,"PC2"]],[[80,52,110,52],[190,52,270,52],[350,52,450,52]],[[100,20,"192.168.1.0/24"],[195,80,"10.0.12.0/30 (R1 .1, R2 .2)"],[400,20,"192.168.2.0/24"]])+`<pre>! R1 ko LAN2 jaanna hai (R2 ke peeche)
+R1(config)# ip route 192.168.2.0 255.255.255.0 10.0.12.2
+! R2 ko LAN1 jaanna hai
+R2(config)# ip route 192.168.1.0 255.255.255.0 10.0.12.1</pre><div class="warn">Routing <b>dono taraf</b> chahiye (aana aur lautna). Sirf ek taraf route ho to ping fail (request pahunchi par reply wapas nahi aayi).</div><h4>Static route ke types</h4><ul><li><b>Network route</b>: poore network ke liye (upar wala).</li><li><b>Host route</b>: ek hi IP, /32. <code>ip route 10.1.1.5 255.255.255.255 10.0.12.2</code></li><li><b>Default route</b>: <code>ip route 0.0.0.0 0.0.0.0 10.0.12.2</code>. "Jo table mein nahi hai wo sab idhar bhejo". Internet ke liye ya stub networks ke liye.</li><li><b>Floating static</b>: AD badha ke backup.</li><li><b>Summary static route</b>: kai networks ko ek route.</li></ul><h4>Next-hop vs Exit interface</h4><ul><li><b>Next-hop IP</b> (e.g. via 10.0.12.2): best practice. Router ko recursive lookup karna padta hai.</li><li><b>Exit interface</b> (e.g. s0/0/0): point-to-point serial ke liye theek. Ethernet par <b>ap use mat karo</b> (har destination ke liye ARP karega, ek ke jagah kai ARP).</li><li><b>Dono saath (fully specified)</b>: Ethernet ke liye best: <code>ip route 192.168.2.0 255.255.255.0 g0/1 10.0.12.2</code></li></ul><h4>IPv6 static route</h4><pre>ipv6 unicast-routing
+ipv6 route 2001:db8:2::/64 2001:db8:12::2
+ipv6 route ::/0 2001:db8:12::2             (default)
+ipv6 route 2001:db8:2::/64 g0/1 fe80::2    (link-local next hop ke saath interface dena zaroori)</pre><h4>Verify</h4><pre>show ip route
+show ip route static
+show ip route 192.168.2.0
+ping 192.168.2.10 source 192.168.1.1
+traceroute 192.168.2.10</pre>`],
+
+["Dynamic Routing Ka Overview",P("Static mein har router par har route manual likhna padta hai. 50 routers? Pagalpan. <b>Dynamic routing protocols</b> routers ko aapas mein baat karke routes <b>khud seekhne</b> dete hain, aur link fail ho to naya raasta khud dhoondte hain.")+`<h4>Classification</h4><ul><li><b>IGP</b> (Interior Gateway Protocol): ek organization/AS ke andar: <b>OSPF, EIGRP, RIP, IS-IS</b>.</li><li><b>EGP</b>: alag organizations ke beech: <b>BGP</b> (internet ki reedh).</li></ul>`+tbl([["","Distance Vector","Link State"],["Kaise","Padosi se suna hua route aage sunata (rumor par bharosa)","Har router poore network ka <b>naksha (LSDB)</b> banata, khud best path nikalta (SPF/Dijkstra)"],["Updates","Periodic, poori table","Sirf change hone par (triggered)"],["Convergence","Slow","Fast"],["Resource","Kam CPU/RAM","Zyada"],["Example","RIP, EIGRP (advanced DV / hybrid)","OSPF, IS-IS"]])+`<h4>Protocols ek line mein</h4><ul><li><b>RIP</b>: hop count (max 15), 30 s updates, simple par purana. AD 120.</li><li><b>EIGRP</b>: Cisco ka tez protocol, <b>DUAL</b> algorithm, bandwidth+delay metric. AD 90. CCNA mein sirf concept.</li><li><b>OSPF</b>: Open standard link-state, area-based, cost metric. AD 110. <b>CCNA mein config poochha jaata hai.</b></li><li><b>BGP</b>: internet routing, path-vector, policy-based. AD eBGP 20. Concept level.</li></ul><h4>Convergence</h4><p>Jab network mein change ho (link fail), saare routers ka naye state par agree ho jaana. Jitna tez utna acha. <b>Routing loops</b> se bachne ke tarike: split horizon, route poisoning, hold-down timers (DV mein).</p>`],
+
+["OSPF: Concepts (Poori Kahani)",P("<b>OSPF (Open Shortest Path First)</b> = link-state IGP, open standard. Har router apni links ki jaankari (<b>LSA</b>) poore area ko deta hai. Sab routers ek jaisa <b>LSDB</b> (Link State Database) banate hain aur <b>Dijkstra (SPF)</b> se best paths nikalte hain. Isliye har router ko poora naksha pata hota hai.")+`<h4>Kaise kaam karta hai (4 steps)</h4><ol><li><b>Neighbors banao</b> (Hello packets).</li><li><b>LSDB exchange</b> (LSAs).</li><li><b>SPF algorithm</b> chalao → best path.</li><li>Routing table mein daalo.</li></ol><h4>Zaroori terms</h4><ul><li><b>Router ID (RID)</b>: 32-bit number (IP jaisa dikhta), router ki pehchaan. Chunav: (1) manual <code>router-id</code>, (2) <b>highest loopback IP</b>, (3) <b>highest active physical interface IP</b>. RID badalne ke baad <code>clear ip ospf process</code> chahiye.</li><li><b>Area</b>: routers ka group. <b>Area 0 = Backbone</b>. Baaki areas Area 0 se jude hone chahiye. Fayda: LSDB chhota, SPF kam baar.</li><li><b>ABR</b> (Area Border Router): 2 areas ko jodta. <b>ASBR</b>: OSPF ko bahari routing (default/static/EIGRP) se jodta. <b>Internal router</b>: sab interfaces ek area mein.</li><li><b>Cost</b> = reference bandwidth ÷ interface bandwidth. Default <b>reference = 100 Mbps</b>. Isliye FastEthernet = 1, Gigabit = 1 (<b>1 se kam nahi</b>, issue!), Serial T1 (1.544 Mbps) = 64. Total path cost = saare outgoing links ki cost ka jod.</li></ul>`+tbl([["Interface","Cost (ref 100M)","Cost (ref 1000M)"],["10 Mbps Ethernet","10","100"],["FastEthernet 100M","1","10"],["Gigabit 1G","1","1"],["10 Gigabit","1","1 (ref 10000 chahiye)"],["Serial 1.544M","64","647"]])+`<div class="tip">Reference BW badalna ho to <b>sab routers par same</b>: <code>auto-cost reference-bandwidth 1000</code> (OSPF config mode mein). Ya interface par <code>ip ospf cost 10</code>.</div><h4>OSPF ke 5 packet types</h4>`+tbl([["Type","Naam","Kaam"],["1","<b>Hello</b>","Neighbor dhoondna/banaye rakhna"],["2","DBD (Database Description)","LSDB ka summary"],["3","LSR (Link State Request)","Missing LSA maangna"],["4","LSU (Link State Update)","LSA bhejna"],["5","LSAck","Pakki receipt"]])+`<p>Multicast addresses: <b>224.0.0.5</b> = sab OSPF routers, <b>224.0.0.6</b> = DR/BDR. IPv6 mein FF02::5 / FF02::6. OSPF IP protocol <b>89</b> par chalta hai (TCP/UDP nahi).</p><h4>Timers</h4><ul><li><b>Hello</b>: 10 s (broadcast, point-to-point), 30 s (NBMA).</li><li><b>Dead</b>: 40 s (4 × hello). Dead time mein hello nahi mila to neighbor down.</li></ul><h4>Neighbor banne ki shartein (match honi chahiye)</h4><ul><li>Same <b>area ID</b></li><li>Same <b>subnet aur mask</b> (same network par)</li><li>Same <b>Hello/Dead timers</b></li><li>Same <b>authentication</b> (agar laga ho)</li><li>Same <b>stub area flag</b></li><li><b>Unique Router ID</b></li><li>MTU same (ExStart mein atak jaata hai)</li></ul><h4>Neighbor states</h4><pre>Down → Init → 2-Way → ExStart → Exchange → Loading → Full</pre><ul><li><b>Down</b>: koi hello nahi. <b>Init</b>: hello mila par mera RID usme nahi. <b>2-Way</b>: dono ne ek dusre ko dekha (bidirectional). DR/BDR election yahin.</li><li><b>ExStart</b>: master/slave chuno. <b>Exchange</b>: DBD exchange. <b>Loading</b>: LSR/LSU. <b>Full</b>: LSDB synchronized.</li><li>DROTHER routers aapas mein <b>2-Way</b> par hi rehte hain (sirf DR/BDR se Full), ye normal hai.</li></ul><h4>DR / BDR (multi-access, jaise Ethernet LAN par)</h4><p><b>Problem:</b> 10 routers ek LAN par = sabke beech Full adjacency = bahut LSA traffic. <b>Solution:</b> ek <b>DR</b> (Designated Router) aur ek <b>BDR</b> (backup) chuno. Baaki sab sirf DR/BDR se Full adjacency banate hain aur updates DR ko bhejte hain, DR sab ko batata hai.</p><ul><li>Election: <b>highest OSPF priority</b> (default 1, range 0-255), tie to <b>highest Router ID</b>. <b>Priority 0 = kabhi DR nahi</b>.</li><li>Election <b>non-preemptive</b>: baad mein koi naya acha router aaye to bhi DR nahi badalta. DR fail hone par BDR DR ban jaata hai.</li><li><b>Point-to-point</b> link (serial ya <code>ip ospf network point-to-point</code>) par DR/BDR nahi hota.</li></ul><h4>OSPF network types (CCNA level)</h4>`+tbl([["Type","DR/BDR?","Hello/Dead","Kahan"],["Broadcast","Haan","10/40","Ethernet LAN (default)"],["Point-to-point","Nahi","10/40","Serial, ya Ethernet par configure karke"],["NBMA","Haan","30/120","Frame Relay (purana)"]])],
+
+["OSPF Config, Verify aur Troubleshoot",D(560,110,[[10,35,70,34,"LAN1"],[110,35,80,34,"R1"],[270,35,80,34,"R2"],[450,35,70,34,"LAN2"]],[[80,52,110,52],[190,52,270,52],[350,52,450,52]],[[85,20,"192.168.1.0/24"],[195,80,"10.0.12.0/30 Area 0"],[400,20,"192.168.2.0/24"]])+P("Single-area OSPFv2 (IPv4). Teen tarike hain config ke:")+`<h4>Tarika 1: network command (sabse common)</h4><pre>R1(config)# router ospf 1                               (1 = process ID, local, match zaroori nahi)
+R1(config-router)# router-id 1.1.1.1
+R1(config-router)# network 192.168.1.0 0.0.0.255 area 0   (wildcard mask!)
+R1(config-router)# network 10.0.12.0 0.0.0.3 area 0
+R1(config-router)# passive-interface g0/0               (LAN par hello band, neighbor nahi chahiye)
+
+R2(config)# router ospf 1
+R2(config-router)# router-id 2.2.2.2
+R2(config-router)# network 192.168.2.0 0.0.0.255 area 0
+R2(config-router)# network 10.0.12.0 0.0.0.3 area 0
+R2(config-router)# passive-interface g0/0</pre><p><b>network</b> command ka matlab: "jis interface ka IP is range mein aata hai us par OSPF ON karo aur us network ko advertise karo". Ye ek interface ko pakadta hai, network ko nahi bolta.</p><h4>Tarika 2: interface par seedha</h4><pre>R1(config)# interface g0/0
+R1(config-if)# ip ospf 1 area 0
+R1(config-if)# ip ospf network point-to-point</pre><h4>Tarika 3: default route advertise</h4><pre>R1(config)# ip route 0.0.0.0 0.0.0.0 203.0.113.1      (internet ki taraf)
+R1(config-router)# default-information originate         (baaki routers ko default route de do)</pre><h4>Zaroori tuning</h4><pre>R1(config-router)# auto-cost reference-bandwidth 1000     (sab routers par same)
+R1(config-if)# ip ospf cost 50
+R1(config-if)# ip ospf priority 100                       (DR banana ho to)
+R1(config-if)# ip ospf hello-interval 5
+R1(config-if)# ip ospf dead-interval 20
+R1(config-router)# maximum-paths 4                        (ECMP)
+R1(config-router)# passive-interface default              (sab passive, phir no passive-interface g0/1)</pre><h4>Verify</h4><pre>show ip ospf neighbor           ← Neighbor ID, State (FULL/DR), Address, Interface
+show ip route ospf              ← O wale routes
+show ip protocols               ← timers, networks, passive interfaces, AD
+show ip ospf interface brief    ← kaunse interface OSPF mein, cost, state (DR/BDR/P2P)
+show ip ospf interface g0/1     ← hello/dead, priority, network type
+show ip ospf database           ← LSDB
+show ip ospf                    ← router id, SPF runs
+clear ip ospf process           ← RID badalne ke baad</pre><h4>Troubleshooting: neighbor nahi ban raha?</h4><ol><li><b>Interface up/up</b> aur IPs same subnet mein?</li><li><b>Area ID match?</b></li><li><b>Hello/Dead timers</b> same?</li><li><b>network command</b> wildcard sahi? (/30 = 0.0.0.3, /24 = 0.0.0.255).</li><li>Interface <b>passive</b> to nahi? (passive = hello nahi bhejta).</li><li><b>RID duplicate</b>?</li><li><b>Authentication</b> mismatch / <b>ACL</b> OSPF block kar raha (protocol 89)?</li><li><b>MTU mismatch</b>: ExStart/Exchange mein atakta.</li></ol><div class="exam">"State EXSTART/EXCHANGE mein atak gaya" = MTU mismatch. "State INIT" = ek taraf hello nahi aa raha (ACL, mismatch). "2-WAY" DROTHER ke liye normal. "Neighbor ID" jo dikhta hai wo neighbor ka <b>Router ID</b> hai (interface IP nahi).</div><div class="tip">Lab mein pehle <b>loopback interface</b> banake uska IP Router-ID ke liye use kar sakte ho: <code>interface loopback0</code> → <code>ip address 1.1.1.1 255.255.255.255</code>. Loopback kabhi down nahi hota.</div>`],
+
+["FHRP: HSRP, VRRP, GLBP (Gateway Redundancy)",P("<b>Problem:</b> PCs ka default gateway ek hi router (192.168.1.1). Wo router mar gaya to poori LAN bahar nahi jaa sakti, bhale doosra router maujood ho. PC mein gateway badalna (DHCP/manual) practical nahi.")+P("<b>Solution: FHRP (First Hop Redundancy Protocol).</b> Do routers milke ek <b>virtual IP + virtual MAC</b> banate hain. PCs ka gateway = virtual IP. Jo router <b>Active</b> hai wo virtual IP ka kaam karta hai. Wo fail ho to <b>Standby</b> turant le leta hai. PC ko kuch pata nahi chalta.")+D(560,190,[[210,10,140,34,"Internet"],[40,70,110,34,"R1 Active"],[410,70,110,34,"R2 Standby"],[210,130,140,34,"Switch"]],[[270,44,95,70],[290,44,465,70],[95,104,250,130],[465,104,300,130],[150,87,410,87,1]],[[200,70,"Virtual IP"],[205,84,"192.168.1.254","start"]])+`<h4>3 protocols</h4>`+tbl([["","HSRP","VRRP","GLBP"],["Owner","Cisco","Open standard (IEEE/RFC)","Cisco"],["Roles","Active / Standby","Master / Backup","AVG + AVF (sab active)"],["Load balance","Nahi (VLAN-wise kar sakte)","Nahi","<b>Haan</b>, ek hi VIP par"],["Multicast","224.0.0.2 (v1), 224.0.0.102 (v2)","224.0.0.18","224.0.0.102"],["Virtual MAC","0000.0C07.ACxx (v1)","0000.5E00.01xx","0007.B400.xxyy"]])+`<h4>HSRP detail</h4><ul><li>Default priority <b>100</b>. <b>Zyada priority = Active</b>. Tie to highest IP.</li><li><b>Preempt</b>: zyada priority wala router wapas aaye to Active ban jaaye (default band, <code>standby preempt</code> se on).</li><li>Hello 3 s, Hold 10 s.</li><li><b>Track</b>: uplink down ho to priority ghatao (<code>standby 1 track g0/1 20</code>).</li><li>States: Initial → Learn → Listen → Speak → Standby → Active.</li></ul><pre>! R1 (Active banana hai)
+R1(config)# interface g0/0
+R1(config-if)# ip address 192.168.1.2 255.255.255.0
+R1(config-if)# standby version 2
+R1(config-if)# standby 1 ip 192.168.1.254
+R1(config-if)# standby 1 priority 110
+R1(config-if)# standby 1 preempt
+
+! R2 (Standby)
+R2(config)# interface g0/0
+R2(config-if)# ip address 192.168.1.3 255.255.255.0
+R2(config-if)# standby version 2
+R2(config-if)# standby 1 ip 192.168.1.254
+
+R1# show standby brief
+R1# show standby</pre><p>PCs ka gateway = <b>192.168.1.254</b> (virtual IP). Test: PC se continuous ping, R1 ka link band karo, R2 Active ban jayega, ek-do ping drop honge phir chalega.</p><div class="exam">HSRP, VRRP, GLBP ka fark yaad rakho: HSRP/GLBP Cisco, VRRP open. Sirf GLBP load-balance karta hai. FHRP ka maqsad: <b>default gateway ki redundancy</b> (clients ko kuch badalna nahi padta).</div>`]
+]]);
+M.push(["4. IP Services (10%)",[
+["NAT aur PAT (Private Se Public)",P("<b>Problem:</b> Private IPs (192.168.x.x, 10.x.x.x) internet par route nahi hote. Aur public IPv4 kam hain. <b>Solution: NAT (Network Address Translation)</b>: router private IP ko public IP mein badal deta hai (aur wapsi mein ulta). Ek public IP se poora office internet chala sakta hai.")+D(560,150,[[10,55,90,34,"PC 192.168.1.10"],[150,55,90,34,"R1 (NAT)"],[300,55,100,34,"Internet"]],[[100,72,150,72],[240,72,300,72]],[[20,40,"INSIDE (private)"],[250,115,"inside local → inside global"],[10,135,"192.168.1.10 → 203.0.113.5"]])+`<h4>NAT ke 4 address terms (confusing par exam mein aate hain)</h4>`+tbl([["Term","Matlab","Example"],["<b>Inside Local</b>","Inside host ka <b>private</b> IP (andar se dikhta)","192.168.1.10"],["<b>Inside Global</b>","Inside host ka <b>public</b> IP (bahar se dikhta)","203.0.113.5"],["<b>Outside Global</b>","Bahar wale host ka public IP (asli)","8.8.8.8"],["<b>Outside Local</b>","Bahar wale host ka IP jaisa andar se dikhta (aam taur pe Outside Global ke barabar)","8.8.8.8"]])+`<p>Yaad: <b>Inside</b> = mera network, <b>Outside</b> = dusra. <b>Local</b> = andar ka view, <b>Global</b> = bahar ka view.</p><h4>3 types</h4>`+tbl([["Type","Kaise","Kab"],["<b>Static NAT</b>","1-to-1 fixed mapping","Server ko bahar se accessible karna (web server)"],["<b>Dynamic NAT</b>","Private IPs ko <b>public pool</b> se available IP (pool khatam to fail)","Kai public IPs hain par kam"],["<b>PAT (NAT Overload)</b>","Many-to-1: ek public IP + alag <b>port numbers</b> se saare hosts","Sabse common. Ghar/office ka internet"]])+`<p>PAT mein router har connection ko ek unique <b>source port</b> deta hai aur table (IP:port) mein yaad rakhta hai ki wapsi packet kis ko dena hai.</p><h4>Config</h4><pre>! Step 1: interfaces mark karo
+R1(config)# interface g0/0
+R1(config-if)# ip nat inside           (LAN side)
+R1(config)# interface g0/1
+R1(config-if)# ip nat outside          (ISP side)
+
+! Static NAT
+R1(config)# ip nat inside source static 192.168.1.50 203.0.113.50
+
+! Dynamic NAT (pool)
+R1(config)# ip nat pool MYPOOL 203.0.113.10 203.0.113.20 netmask 255.255.255.0
+R1(config)# access-list 1 permit 192.168.1.0 0.0.0.255          (kise translate karna)
+R1(config)# ip nat inside source list 1 pool MYPOOL
+
+! PAT using interface IP (sabse common)
+R1(config)# access-list 1 permit 192.168.1.0 0.0.0.255
+R1(config)# ip nat inside source list 1 interface g0/1 overload
+
+! PAT using pool
+R1(config)# ip nat inside source list 1 pool MYPOOL overload</pre><h4>Verify aur clear</h4><pre>show ip nat translations
+show ip nat statistics
+clear ip nat translation *
+debug ip nat</pre><div class="warn">Common galtiyan: (1) inside/outside interface ulta. (2) ACL mein galat wildcard ya permit nahi. (3) Default route ISP ki taraf nahi. (4) Overload lagana bhool gaye (tab dynamic NAT ban jaata hai, ek hi PC chalega).</div><div class="exam"><b>Fayde</b>: public IP bachana, private network chhupana. <b>Nuksaan</b>: end-to-end traceability tootti hai, kuch protocols (IPsec) ko dikkat, delay. IPv6 mein NAT ki zaroorat nahi.</div>`],
+
+["DHCP: IP Address Auto Milna",P("Har PC ko manually IP, mask, gateway, DNS dena 500 PCs ke liye mushkil. <b>DHCP (Dynamic Host Configuration Protocol)</b> ye sab <b>khud</b> de deta hai. Ye <b>UDP</b> par chalta hai: server port <b>67</b>, client port <b>68</b>.")+D(560,170,[[30,20,100,34,"Client"],[420,20,110,34,"DHCP Server"]],[[80,54,80,150],[475,54,475,150]],[[100,80,"1 DISCOVER (broadcast) →"],[100,105,"← 2 OFFER (IP offer)"],[100,130,"3 REQUEST (broadcast) →"],[100,155,"← 4 ACK (confirm, lease)"]])+`<h4>DORA process</h4><ol><li><b>Discover</b>: Client broadcast: "Koi DHCP server hai? Mujhe IP chahiye." (src 0.0.0.0, dst 255.255.255.255).</li><li><b>Offer</b>: Server IP offer karta hai (mask, gateway, DNS, lease ke saath).</li><li><b>Request</b>: Client broadcast: "Main ye wala IP leta hoon." (jisse baaki servers ko pata chale).</li><li><b>Acknowledge</b>: Server confirm. Client IP use karna shuru. <b>Lease time</b> (jaise 24 ghante). Aadhe time par client renew karta hai.</li></ol><p>DHCP se milti hain: <b>IP, subnet mask, default gateway, DNS server, lease time</b>.</p><h4>DHCP Relay (agar server dusre subnet mein ho)</h4><p>Broadcast router paar nahi karta. Client ki LAN par jo router hai wo <b>DHCP Relay</b> ban jaata hai: broadcast ko <b>unicast</b> mein badal ke server ko bhejta hai. Command: <code>ip helper-address</code> (client wale interface par).</p><h4>Router ko DHCP server banana</h4><pre>R1(config)# ip dhcp excluded-address 192.168.1.1 192.168.1.10     (ye IPs mat dena: gateway, servers)
+R1(config)# ip dhcp pool LAN1
+R1(dhcp-config)# network 192.168.1.0 255.255.255.0
+R1(dhcp-config)# default-router 192.168.1.1
+R1(dhcp-config)# dns-server 8.8.8.8
+R1(dhcp-config)# lease 1                                        (1 din)
+R1(dhcp-config)# domain-name lab.local
+
+! Relay: client wale interface par, server ka IP
+R2(config)# interface g0/0
+R2(config-if)# ip helper-address 10.0.12.1
+
+! Router khud DHCP client ban jaaye (ISP se IP le)
+R3(config-if)# ip address dhcp
+
+R1# show ip dhcp binding         (kise kaunsa IP mila)
+R1# show ip dhcp pool
+R1# show ip dhcp conflict
+C:\\&gt; ipconfig /release   ipconfig /renew</pre><div class="exam">Client ko <b>169.254.x.x</b> mila = DHCP server nahi mila (APIPA). <code>excluded-address</code> pool se pehle ya baad mein, pool banane se pehle lagana behtar. Alag VLAN ke clients ke liye helper-address SVI/sub-interface par lagta hai.</div><h4>DHCPv6</h4><p>IPv6 mein SLAAC pehle se hai. Stateful DHCPv6 poora address deta hai, Stateless sirf extra info (DNS).</p>`],
+
+["DNS: Naam Se IP",P("Humein <code>google.com</code> yaad rehta hai, par computers ko IP (142.250.x.x) chahiye. <b>DNS (Domain Name System)</b> internet ki <b>phone-book</b> hai: naam → IP. UDP port <b>53</b> (bade responses/zone transfer ke liye TCP 53).")+`<h4>DNS resolution kaise hota hai</h4><ol><li>Browser pehle apna <b>local cache</b> aur <b>hosts file</b> dekhta hai.</li><li>Nahi mila to <b>configured DNS server</b> (DHCP se mila, jaise 8.8.8.8) ko query.</li><li>DNS server cache mein nahi paata to <b>root server → TLD server (.com) → authoritative server</b> tak jaata hai.</li><li>IP milne par wapas client ko, aur cache mein save (TTL tak).</li></ol><h4>Record types</h4>`+tbl([["Record","Kaam"],["A","Naam → IPv4"],["AAAA","Naam → IPv6"],["CNAME","Alias (ek naam doosre ka)"],["MX","Mail server"],["NS","Authoritative name server"],["PTR","IP → Naam (reverse)"]])+`<h4>Router par DNS</h4><pre>R1(config)# ip domain-lookup
+R1(config)# ip name-server 8.8.8.8
+R1(config)# ip domain-name lab.local
+R1(config)# ip host SERVER1 10.0.0.10          (local static entry)
+R1# show hosts
+R1# nslookup google.com        (PC par)</pre><div class="tip">Router par galat command type karne par "Translating..." ruk jaata hai kyunki wo DNS se naam resolve karne ki koshish karta hai. <code>no ip domain-lookup</code> se ye band hota hai.</div>`],
+
+["NTP aur Time Services",P("Sab devices ka <b>time same</b> hona zaroori hai: syslog logs ka order, certificates, security investigation. <b>NTP (Network Time Protocol)</b>, UDP <b>123</b>, time sync karta hai.")+`<ul><li><b>Stratum</b>: time source se kitna door. <b>Stratum 0</b> = atomic/GPS clock, <b>Stratum 1</b> = seedha usse juda server, 2 = us se sync, ... jitna chhota utna accurate. Max 15 (16 = unsynchronized).</li><li><b>Server / Client / Peer</b>: client server se time leta hai. Router NTP server bhi ban sakta hai (<code>ntp master 3</code>).</li><li>NTPv3/v4 authentication support (MD5).</li></ul><pre>R1(config)# ntp server 10.0.0.100          (client: server ka IP)
+R1(config)# ntp master 3                    (is router ko server banao, stratum 3)
+R1(config)# clock timezone IST 5 30
+R1# show ntp status
+R1# show ntp associations
+R1# show clock detail
+R1# clock set 10:30:00 7 December 2026    (manual)</pre><p>Logs mein timestamp: <code>service timestamps log datetime msec</code>.</p>`],
+
+["SNMP: Network Monitoring",P("Bade network mein 1000 devices ko ek jagah se monitor karna hai (CPU, interface up/down, traffic). <b>SNMP (Simple Network Management Protocol)</b> ye karta hai. UDP <b>161</b> (queries), <b>162</b> (traps).")+`<h4>3 parts</h4><ul><li><b>NMS</b> (Network Management Station / Manager): software jo sab ko monitor karta (SolarWinds, PRTG).</li><li><b>SNMP Agent</b>: har device par chalta software jo data deta hai.</li><li><b>MIB</b> (Management Information Base): data ki database/tree. Har cheez ka <b>OID</b> (number) hota hai.</li></ul><h4>Operations</h4>`+tbl([["Operation","Kaam"],["<b>Get</b>","NMS device se value maangta hai (polling)"],["<b>Set</b>","NMS device par value change karta hai"],["<b>Trap</b>","Agent <b>khud</b> NMS ko alert bhejta hai (jaise link down), unacknowledged"],["<b>Inform</b>","Trap jaisa par acknowledged"],["GetBulk","Ek baar mein zyada data (v2c/v3)"]])+`<h4>Versions</h4>`+tbl([["Version","Security"],["<b>v1</b>","Community string (password jaisa, plain text). Weak"],["<b>v2c</b>","Community string, plain text. Bulk operations. Weak"],["<b>v3</b>","<b>Authentication + Encryption</b> (users, groups). <b>Secure, recommended</b>"]])+`<p>v3 security levels: <b>noAuthNoPriv</b>, <b>authNoPriv</b> (auth only), <b>authPriv</b> (auth + encryption, sabse safe).</p><pre>R1(config)# snmp-server community CISCO-RO ro        (read-only)
+R1(config)# snmp-server community CISCO-RW rw        (read-write, dhyaan se)
+R1(config)# snmp-server host 10.0.0.50 version 2c CISCO-RO
+R1(config)# snmp-server enable traps
+R1(config)# snmp-server location Mumbai-DC1
+R1# show snmp</pre>`],
+
+["Syslog: Logs Ka Khazana",P("Device mein kuch hota hai (link down, config change, login fail) to <b>log message</b> banta hai. <b>Syslog</b> un messages ko console/buffer/server par bhejta hai. UDP <b>514</b>.")+`<h4>Severity levels (0 = sabse serious)</h4>`+tbl([["Level","Naam","Matlab"],["0","<b>Emergencies</b>","System unusable"],["1","<b>Alerts</b>","Turant action"],["2","<b>Critical</b>","Critical condition"],["3","<b>Errors</b>","Error"],["4","<b>Warnings</b>","Warning"],["5","<b>Notifications</b>","Normal par important (link up/down)"],["6","<b>Informational</b>","Info"],["7","<b>Debugging</b>","Debug messages"]])+`<p>Yaad trick: <b>E</b>very <b>A</b>wesome <b>C</b>isco <b>E</b>ngineer <b>W</b>ill <b>N</b>eed <b>I</b>ce-cream <b>D</b>aily. Jo level set karo uska aur <b>usse chhote number</b> (zyada serious) log hote hain. Level 4 set kiya to 0-4 dikhenge.</p><p>Message format: <code>%LINEPROTO-5-UPDOWN: Line protocol on Interface Gi0/0, changed state to up</code> (facility-severity-mnemonic).</p><h4>Logs kahan jaate hain</h4><ul><li><b>Console</b> (default), <b>Buffer</b> (RAM), <b>Terminal lines</b> (vty), <b>Syslog server</b>, <b>SNMP traps</b>.</li></ul><pre>R1(config)# logging buffered 16384
+R1(config)# logging host 10.0.0.60                 (syslog server)
+R1(config)# logging trap warnings                  (server ko level 4 tak)
+R1(config)# logging console 5
+R1(config)# service timestamps log datetime msec
+R1# show logging
+R1# terminal monitor                               (telnet/ssh session par logs dikhao)</pre>`],
+
+["QoS: Quality of Service",P("Network congested ho (bandwidth kam) to saara traffic barabar slow hota hai. Par <b>voice call</b> mein thoda bhi delay chalta nahi, email mein chalta hai. <b>QoS</b> zaroori traffic ko <b>priority</b> deta hai.")+`<h4>Traffic ke 4 enemies</h4><ul><li><b>Bandwidth</b> (kam), <b>Delay</b>/latency, <b>Jitter</b> (delay mein variation), <b>Loss</b> (packet drop).</li></ul>`+tbl([["Traffic","Delay","Jitter","Loss"],["Voice","&lt; 150 ms one-way","&lt; 30 ms","&lt; 1%"],["Video","&lt; 200-400 ms","&lt; 30-50 ms","&lt; 1-5%"],["Data","Tolerant","Tolerant","Retransmit"]])+`<h4>QoS tools (concept level, config nahi)</h4><ol><li><b>Classification</b>: traffic ko pehchano (kaunsa voice, kaunsa web).</li><li><b>Marking</b>: packet par label lagao. <b>Layer 2: CoS</b> (802.1Q tag mein 3 bit, 0-7). <b>Layer 3: DSCP</b> (IP header mein 6 bit) ya IP Precedence.</li><li><b>Queuing</b>: kaun pehle jayega.</li><li><b>Congestion management</b>: queue algorithms.</li><li><b>Congestion avoidance (WRED)</b>: queue bharne se pehle kuch packets drop.</li><li><b>Policing</b>: limit se zyada traffic <b>drop</b> (ya re-mark). Burst allow nahi.</li><li><b>Shaping</b>: limit se zyada traffic ko <b>buffer</b> mein rokke baad mein bhejo (delay add karta hai, drop kam).</li></ol>`+tbl([["","Policing","Shaping"],["Excess traffic","Drop / re-mark","Delay (buffer)"],["Direction","Inbound ya outbound","Sirf outbound"],["Result","Choppy","Smooth"]])+`<h4>Queuing algorithms</h4><ul><li><b>FIFO</b>: pehle aaya pehle gaya (default, QoS nahi).</li><li><b>WFQ</b>: flows ko weight.</li><li><b>CBWFQ</b>: class ke hisaab se guaranteed bandwidth.</li><li><b>LLQ (Low Latency Queuing)</b>: CBWFQ + <b>strict priority queue</b> voice ke liye. <b>Best practice</b> for voice.</li></ul><h4>Important DSCP values (PHB)</h4>`+tbl([["PHB","DSCP","Kaam"],["<b>EF</b> (Expedited Forwarding)","46","Voice, low delay"],["<b>AF</b> (Assured Forwarding)","AF11-AF43","Guaranteed, class + drop priority"],["<b>CS</b> (Class Selector)","CS0-CS7","Purane IP Precedence ke saath compatible"],["<b>Default / BE</b>","0","Best-effort, koi guarantee nahi"]])+`<div class="exam">Voice = <b>EF (DSCP 46)</b> aur LLQ. Policing drops, Shaping delays. Trust boundary: IP phone ke aage marking par trust.</div>`],
+
+["Remote Access: Telnet, SSH, aur File Transfer (TFTP/FTP)",P("Device tak console se hi nahi, network se bhi jaate hain. Par secure tareeka seekho.")+tbl([["","Telnet","SSH"],["Port","TCP 23","TCP 22"],["Security","<b>Plain text</b> (password sniff ho sakta)","<b>Encrypted</b>"],["Use","Kabhi nahi (sirf lab)","Hamesha"]])+`<h4>SSH enable karne ke steps</h4><pre>R1(config)# hostname R1
+R1(config)# ip domain-name lab.local                     (zaroori, key ke liye)
+R1(config)# crypto key generate rsa modulus 2048         (RSA key)
+R1(config)# username admin secret Admin@123
+R1(config)# ip ssh version 2
+R1(config)# line vty 0 4
+R1(config-line)# login local                              (local username/password)
+R1(config-line)# transport input ssh                      (sirf SSH, telnet band)
+R1(config-line)# exec-timeout 5 0
+
+R1# show ip ssh        R1# show ssh
+PC&gt; ssh -l admin 192.168.1.1</pre><p>Switch par management IP SVI par: <code>interface vlan 99</code> + <code>ip address ...</code> + <code>ip default-gateway ...</code> (L2 switch ko bahar ke network se baat karni ho to).</p><h4>TFTP vs FTP</h4>`+tbl([["","TFTP","FTP"],["Transport","UDP 69","TCP 20 (data), 21 (control)"],["Auth","Nahi","Username/password"],["Complexity","Simple, chhoti files, boot","Full-featured"],["Use","IOS/config copy lab mein","Bade file transfers"]])+`<h4>Cisco IOS ki files</h4><ul><li><b>Flash</b>: IOS image yahan (non-volatile). <b>NVRAM</b>: startup-config. <b>RAM</b>: running-config. <b>ROM</b>: bootstrap/ROMMON.</li><li><b>Boot order</b>: POST → bootstrap → IOS load (flash) → startup-config load (nahi mila to setup mode).</li><li><b>Config register</b> (0x2102 normal; 0x2142 password recovery ke liye startup-config ignore).</li></ul><pre>R1# copy running-config tftp:            (backup server par)
+R1# copy tftp: running-config           (restore)
+R1# copy flash: tftp:                    (IOS backup)
+R1# copy startup-config running-config
+R1# show flash:     R1# show version     R1# dir flash:
+R1# erase startup-config   R1# reload</pre>`]
+]]);
+M.push(["5. Security Fundamentals (15%)",[
+["Security Concepts: Threats, Attacks, Defence",P("Network sirf chalna kaafi nahi, <b>surakshit</b> bhi hona chahiye. Pehle basic shabd:")+`<ul><li><b>Asset</b>: jo bachana hai (data, servers).</li><li><b>Vulnerability</b>: kamzori (purana software, weak password).</li><li><b>Threat</b>: jo us kamzori ka faayda utha sakta hai (hacker, malware).</li><li><b>Exploit</b>: kamzori ko use karne ka tareeka/code.</li><li><b>Risk</b> = threat × vulnerability × impact. <b>Mitigation</b>: risk kam karna.</li></ul><h4>CIA Triad</h4><ul><li><b>Confidentiality</b>: sirf authorized log dekhein (encryption).</li><li><b>Integrity</b>: data badla na ho (hash, checksum).</li><li><b>Availability</b>: jab chahiye tab mile (redundancy, DoS se bachaav).</li></ul><h4>Common attacks</h4>`+tbl([["Attack","Kya karta hai"],["<b>DoS / DDoS</b>","Server ko itni requests ki wo band ho jaye (DDoS = kai machines se)"],["<b>Spoofing</b>","Jhootha IP/MAC use karna"],["<b>Reflection / Amplification</b>","Chhoti request se bada response victim ko bhejna"],["<b>Man-in-the-Middle (MITM)</b>","Beech mein baith ke traffic sunna/badalna (ARP spoofing se)"],["<b>Phishing</b>","Fake email/site se password churana. <b>Spear phishing</b>: kisi specific vyakti ko target"],["<b>Social engineering</b>","Insaan ko dhoka dena (fake call)"],["<b>Malware</b>","Virus, worm (khud failta), trojan (chhupa), ransomware (data lock karke paise), spyware"],["<b>Brute force / Dictionary</b>","Passwords guess karna"],["<b>Buffer overflow, SQL injection</b>","Software bugs ka faayda"],["<b>VLAN hopping</b>","Trunk/native VLAN ka galat use karke dusre VLAN mein jana"],["<b>DHCP starvation / rogue DHCP</b>","Saare IPs khatam karna / fake DHCP server"],["<b>MAC flooding</b>","Switch ki MAC table bhar do, wo hub jaisa ho jaata"],["<b>Zero-day</b>","Aisi kamzori jiska abhi koi patch nahi"]])+`<h4>Defence (layered security)</h4><ul><li><b>User awareness &amp; training</b>: sabse zaroori (phishing se bachna).</li><li><b>Physical security</b>: locked server room, CCTV, access card.</li><li><b>Strong passwords + MFA</b> (password + OTP/biometric/token).</li><li><b>Patching</b>, antivirus, firewall, IPS, VPN, ACLs, port security.</li><li><b>Least privilege</b>: user ko sirf zaroori access.</li></ul><h4>Password management</h4><ul><li>Lamba (12+), mix characters, unique har site par, password manager, MFA.</li><li><b>Biometrics</b>, <b>digital certificates</b> bhi authentication ka hissa.</li></ul>`],
+
+["Device Access aur Password Security (Cisco)",P("Router/switch tak koi bhi pahunch gaya to poora network gaya. Isliye <b>teen tarah</b> ke access protect karte hain: Console, VTY (remote), aur Privileged EXEC.")+`<pre>! Privileged mode password (hamesha secret use karo)
+R1(config)# enable secret Str0ng@Pass       (MD5/scrypt hash, strong)
+! enable password cisco = plain text, mat use karo
+
+R1(config)# line console 0
+R1(config-line)# password cisco123
+R1(config-line)# login
+R1(config-line)# exec-timeout 5 0
+R1(config-line)# logging synchronous
+
+R1(config)# line vty 0 15
+R1(config-line)# login local                      (username database se)
+R1(config-line)# transport input ssh
+R1(config-line)# access-class 10 in               (sirf ACL 10 wale IP se login)
+
+R1(config)# service password-encryption          (type 7 weak encryption, bas shoulder-surf se bachata)
+R1(config)# security passwords min-length 10
+R1(config)# login block-for 120 attempts 3 within 60     (brute-force se bachao)
+R1(config)# banner motd #Sirf Authorized Log. Monitored.#</pre>`+tbl([["Type","Strength"],["<b>Type 0</b>","Plain text"],["<b>Type 7</b>","Vigenere cipher, bahut weak, ek second mein decrypt (service password-encryption)"],["<b>Type 5</b>","MD5 hash (enable secret purana)"],["<b>Type 8 / 9</b>","PBKDF2-SHA256 / scrypt, strong (enable algorithm-type)"]])+`<div class="exam"><b>enable secret</b> hamesha <b>enable password</b> par priority leta hai (dono hon to). Type 7 weak hai, hashing nahi. Telnet band, SSH use karo. Unused ports shutdown karo, banner lagao.</div>`],
+
+["ACL (Access Control Lists): Concept",P("<b>ACL</b> = rules ki list jo router/switch ko batati hai kaun sa traffic <b>allow (permit)</b> ya <b>block (deny)</b> karna hai. Jaise society gate ka guard: list mein naam ho to andar, warna bahar.")+`<h4>Kaam kaise karta hai</h4><ul><li>Rules <b>upar se neeche</b> check hote hain. <b>Pehla match</b> lagte hi baaki nahi dekhta.</li><li>Sab rules ke baad ek <b>invisible implicit "deny any"</b> hota hai. Kuch permit na kiya to sab block.</li><li>ACL ko <b>interface par direction</b> (in ya out) ke saath lagana padta hai.</li><li>ACL router ke <b>apne</b> generated traffic ko filter nahi karta (sirf pass-through).</li><li>ACL banao par lagao nahi to kuch asar nahi.</li></ul><h4>Types</h4>`+tbl([["","Standard","Extended"],["Number","1-99, 1300-1999","100-199, 2000-2699"],["Match","Sirf <b>source IP</b>","Source, destination, protocol, port"],["Lagao","<b>Destination ke paas</b>","<b>Source ke paas</b>"],["Named","<code>ip access-list standard NAME</code>","<code>ip access-list extended NAME</code>"]])+`<div class="tip"><b>Placement rule:</b> Standard sirf source dekhta hai, isliye destination ke paas lagao (warna source ka saara traffic kahin nahi jaa paayega). Extended specific hai, isliye source ke paas lagao (bekar traffic network mein ghusne se pehle roko).</div><h4>Wildcard mask</h4><p>Subnet mask ka ulta. <b>0 = bit match karo</b>, <b>1 = ignore</b>. Subnet mask ko 255.255.255.255 mein se ghata do.</p>`+tbl([["Matlab","Wildcard","Shortcut"],["Ek host 192.168.1.10","0.0.0.0","<code>host 192.168.1.10</code>"],["Poora /24","0.0.0.255","-"],["/26 (192.168.1.64)","0.0.0.63","-"],["/30","0.0.0.3","-"],["Koi bhi","255.255.255.255","<code>any</code>"]])+`<h4>Inbound vs Outbound</h4><ul><li><b>Inbound (in)</b>: router mein ghusne se pehle filter (zyada efficient, drop jaldi).</li><li><b>Outbound (out)</b>: router se nikalne se pehle filter, routing ke baad.</li><li>Ek interface, ek protocol, ek direction = <b>ek ACL</b>.</li></ul>`],
+
+["ACL Configuration (Standard, Extended, Named)",D(560,110,[[10,35,80,34,"PC1 .10"],[130,35,80,34,"R1"],[270,35,80,34,"R2"],[420,35,100,34,"Server .50"]],[[90,52,130,52],[210,52,270,52],[350,52,420,52]],[[10,20,"192.168.1.0/24"],[420,20,"192.168.2.0/24"]])+`<h4>Standard ACL</h4><pre>! PC1 (192.168.1.10) ko server wale network se block, baaki allow
+R2(config)# access-list 10 deny host 192.168.1.10
+R2(config)# access-list 10 permit any
+R2(config)# interface g0/1                 (server wali LAN ki taraf)
+R2(config-if)# ip access-group 10 out
+
+! Named standard
+R2(config)# ip access-list standard BLOCK-PC1
+R2(config-std-nacl)# deny host 192.168.1.10
+R2(config-std-nacl)# permit any</pre><h4>Extended ACL</h4><pre>! Syntax: access-list N permit|deny PROTOCOL SOURCE SRC-WILD [OP PORT] DEST DEST-WILD [OP PORT]
+! LAN1 se sirf web (80/443) server tak, baaki sab block
+R1(config)# ip access-list extended WEB-ONLY
+R1(config-ext-nacl)# permit tcp 192.168.1.0 0.0.0.255 host 192.168.2.50 eq 80
+R1(config-ext-nacl)# permit tcp 192.168.1.0 0.0.0.255 host 192.168.2.50 eq 443
+R1(config-ext-nacl)# permit icmp 192.168.1.0 0.0.0.255 any
+R1(config-ext-nacl)# deny ip any any log
+R1(config)# interface g0/0
+R1(config-if)# ip access-group WEB-ONLY in
+
+! Telnet block karo, SSH allow
+R1(config-ext-nacl)# deny tcp any any eq 23
+R1(config-ext-nacl)# permit tcp any any eq 22</pre><p>Operators: <code>eq</code> (barabar), <code>neq</code>, <code>lt</code>, <code>gt</code>, <code>range 20 21</code>. Port ka naam bhi chalta: <code>eq www</code>, <code>eq ftp</code>.</p><h4>ACL edit karna (named / sequence numbers)</h4><pre>R1(config)# ip access-list extended WEB-ONLY
+R1(config-ext-nacl)# 15 permit udp any any eq 53      (beech mein line insert, seq 15)
+R1(config-ext-nacl)# no 20                            (line 20 delete)
+R1# show access-lists        (hit counters bhi dikhte)
+R1# show ip interface g0/0   (kaunsa ACL lagi hai)
+R1# clear access-list counters</pre><div class="warn">(1) Numbered ACL ki beech ki line delete nahi kar sakte (named/seq use karo). (2) Naye rule hamesha <b>end</b> mein jaate hain, isliye specific pehle, general baad mein rakho. (3) <code>permit any</code> bhoolne par sab block (implicit deny). (4) VTY lines par ACL ke liye <code>access-class</code>, <code>access-group</code> nahi.</div><div class="exam">Sawal: "Konsa ACL interface par laga hai aur kis direction mein?" = <code>show ip interface</code>. "Wildcard 0.0.0.31 kitne addresses?" = 32.</div>`],
+
+["Layer 2 Security: Port Security, DHCP Snooping, DAI",P("Switch ke user ports sabse kamzor jagah hain: koi bhi laptop laga sakta hai. Layer 2 attacks se bachne ke tools:")+`<h4>1) Port Security</h4><p>Switch port par <b>kitne aur kaunse MAC</b> allowed hain, ye control karo.</p><pre>SW1(config)# interface fa0/1
+SW1(config-if)# switchport mode access            (zaroori, trunk/dynamic par nahi chalta)
+SW1(config-if)# switchport port-security
+SW1(config-if)# switchport port-security maximum 2
+SW1(config-if)# switchport port-security mac-address sticky      (seekha hua MAC running-config mein save)
+SW1(config-if)# switchport port-security mac-address 0001.AAAA.BBBB    (manual static)
+SW1(config-if)# switchport port-security violation shutdown
+
+SW1# show port-security
+SW1# show port-security interface fa0/1
+SW1# show port-security address</pre>`+tbl([["Violation mode","Kya hota hai","Log/Counter","Port"],["<b>shutdown</b> (default)","Port <b>err-disabled</b>","Haan","Band"],["<b>restrict</b>","Violating frames drop","Haan (syslog + counter)","Chalu"],["<b>protect</b>","Violating frames drop","<b>Nahi</b> (chupchap)","Chalu"]])+`<p>Recover (err-disabled se): port par <code>shutdown</code> phir <code>no shutdown</code>. Ya automatic: <code>errdisable recovery cause psecure-violation</code> + <code>errdisable recovery interval 30</code>. <code>show interfaces status err-disabled</code>.</p><h4>2) DHCP Snooping</h4><p>Switch ko pata hota hai kaun sa port <b>trusted</b> (asli DHCP server ki taraf) aur kaun <b>untrusted</b> (users). Untrusted port se DHCP <b>Offer/ACK</b> aaye to drop (rogue DHCP server roka). Ye <b>binding table</b> bhi banata hai (IP-MAC-port-VLAN).</p><pre>SW1(config)# ip dhcp snooping
+SW1(config)# ip dhcp snooping vlan 10
+SW1(config)# interface g0/1                      (uplink, server ki taraf)
+SW1(config-if)# ip dhcp snooping trust
+SW1(config-if)# ip dhcp snooping limit rate 15    (user ports par DHCP rate limit, starvation se bachao)
+SW1# show ip dhcp snooping binding</pre><h4>3) DAI (Dynamic ARP Inspection)</h4><p>ARP spoofing/poisoning (MITM) rokta hai. DHCP snooping binding table se IP-MAC match karta hai. Mismatch ARP packet drop.</p><pre>SW1(config)# ip arp inspection vlan 10
+SW1(config)# interface g0/1
+SW1(config-if)# ip arp inspection trust
+SW1# show ip arp inspection</pre><h4>Aur baatein</h4><ul><li><b>Unused ports</b>: shutdown + black-hole VLAN.</li><li><b>Native VLAN</b> badlo, DTP band (<code>nonegotiate</code>).</li><li><b>802.1X (port-based authentication)</b>: user login ke baad hi port khulta hai.</li></ul>`],
+
+["AAA, RADIUS aur TACACS+",P("Har router par local username/password (<code>username admin secret</code>) 100 devices par manage karna mushkil. <b>AAA</b> central security framework hai:")+`<ul><li><b>Authentication</b>: Tum kaun ho? (username/password, MFA)</li><li><b>Authorization</b>: Tum kya kar sakte ho? (kaunse commands/access)</li><li><b>Accounting</b>: Tumne kya kiya? (logs: kab login, kya commands)</li></ul><p>Analogy: ATM. Card+PIN (authentication), balance dekhna/nikalna allowed (authorization), transaction history (accounting).</p><h4>AAA server protocols</h4>`+tbl([["","RADIUS","TACACS+"],["Owner","Open standard (IETF)","Cisco proprietary"],["Transport","<b>UDP</b> 1812 (auth), 1813 (acct) / purana 1645/1646","<b>TCP</b> 49"],["Encryption","Sirf <b>password</b> encrypt","<b>Poora packet</b> encrypt"],["AAA","Authentication+Authorization <b>combined</b>","Teeno <b>alag</b> (granular command authorization)"],["Use","Network access (Wi-Fi 802.1X, VPN)","<b>Device administration</b> (router/switch commands)"]])+`<pre>R1(config)# aaa new-model
+R1(config)# username admin secret Admin@123                 (fallback local)
+R1(config)# radius server RAD1
+R1(config-radius-server)# address ipv4 10.0.0.70 auth-port 1812 acct-port 1813
+R1(config-radius-server)# key MySecretKey
+R1(config)# aaa authentication login default group radius local     (pehle RADIUS, fail to local)
+R1(config)# aaa authorization exec default group radius local
+R1(config)# aaa accounting exec default start-stop group radius</pre><div class="exam">"Poora packet encrypt?" = TACACS+. "Open standard?" = RADIUS. "Device admin ke liye?" = TACACS+. "Wi-Fi 802.1X ke liye?" = RADIUS. Cisco ka AAA server = <b>ISE</b> (Identity Services Engine).</div>`],
+
+["VPN aur IPsec",P("<b>VPN (Virtual Private Network)</b>: internet jaise <b>public network</b> par ek <b>private, encrypted tunnel</b> banata hai. Fayda: mehnga leased line nahi chahiye, data safe.")+`<h4>2 types</h4>`+tbl([["Type","Kaun kis se","Example"],["<b>Site-to-Site VPN</b>","Do offices ke routers/firewalls aapas mein, permanent tunnel. Users ko pata nahi","Mumbai office ↔ Delhi office"],["<b>Remote-Access VPN</b>","Ek user (laptop) company network se. Client software (Cisco AnyConnect/Secure Client) ya browser (SSL)","Work from home"]])+`<h4>IPsec</h4><p>IPsec VPN ka standard framework. Services: <b>Confidentiality</b> (encryption: AES, 3DES), <b>Integrity</b> (hash: SHA, MD5), <b>Authentication</b> (pre-shared key ya certificates), <b>Anti-replay</b>.</p><ul><li><b>IKE (Internet Key Exchange)</b>: keys/parameters negotiate karta. <b>Phase 1</b> (secure channel banata, ISAKMP SA), <b>Phase 2</b> (data tunnel, IPsec SA).</li><li><b>AH</b> (Authentication Header): integrity+auth, <b>encryption nahi</b>. <b>ESP</b> (Encapsulating Security Payload): <b>encryption + integrity + auth</b> (sabse common).</li><li><b>Modes</b>: <b>Tunnel</b> (poora original packet encrypt + naya IP header; site-to-site) vs <b>Transport</b> (sirf payload encrypt; host-to-host).</li><li><b>SSL/TLS VPN</b>: browser/client based, port 443, remote users ke liye.</li><li><b>GRE</b>: tunnel banata (multicast/routing protocols le jaata) par <b>encrypt nahi</b>. <b>GRE over IPsec</b> dono.</li></ul><div class="tip">Concept level par CCNA mein aata hai: kaun sa type kahan use hota hai, IPsec ke services, ESP vs AH, site-to-site vs remote-access.</div>`],
+
+["Wireless Security",P("Wi-Fi hawa mein hai, koi bhi signal sun sakta hai. Isliye strong security zaroori.")+`<h4>Do kaam</h4><ul><li><b>Authentication</b>: kaun connect ho sakta hai?</li><li><b>Encryption</b>: data ko scramble karna taaki sunne wala samajh na sake.</li></ul><h4>Standards ka itihaas</h4>`+tbl([["Standard","Encryption","Security"],["<b>Open</b>","Koi nahi","Bilkul nahi"],["<b>WEP</b>","RC4, static key","Tootna aasan, <b>use mat karo</b>"],["<b>WPA</b>","<b>TKIP</b> (RC4 based)","Weak, WEP ka temporary fix"],["<b>WPA2</b>","<b>AES-CCMP</b>","Strong, aaj ka standard"],["<b>WPA3</b>","<b>AES-GCMP</b>, <b>SAE</b> (Dragonfly handshake)","Sabse naya, offline dictionary attack se safe, forward secrecy"]])+`<h4>Authentication modes</h4>`+tbl([["Mode","Kaise","Kahan"],["<b>Personal (PSK)</b>","Sab ke liye ek shared password (pre-shared key)","Ghar, chhota office"],["<b>Enterprise (802.1X)</b>","Har user ka alag login via <b>RADIUS server</b> + <b>EAP</b> methods (PEAP, EAP-TLS)","Company"]])+`<h4>Wireless attacks aur defence</h4><ul><li><b>Rogue AP</b>: bina permission ka AP (insider ne laga diya).</li><li><b>Evil twin</b>: asli jaisa naam wala fake AP, users ko phasane ke liye.</li><li><b>Deauth attack</b>, <b>eavesdropping</b>, <b>MITM</b>.</li><li>Defence: WPA2/WPA3, strong PSK, 802.1X, <b>MFP (Management Frame Protection)</b>, rogue detection (WLC), SSID hide karna (koi asli security nahi), MAC filter (weak).</li></ul><div class="exam">WPA2 = AES (CCMP). WPA3 = SAE. 802.1X = RADIUS. TKIP = WPA (weak). Personal=PSK, Enterprise=802.1X.</div>`]
+]]);
+
+M.push(["6. Automation &amp; Programmability (10%)",[
+["Traditional vs Controller-Based Networking, Planes",P("Pehle har router/switch ko <b>ek ek karke</b> CLI se configure karte the. 1000 devices pe ek change = bahut time aur galtiyaan. <b>Automation</b> yahi problem solve karti hai.")+`<h4>Network ke 3 planes</h4>`+tbl([["Plane","Kaam","Example"],["<b>Data plane (Forwarding)</b>","Packets ko actually forward karna","Routing/MAC table se frame forward, NAT, ACL, encapsulation"],["<b>Control plane</b>","Decision lena, tables banana","OSPF, STP, ARP, MAC learning"],["<b>Management plane</b>","Device ko configure/monitor","SSH, SNMP, NTP, syslog, Telnet"]])+`<h4>Traditional vs Controller-based</h4>`+tbl([["","Traditional","Controller-Based (SDN)"],["Control plane","<b>Distributed</b>, har device ka apna","<b>Centralized</b> controller mein"],["Config","Device-by-device CLI","Controller se ek jagah (GUI/API)"],["Change","Slow, error-prone","Fast, consistent, policy-based"],["Visibility","Sab alag alag dekhna","Poora network ek dashboard"]])+`<p><b>Fayda</b>: speed, consistency, kam human error, centralized policy, programmable, analytics.</p>`],
+
+["SDN Architecture, DNA Center",P("<b>SDN (Software-Defined Networking)</b> mein <b>control plane ko data plane se alag</b> karke ek <b>central controller</b> mein daal diya jaata hai. Devices sirf forward karte hain, controller sochta hai.")+D(560,230,[[170,10,220,34,"Application Layer (Apps/Scripts)"],[170,90,220,34,"Controller (Control Plane)"],[170,170,220,34,"Infrastructure (Data Plane devices)"]],[[280,44,280,90],[280,124,280,170]],[[290,70,"Northbound API (REST)"],[290,150,"Southbound API (NETCONF, RESTCONF, OpenFlow, SNMP, CLI)"]])+`<ul><li><b>Northbound API</b>: apps/admin ↔ controller. Aam taur pe <b>REST API</b>.</li><li><b>Southbound API</b>: controller ↔ devices. <b>NETCONF, RESTCONF, OpenFlow, OpFlex, SNMP, SSH/CLI</b>.</li></ul><h4>Network design ke 3 layers (SDN)</h4><ul><li><b>Underlay</b>: physical network (cables, switches, IP connectivity). Reliable transport.</li><li><b>Overlay</b>: virtual network jo underlay ke upar <b>tunnels</b> se bana (VXLAN, LISP). Alag logical topology, security segmentation.</li><li><b>Fabric</b>: underlay + overlay milke poora network.</li></ul><h4>Cisco solutions</h4><ul><li><b>Cisco DNA Center (Catalyst Center)</b>: campus network ka controller. Features: <b>Design</b> (site/IP/policy design), <b>Policy</b> (SD-Access, segmentation), <b>Provision</b> (devices auto-configure, Plug-and-Play), <b>Assurance</b> (health, analytics, troubleshooting). GUI + REST APIs. Traditional campus network (CLI) vs DNA Center (intent-based) ka fark: DNA Center se <b>automation + assurance + intent-based networking</b>.</li><li><b>SD-Access</b>: campus fabric (policy-based).</li><li><b>SD-WAN</b>: WAN ko controller se manage, kai paths (MPLS, internet, LTE) ko intelligently use karna.</li><li><b>ACI (Application Centric Infrastructure)</b>: data center SDN (APIC controller).</li></ul><div class="exam">"Control plane kaahan centralized hota hai?" = Controller-based/SDN mein. "Controller se devices tak API?" = Southbound. "App se controller tak?" = Northbound (REST).</div>`],
+
+["REST API aur HTTP Verbs",P("<b>API (Application Programming Interface)</b> = ek software doosre software se baat karne ka tareeka. <b>REST API</b> web ki tarah HTTP par chalti hai. Tum ek URL par request bhejte ho, server <b>data (JSON)</b> wapas deta hai.")+`<h4>REST ki khaasiyat</h4><ul><li><b>Stateless</b> (har request alag, server pichhli yaad nahi rakhta), <b>client-server</b>, <b>cacheable</b>, uniform interface, URI se resource pehchana jaata.</li><li>Transport: <b>HTTP/HTTPS</b>.</li></ul><h4>CRUD aur HTTP methods</h4>`+tbl([["CRUD","HTTP verb","Matlab","Example"],["<b>C</b>reate","<b>POST</b>","Naya banao","Naya VLAN add"],["<b>R</b>ead","<b>GET</b>","Padho/mangao","Interfaces ki list"],["<b>U</b>pdate","<b>PUT</b> / <b>PATCH</b>","Poora replace / thoda change","Interface description badlo"],["<b>D</b>elete","<b>DELETE</b>","Hatao","VLAN delete"]])+`<h4>Request ke parts</h4><pre>GET https://10.0.0.1/restconf/data/ietf-interfaces:interfaces
+ │       └─ URL = Protocol + Server + <b>URI/Resource path</b>
+ └─ Method (verb)
+Header: Content-Type: application/json, Authorization: Bearer ...
+Body (POST/PUT): {"name":"Gi0/1","enabled":true}</pre><h4>HTTP status codes</h4>`+tbl([["Code","Matlab"],["200 OK","Success"],["201 Created","Naya resource bana"],["204 No Content","Success, koi data nahi"],["400 Bad Request","Request galat"],["401 Unauthorized","Login nahi / galat credentials"],["403 Forbidden","Permission nahi"],["404 Not Found","Resource nahi mila"],["500 Internal Server Error","Server mein problem"]])+`<h4>Authentication</h4><p>Basic auth (user:pass base64), <b>API key</b>, <b>Token</b> (Bearer, OAuth). Hamesha <b>HTTPS</b>.</p><h4>NETCONF, RESTCONF, YANG</h4><ul><li><b>YANG</b>: data model (config ka structure/schema define karta).</li><li><b>NETCONF</b>: XML + SSH (port 830), YANG model ke saath device config.</li><li><b>RESTCONF</b>: REST jaisa (HTTP+JSON/XML) YANG ke saath.</li></ul>`],
+
+["Data Formats: JSON, XML, YAML",P("API ke zariye jo data aata-jaata hai wo ek <b>format</b> mein hota hai. Teen common:")+`<h4>JSON (JavaScript Object Notation) — sabse common, REST mein</h4><ul><li><b>Key : Value</b> pairs. <b>{ }</b> = object, <b>[ ]</b> = array/list, strings <b>"double quotes"</b> mein, comma se alag. Key-value ka matlab: ek naam aur uski value.</li></ul><pre>{
+  "hostname": "R1",
+  "model": "ISR4331",
+  "enabled": true,
+  "interfaces": [
+    { "name": "Gi0/0", "ip": "10.0.12.1", "mask": "255.255.255.252" },
+    { "name": "Gi0/1", "ip": "192.168.1.1", "mask": "255.255.255.0" }
+  ]
+}</pre><h4>XML (eXtensible Markup Language)</h4><p>Tags se data (HTML jaisa). Zyada verbose. NETCONF mein use.</p><pre>&lt;device&gt;
+  &lt;hostname&gt;R1&lt;/hostname&gt;
+  &lt;interface&gt;
+    &lt;name&gt;Gi0/0&lt;/name&gt;
+    &lt;ip&gt;10.0.12.1&lt;/ip&gt;
+  &lt;/interface&gt;
+&lt;/device&gt;</pre><h4>YAML (YAML Ain't Markup Language)</h4><p><b>Indentation</b> (spaces) se structure, sabse readable. Ansible playbooks mein. <b>Tab nahi, spaces</b>.</p><pre>hostname: R1
+interfaces:
+  - name: Gi0/0
+    ip: 10.0.12.1
+  - name: Gi0/1
+    ip: 192.168.1.1</pre>`+tbl([["","JSON","XML","YAML"],["Readable","Achha","Kam (verbose)","Sabse achha"],["Syntax","{ } [ ] : \" \"","&lt;tag&gt;","Indentation"],["Use","REST API","NETCONF","Ansible"]])+`<div class="exam">Exam mein JSON dikhake poochhte hain: "Interfaces ka naam kya hai?", "Ye object hai ya array?", "Value kya type ki hai?" Curly braces = object, square = array. Data types: string, number, boolean (true/false), null.</div>`],
+
+["Configuration Management Tools (Ansible, Puppet, Chef)",P("Ek jaisa config 500 devices par, har baar same tarah. Ye tools <b>desired state</b> batane se kaam karte hain. Fayda: <b>consistency</b>, repeatability, version control (Git), <b>configuration drift</b> rokna (devices ka config dheere dheere alag ho jaana).")+tbl([["Tool","Language","Agent?","Method","Port/Protocol"],["<b>Ansible</b>","<b>YAML</b> playbooks (Python based)","<b>Agentless</b>","<b>Push</b>, SSH se","SSH"],["<b>Puppet</b>","Puppet DSL (Ruby)","<b>Agent</b> chahiye","<b>Pull</b> (agent master se maangta)","TCP 8140"],["<b>Chef</b>","Ruby (recipes/cookbooks)","<b>Agent</b>","<b>Pull</b>","HTTPS"],["<b>Terraform</b>","HCL","Agentless","Infrastructure as Code, cloud provisioning","API"]])+`<p><b>Idempotent</b>: script baar baar chalao to bhi result same (jo pehle se sahi hai usse chhedta nahi).</p><h4>Ansible example (YAML)</h4><pre>- name: Configure VLANs
+  hosts: switches
+  tasks:
+    - name: Create VLAN 10
+      cisco.ios.ios_vlans:
+        config:
+          - vlan_id: 10
+            name: SALES</pre><h4>AI aur ML networking mein</h4><ul><li><b>Predictive AI</b>: past data se problem pehle batana (link fail hone wala hai).</li><li><b>Generative AI</b>: config/script likhna, troubleshooting help.</li><li><b>Machine Learning</b>: normal traffic seekh ke anomaly (attack) pakadna. DNA Center ka AI-driven analytics.</li></ul>`]
+]]);
+const LT=`<p><b>Kaise karein:</b> Packet Tracer kholo → devices lagao → cable jodo → CLI mein commands type karo → verify commands chalao. Har lab ke end mein <b>"Test"</b> zaroor karo, aur ek baar jaan-boojh ke galti karke troubleshoot bhi.</p>`;
+L.push(["Lab 1: Basic Device Config (Hostname, Passwords, Banner)","Basic",`<p><b>Goal:</b> Router ko naam, passwords, IP do aur PC se ping karo.<br><b>Topology:</b> PC — Switch — Router (R1). Router: 2911, Switch: 2960, PC. Router g0/0 ↔ Switch Fa0/1 (straight). PC ↔ Switch Fa0/2.</p><pre>Router&gt; enable
+Router# configure terminal
+Router(config)# hostname R1
+R1(config)# no ip domain-lookup
+R1(config)# enable secret cisco123
+R1(config)# service password-encryption
+R1(config)# banner motd #Authorized Only#
+R1(config)# line console 0
+R1(config-line)# password cisco
+R1(config-line)# login
+R1(config-line)# logging synchronous
+R1(config)# line vty 0 4
+R1(config-line)# password cisco
+R1(config-line)# login
+R1(config)# interface g0/0
+R1(config-if)# ip address 192.168.1.1 255.255.255.0
+R1(config-if)# description LAN
+R1(config-if)# no shutdown
+R1(config-if)# end
+R1# write memory
+R1# show ip interface brief
+R1# show running-config</pre><div class="tip"><b>Test:</b> PC: IP 192.168.1.10, mask 255.255.255.0, gateway 192.168.1.1. PC ke command prompt se <code>ping 192.168.1.1</code>. Success aana chahiye. Phir <code>reload</code> karke dekho: save kiya tha to config bachegi.</div>`]);
+L.push(["Lab 2: VLAN aur Trunk (2 Switches)","Basic",`<p><b>Goal:</b> 2 switches, 4 PCs: PC1, PC2 → VLAN10 (SALES); PC3, PC4 → VLAN20 (HR). Same VLAN ke PCs ping karein, alag VLAN ke nahi.<br><b>Topology:</b> SW1 Fa0/1: PC1(VLAN10), Fa0/2: PC3(VLAN20). SW2 Fa0/1: PC2(VLAN10), Fa0/2: PC4(VLAN20). SW1 g0/1 ↔ SW2 g0/1 trunk.<br>IPs: PC1 192.168.10.1, PC2 192.168.10.2, PC3 192.168.20.1, PC4 192.168.20.2 (/24).</p><pre>! SW1 aur SW2 dono par same
+vlan 10
+ name SALES
+vlan 20
+ name HR
+vlan 99
+ name NATIVE
+interface fa0/1
+ switchport mode access
+ switchport access vlan 10
+interface fa0/2
+ switchport mode access
+ switchport access vlan 20
+interface g0/1
+ switchport mode trunk
+ switchport trunk native vlan 99
+ switchport trunk allowed vlan 10,20,99
+end
+show vlan brief
+show interfaces trunk</pre><div class="tip"><b>Test:</b> PC1→PC2 ping <b>success</b>. PC1→PC3 <b>fail</b> (abhi routing nahi, sahi hai). <b>Troubleshoot practice:</b> SW2 par VLAN 20 delete karke dekho PC4 ka kya hota hai.</div>`]);
+L.push(["Lab 3: Router-on-a-Stick (Inter-VLAN)","Intermediate",`<p><b>Goal:</b> Lab 2 ke VLAN10 aur VLAN20 ko aapas mein baat karwao.<br><b>Add:</b> SW1 par ek router (R1) lagao: R1 g0/0 ↔ SW1 Fa0/24.</p><pre>! SW1
+interface fa0/24
+ switchport mode trunk
+! R1
+interface g0/0
+ no shutdown
+interface g0/0.10
+ encapsulation dot1q 10
+ ip address 192.168.10.254 255.255.255.0
+interface g0/0.20
+ encapsulation dot1q 20
+ ip address 192.168.20.254 255.255.255.0
+end
+show ip route
+show interfaces trunk</pre><div class="tip"><b>PC gateways:</b> VLAN10 PCs → 192.168.10.254, VLAN20 PCs → 192.168.20.254. <b>Test:</b> PC1→PC3 ping ab <b>success</b>. Pehli ping ARP ki wajah se timeout ho sakti hai.</div>`]);
+L.push(["Lab 4: L3 Switch SVI Inter-VLAN","Intermediate",`<p><b>Goal:</b> Router ki jagah multilayer switch (3560) se routing.</p><pre>ip routing
+vlan 10
+vlan 20
+interface vlan 10
+ ip address 192.168.10.254 255.255.255.0
+ no shutdown
+interface vlan 20
+ ip address 192.168.20.254 255.255.255.0
+ no shutdown
+interface range fa0/1 - 2
+ switchport mode access
+ switchport access vlan 10
+interface range fa0/3 - 4
+ switchport mode access
+ switchport access vlan 20
+show ip route
+show ip interface brief</pre><div class="tip"><b>Dhyaan:</b> Switch par <code>ip routing</code> bhoolne se kaam nahi karega. 3560 par <code>switchport mode</code> se pehle <code>switchport trunk encapsulation dot1q</code> chahiye (trunk ke liye).</div>`]);
+L.push(["Lab 5: Static aur Default Route","Basic",`<p><b>Topology:</b> PC1 — R1 — R2 — PC2. R1 g0/0 = 192.168.1.1/24 (LAN1). R1 g0/1 = 10.0.12.1/30. R2 g0/1 = 10.0.12.2/30. R2 g0/0 = 192.168.2.1/24 (LAN2). PC1 192.168.1.10 gw .1. PC2 192.168.2.10 gw .1.</p><pre>! R1
+ip route 192.168.2.0 255.255.255.0 10.0.12.2
+! R2
+ip route 192.168.1.0 255.255.255.0 10.0.12.1
+! Ya default route (R1 par)
+ip route 0.0.0.0 0.0.0.0 10.0.12.2
+
+show ip route
+ping 192.168.2.10
+traceroute 192.168.2.10</pre><div class="tip"><b>Practice:</b> R2 ka route hata ke ping karo: request jayegi par reply nahi aayegi. Ek floating static bhi banao: <code>ip route 192.168.2.0 255.255.255.0 10.0.99.2 200</code>.</div>`]);
+L.push(["Lab 6: OSPF Single Area","Intermediate",`<p><b>Topology:</b> Lab 5 jaisa. Static routes hata do (<code>no ip route ...</code>) aur OSPF lagao.</p><pre>! R1
+router ospf 1
+ router-id 1.1.1.1
+ network 192.168.1.0 0.0.0.255 area 0
+ network 10.0.12.0 0.0.0.3 area 0
+ passive-interface g0/0
+! R2
+router ospf 1
+ router-id 2.2.2.2
+ network 192.168.2.0 0.0.0.255 area 0
+ network 10.0.12.0 0.0.0.3 area 0
+ passive-interface g0/0
+end
+show ip ospf neighbor
+show ip route ospf
+show ip protocols
+show ip ospf interface brief</pre><div class="tip"><b>Test:</b> Neighbor state <b>FULL</b>. Routing table mein <code>O 192.168.2.0/24 [110/2]</code>. <b>Troubleshoot practice:</b> R2 par <code>ip ospf hello-interval 5</code> lagao, neighbor toot jayega (timer mismatch). Fix karo.</div>`]);
+L.push(["Lab 7: OSPF DR/BDR aur Tuning (Multi-access)","Advanced",`<p><b>Topology:</b> 3 routers (R1, R2, R3) ek switch se juday, ek hi subnet 10.0.0.0/24 (R1 .1, R2 .2, R3 .3). Sab area 0.</p><pre>! Sab routers par
+router ospf 1
+ network 10.0.0.0 0.0.0.255 area 0
+show ip ospf neighbor            (DR/BDR/DROTHER dekho)
+
+! R3 ko DR banao
+interface g0/0
+ ip ospf priority 200            (R3 par)
+interface g0/0
+ ip ospf priority 0              (R1 par, kabhi DR nahi)
+clear ip ospf process            (election dobara)
+show ip ospf interface g0/0
+
+! Cost tune
+router ospf 1
+ auto-cost reference-bandwidth 1000
+interface g0/1
+ ip ospf cost 5</pre><div class="tip">Dekho: DR/BDR election <b>non-preemptive</b> hai, isliye <code>clear ip ospf process</code> ke bina turant nahi badlega.</div>`]);
+L.push(["Lab 8: DHCP Server aur Relay","Intermediate",`<p><b>Topology:</b> PC — SW — R1 — R2. R1 par DHCP pool LAN ke liye. Phir R2 par ek aur LAN (192.168.2.0/24) jo R1 ke DHCP server se IP le (relay).</p><pre>! R1 (DHCP server)
+ip dhcp excluded-address 192.168.1.1 192.168.1.10
+ip dhcp pool LAN1
+ network 192.168.1.0 255.255.255.0
+ default-router 192.168.1.1
+ dns-server 8.8.8.8
+ip dhcp excluded-address 192.168.2.1 192.168.2.10
+ip dhcp pool LAN2
+ network 192.168.2.0 255.255.255.0
+ default-router 192.168.2.1
+! R2 (relay): LAN2 wale interface par
+interface g0/0
+ ip address 192.168.2.1 255.255.255.0
+ ip helper-address 10.0.12.1
+show ip dhcp binding
+show ip dhcp pool</pre><div class="tip"><b>Test:</b> PC ko DHCP mode par karo (Desktop → IP Configuration → DHCP). IP milna chahiye. LAN2 ke PC ko bhi (R1 aur R2 ke beech routing hona zaroori!).</div>`]);
+L.push(["Lab 9: NAT / PAT","Intermediate",`<p><b>Topology:</b> PC (192.168.1.10) — R1 — ISP-Router — Server (8.8.8.8). R1 g0/0 inside, R1 s0/0/0 ya g0/1 (203.0.113.1/30) outside. ISP router 203.0.113.2.</p><pre>! R1
+ip route 0.0.0.0 0.0.0.0 203.0.113.2
+interface g0/0
+ ip nat inside
+interface g0/1
+ ip nat outside
+access-list 1 permit 192.168.1.0 0.0.0.255
+ip nat inside source list 1 interface g0/1 overload
+! Static NAT (server ke liye)
+ip nat inside source static 192.168.1.50 203.0.113.5
+show ip nat translations
+show ip nat statistics</pre><div class="tip"><b>Test:</b> PC se 8.8.8.8 ping karo, phir <code>show ip nat translations</code>: Inside local 192.168.1.10 → Inside global 203.0.113.1 dikhega.</div>`]);
+L.push(["Lab 10: Standard ACL","Intermediate",`<p><b>Goal:</b> Lab 5 ki topology mein PC1 (192.168.1.10) ko LAN2 tak jaane se roko, baaki allow.</p><pre>! R2 par (destination ke paas)
+access-list 10 deny host 192.168.1.10
+access-list 10 permit any
+interface g0/0                 (LAN2 wala interface)
+ ip access-group 10 out
+show access-lists
+show ip interface g0/0</pre><div class="tip"><b>Test:</b> PC1→PC2 fail. Doosra PC (192.168.1.20) →PC2 success. Hit counters badhte dekho (<code>show access-lists</code>).</div>`]);
+L.push(["Lab 11: Extended ACL (Named)","Advanced",`<p><b>Goal:</b> LAN1 ko server (192.168.2.50) par sirf HTTP/HTTPS aur ping allow, baaki sab block. Server ko HTTP service enable karo.</p><pre>! R1 par (source ke paas)
+ip access-list extended WEB-ONLY
+ permit tcp 192.168.1.0 0.0.0.255 host 192.168.2.50 eq 80
+ permit tcp 192.168.1.0 0.0.0.255 host 192.168.2.50 eq 443
+ permit icmp 192.168.1.0 0.0.0.255 any
+ deny ip any any log
+interface g0/0
+ ip access-group WEB-ONLY in
+show access-lists
+! Edit: beech mein line daalna
+ip access-list extended WEB-ONLY
+ 15 permit udp any any eq 53</pre><div class="tip"><b>Test:</b> PC se browser mein server ka IP kholo (success). <code>ftp 192.168.2.50</code> (block).</div>`]);
+L.push(["Lab 12: Port Security","Intermediate",`<pre>interface fa0/1
+ switchport mode access
+ switchport port-security
+ switchport port-security maximum 1
+ switchport port-security mac-address sticky
+ switchport port-security violation shutdown
+end
+show port-security
+show port-security interface fa0/1
+show running-config interface fa0/1</pre><div class="tip"><b>Test:</b> PC1 ping se MAC seekha jayega (sticky). Ab PC1 hata ke doosra PC lagao: port <b>err-disabled</b> ho jayega. Recover: <code>shutdown</code> phir <code>no shutdown</code>. <b>Practice:</b> violation <b>restrict</b> aur <b>protect</b> try karke fark dekho.</div>`]);
+L.push(["Lab 13: STP, Root Bridge, PortFast, BPDU Guard","Intermediate",`<p><b>Topology:</b> 3 switches ek triangle mein (SW1-SW2, SW2-SW3, SW1-SW3). PCs access ports par.</p><pre>! Sab switches par
+spanning-tree mode rapid-pvst
+! SW1 ko root banao
+spanning-tree vlan 1 root primary
+! SW2 ko secondary
+spanning-tree vlan 1 root secondary
+! PC wale ports par
+interface range fa0/10 - 20
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+show spanning-tree vlan 1
+show spanning-tree summary</pre><div class="tip"><b>Dekho:</b> Root bridge par saare ports Designated. Kaun sa port Blocked/Altn hai? Wo link toro, kitni jaldi network recover hota hai (RSTP tez). <b>BPDU guard test:</b> PortFast port par ek switch jodo, port err-disable ho jayega.</div>`]);
+L.push(["Lab 14: EtherChannel (LACP)","Intermediate",`<p><b>Topology:</b> SW1 aur SW2 ke beech 2 cables (Fa0/1-2 dono taraf).</p><pre>! SW1 aur SW2 dono par
+interface range fa0/1 - 2
+ channel-group 1 mode active
+interface port-channel 1
+ switchport mode trunk
+end
+show etherchannel summary
+show interfaces port-channel 1
+show spanning-tree</pre><div class="tip"><b>Dekho:</b> Port-channel flag <b>SU</b>, members <b>P</b>. STP mein ek hi link (Po1) dikhega, koi port blocked nahi. Ek cable nikalo, connectivity chalegi. <b>Practice:</b> ek taraf <b>active</b> aur dusri taraf <b>passive</b> (bhi banta hai); dono <b>passive</b> (nahi banta).</div>`]);
+L.push(["Lab 15: SSH Secure Remote Access","Basic",`<pre>hostname R1
+ip domain-name lab.local
+crypto key generate rsa modulus 2048
+username admin secret Admin@123
+ip ssh version 2
+line vty 0 4
+ login local
+ transport input ssh
+ exec-timeout 5 0
+end
+show ip ssh
+! PC ke Command Prompt se
+ssh -l admin 192.168.1.1</pre><div class="tip"><b>Test:</b> <code>telnet 192.168.1.1</code> fail hona chahiye (transport input ssh). SSH success. Switch ke liye <code>interface vlan 1</code> par IP aur <code>ip default-gateway</code> chahiye.</div>`]);
+L.push(["Lab 16: IPv6 Addressing aur Static Route","Intermediate",`<p><b>Topology:</b> PC1 — R1 — R2 — PC2. LAN1 2001:db8:1::/64, WAN 2001:db8:12::/64, LAN2 2001:db8:2::/64.</p><pre>! R1
+ipv6 unicast-routing
+interface g0/0
+ ipv6 address 2001:db8:1::1/64
+ no shutdown
+interface g0/1
+ ipv6 address 2001:db8:12::1/64
+ no shutdown
+ipv6 route 2001:db8:2::/64 2001:db8:12::2
+! R2
+ipv6 unicast-routing
+interface g0/1
+ ipv6 address 2001:db8:12::2/64
+ no shutdown
+interface g0/0
+ ipv6 address 2001:db8:2::1/64
+ no shutdown
+ipv6 route 2001:db8:1::/64 2001:db8:12::1
+show ipv6 interface brief
+show ipv6 route
+ping 2001:db8:2::10</pre><div class="tip">PC ko IPv6 static ya Auto Config (SLAAC) par rakho. Dekho ki har interface par <b>FE80::</b> link-local automatic ban gaya.</div>`]);
+L.push(["Lab 17: HSRP (Gateway Redundancy)","Advanced",`<p><b>Topology:</b> PC — SW — (R1, R2) — R3/ISP. Virtual gateway 192.168.1.254.</p><pre>! R1 (Active)
+interface g0/0
+ ip address 192.168.1.2 255.255.255.0
+ standby version 2
+ standby 1 ip 192.168.1.254
+ standby 1 priority 110
+ standby 1 preempt
+! R2 (Standby)
+interface g0/0
+ ip address 192.168.1.3 255.255.255.0
+ standby version 2
+ standby 1 ip 192.168.1.254
+show standby brief</pre><div class="tip"><b>Test:</b> PC gateway = 192.168.1.254. <code>ping -t 8.8.8.8</code> chalate hue R1 ka link band karo. R2 Active ho jayega, 1-2 ping drop honge phir chalega. R1 wapas laao: preempt se wo Active ban jayega.</div>`]);
+L.push(["Lab 18: DHCP Snooping aur DAI","Advanced",`<pre>! SW1 (VLAN 10, uplink g0/1 asli DHCP server ki taraf)
+ip dhcp snooping
+ip dhcp snooping vlan 10
+interface g0/1
+ ip dhcp snooping trust
+interface range fa0/1 - 20
+ ip dhcp snooping limit rate 15
+ip arp inspection vlan 10
+interface g0/1
+ ip arp inspection trust
+show ip dhcp snooping
+show ip dhcp snooping binding
+show ip arp inspection</pre><div class="tip"><b>Test:</b> User port par ek fake DHCP server lagao (PT mein server DHCP ON). Snooping untrusted port ka Offer drop kar dega aur client asli server se IP legi.</div>`]);
+L.push(["Lab 19: NTP, Syslog aur SNMP","Intermediate",`<pre>! R1 ko NTP server banao
+ntp master 3
+! R2
+ntp server 10.0.12.1
+show ntp status
+show ntp associations
+! Syslog
+service timestamps log datetime msec
+logging host 10.0.0.60
+logging trap warnings
+show logging
+! SNMP
+snmp-server community CISCO-RO ro
+snmp-server host 10.0.0.50 version 2c CISCO-RO
+snmp-server enable traps
+show snmp</pre><div class="tip">PT mein server ke Services tab mein Syslog aur NTP enable karo. Interface shut/no shut karke syslog message server par dekho.</div>`]);
+L.push(["Lab 20: Capstone: Poora Campus Network","Advanced",`<p><b>Goal:</b> Ab tak ke sab concepts ek network mein. Ye lab karna matlab tum CCNA ke liye taiyaar ho.</p><ol><li><b>Topology</b>: 2 access switches, 1 L3 distribution switch (ya router), 1 edge router, ISP router, server.</li><li><b>VLANs</b>: 10 (Sales), 20 (HR), 99 (Mgmt/Native). Trunks aur access ports.</li><li><b>Addressing</b>: 192.168.0.0/22 ko VLSM se tod ke VLANs aur WAN link do.</li><li><b>Inter-VLAN</b> routing (SVI).</li><li><b>OSPF</b> internal + default route ISP ki taraf, <code>default-information originate</code>.</li><li><b>DHCP</b> VLAN 10 aur 20 ke liye, <b>NAT/PAT</b> edge router par.</li><li><b>STP</b>: root primary, portfast + bpduguard.</li><li><b>Security</b>: port security, SSH only, enable secret, ACL (Sales HR server tak nahi), banner.</li><li><b>Services</b>: NTP, syslog.</li><li>End-to-end test: Sales PC se ISP ke server ko ping.</li></ol><div class="tip"><b>Troubleshoot drill:</b> Kisi dost se (ya khud) 3 galtiyaan daalo (VLAN mismatch, wildcard galat, NAT inside/outside ulta) aur khud dhoondo.</div>`]);
+L.push(["Lab 21: Same Labs GNS3 / EVE-NG mein","Info",`<ul><li>GNS3 mein real IOS image chahiye (IOSv, IOSvL2, c7200, CSR1000v). Images <b>legally</b> Cisco account (Cisco Modeling Labs/VIRL) se. Piracy se bacho.</li><li>Setup: GNS3 install → <b>Edit → Preferences</b> → Dynamips ya QEMU mein image add → Template banao → devices drag-drop → link → <b>Start all</b> → device par right-click → Console.</li><li>Commands wahi hain jo Packet Tracer wale labs mein hain. GNS3 mein advanced features (full IOS) milte hain.</li><li>Alternative: <b>Cisco Modeling Labs (CML)</b>, <b>EVE-NG</b>.</li></ul>`]);
+
+M.push(["7. Cheat Sheets, Troubleshooting aur Exam Tips",[
+["Commands Cheat Sheet (Ek Nazar Mein)",`<h4>Basics</h4>`+tbl([["Kaam","Command"],["Privileged mode","<code>enable</code>"],["Config mode","<code>configure terminal</code>"],["Save","<code>write memory</code> / <code>copy run start</code>"],["Interface ON","<code>no shutdown</code>"],["IP lagana","<code>ip address A.B.C.D mask</code>"],["Status","<code>show ip interface brief</code>"],["Reboot","<code>reload</code>"]])+`<h4>Switching</h4>`+tbl([["Kaam","Command"],["VLAN banao","<code>vlan 10</code> + <code>name X</code>"],["Access port","<code>switchport mode access</code> + <code>switchport access vlan 10</code>"],["Trunk","<code>switchport mode trunk</code>, <code>switchport trunk native vlan 99</code>, <code>switchport trunk allowed vlan 10,20</code>"],["Verify","<code>show vlan brief</code>, <code>show interfaces trunk</code>, <code>show mac address-table</code>"],["STP mode","<code>spanning-tree mode rapid-pvst</code>"],["Root","<code>spanning-tree vlan 1 root primary</code>"],["PortFast/BPDU","<code>spanning-tree portfast</code>, <code>spanning-tree bpduguard enable</code>"],["EtherChannel","<code>channel-group 1 mode active</code>, <code>show etherchannel summary</code>"],["ROAS","<code>encapsulation dot1q 10</code> + IP on sub-if"],["L3 switch","<code>ip routing</code>, <code>interface vlan 10</code>"]])+`<h4>Routing</h4>`+tbl([["Kaam","Command"],["Static","<code>ip route NET MASK NEXT-HOP [AD]</code>"],["Default","<code>ip route 0.0.0.0 0.0.0.0 NEXT-HOP</code>"],["OSPF","<code>router ospf 1</code>, <code>network X W area 0</code>, <code>router-id</code>, <code>passive-interface</code>"],["OSPF verify","<code>show ip ospf neighbor</code>, <code>show ip route ospf</code>, <code>show ip protocols</code>, <code>show ip ospf interface brief</code>"],["HSRP","<code>standby 1 ip VIP</code>, <code>standby 1 priority</code>, <code>standby 1 preempt</code>, <code>show standby brief</code>"],["IPv6","<code>ipv6 unicast-routing</code>, <code>ipv6 address X/64</code>, <code>show ipv6 interface brief</code>"]])+`<h4>Services</h4>`+tbl([["Kaam","Command"],["NAT PAT","<code>ip nat inside/outside</code>, <code>ip nat inside source list 1 interface g0/1 overload</code>, <code>show ip nat translations</code>"],["DHCP server","<code>ip dhcp pool X</code>, <code>network</code>, <code>default-router</code>, <code>dns-server</code>, <code>ip dhcp excluded-address</code>"],["DHCP relay","<code>ip helper-address</code>"],["NTP","<code>ntp server X</code>, <code>show ntp status</code>"],["Syslog","<code>logging host X</code>, <code>logging trap N</code>"],["SNMP","<code>snmp-server community X ro</code>"]])+`<h4>Security</h4>`+tbl([["Kaam","Command"],["ACL apply","<code>ip access-group N in|out</code>, VTY: <code>access-class N in</code>"],["Port security","<code>switchport port-security</code>, <code>maximum</code>, <code>mac-address sticky</code>, <code>violation shutdown</code>"],["DHCP snooping","<code>ip dhcp snooping</code>, <code>ip dhcp snooping vlan 10</code>, <code>ip dhcp snooping trust</code>"],["DAI","<code>ip arp inspection vlan 10</code>"],["SSH","<code>ip domain-name</code>, <code>crypto key generate rsa</code>, <code>login local</code>, <code>transport input ssh</code>"],["Passwords","<code>enable secret</code>, <code>service password-encryption</code>"]])],
+
+["Troubleshooting Ka Systematic Tarika",P("Network down hai. Ghabrao mat. Ek <b>process</b> follow karo:")+`<ol><li><b>Problem define karo</b>: kya kaam nahi kar raha? Kab se? Kya change hua? Sab ko ya ek ko?</li><li><b>Bottom-up</b>: Layer 1 se shuru.</li><li><b>Ek change ek baar</b>, test karo.</li><li><b>Document</b> karo.</li></ol><h4>Layer by layer checklist</h4>`+tbl([["Layer","Kya check karein","Command"],["<b>1 Physical</b>","Cable lagi? Link light? Interface down?","<code>show ip interface brief</code>, <code>show interfaces</code>"],["<b>2 Data Link</b>","VLAN, trunk, duplex, STP block, MAC table, port security err-disable","<code>show vlan brief</code>, <code>show interfaces trunk</code>, <code>show mac address-table</code>, <code>show spanning-tree</code>, <code>show port-security</code>"],["<b>3 Network</b>","IP/mask/gateway sahi? Route hai? ACL? NAT? OSPF neighbor?","<code>ping</code>, <code>traceroute</code>, <code>show ip route</code>, <code>show ip ospf neighbor</code>, <code>show access-lists</code>"],["<b>4+ Upper</b>","Port blocked? DNS? Service chal rahi?","<code>nslookup</code>, <code>telnet X 80</code>"]])+`<h4>Common problems → likely reason</h4>`+tbl([["Symptom","Reason"],["Interface administratively down","<code>no shutdown</code> bhool gaye"],["up/down","Encapsulation/clock/duplex/keepalive mismatch"],["Same VLAN ping nahi","Galat VLAN, trunk allowed list, subnet galat"],["Alag VLAN ping nahi","Gateway galat, ROAS/SVI nahi, <code>ip routing</code> nahi"],["Ping ek taraf se chalta, dusri se nahi","Return route nahi, ACL ek taraf"],["OSPF neighbor INIT/EXSTART","Timer/area/ACL/MTU mismatch"],["Internet nahi par LAN chal raha","Default route nahi, NAT galat, DNS galat"],["IP 169.254.x.x mila","DHCP server nahi pahunch raha"],["Port err-disabled","Port security violation / BPDU guard"],["Network slow + switch LED fast blink","Loop / broadcast storm (STP)"]])],
+
+["Exam Day Tips aur Common Traps",`<h4>Exam se pehle</h4><ul><li>Subnetting 30 second mein, ACL wildcard, OSPF show commands, VLAN/trunk config ratt lo.</li><li>Roz ek lab bina dekhe karo. Mock tests (Boson, Pearson, official Cisco Press guide, Jeremy's IT Lab on YouTube free).</li><li>Weak topics ki list banao aur dobara padho.</li></ul><h4>Exam mein</h4><ul><li><b>Time</b>: ~1 minute per question. Simulation par zyada time lagta hai, pehle simple wale karo.</li><li>Question dhyaan se padho: "NOT", "EXCEPT", "BEST" par dhyaan.</li><li>Diagram mein har link ka IP/VLAN dekho, kuch bhi assume mat karo.</li><li>MCQ mein eliminate karo: 2 galat answers pehle hata do.</li><li>Sim mein <code>?</code>, Tab, <code>show</code> commands use kar sakte ho. Config ke baad verify karo. Save mat bhoolo (<code>write memory</code> agar sim mein bola ho).</li></ul><h4>Common traps</h4><ul><li><b>Interface ko no shutdown</b> (router).</li><li><b>Wildcard</b> vs <b>subnet mask</b> mix karna.</li><li>ACL ka <b>implicit deny</b>, standard destination ke paas, extended source ke paas.</li><li>OSPF <b>network</b> command mein galat wildcard.</li><li>Trunk par native VLAN mismatch, allowed list mein VLAN missing.</li><li>PAgP aur LACP mode names mix karna.</li><li>AD value yaad na hona (Static 1, eBGP 20, EIGRP 90, OSPF 110, RIP 120).</li><li>2.4 GHz channels 1, 6, 11.</li><li>Port numbers (SSH 22, Telnet 23, DNS 53, DHCP 67/68, HTTPS 443, SNMP 161/162).</li></ul><div class="exam"><b>Last 3 din:</b> Naye topics mat seekho. Cheat sheet padho, ek full mock exam do, achhi neend lo. All the best! 🌿</div>`]
+]]);
+
+QZ.push(["Module 0 & 1: Fundamentals",[
+["Switch kaunsa address dekh ke forward karta hai, router kaunsa?","Switch = destination <b>MAC</b> (Layer 2). Router = destination <b>IP</b> (Layer 3)."],
+["Ek switch par 3 VLANs hain aur 12 ports use mein hain. Kitne broadcast aur collision domains?","Broadcast domains = 3 (har VLAN ek). Collision domains = 12 (har port alag)."],
+["TCP 3-way handshake ke steps?","SYN → SYN-ACK → ACK."],
+["DNS, DHCP, SNMP, NTP, TFTP ke ports?","DNS 53, DHCP 67/68, SNMP 161/162, NTP 123, TFTP 69 (sab UDP)."],
+["192.168.10.100/27 ka network, broadcast, hosts?","Block 32. 100 → 96–127. Network .96, Broadcast .127, Hosts .97–.126 (30)."],
+["Kisi ko 300 hosts chahiye, minimum prefix?","2⁹−2 = 510 ≥ 300 → host bits 9 → <b>/23</b>."],
+["192.168.4.0/24 se 192.168.7.0/24 summarize karo.","3rd octet 4–7 (block 4) → <b>192.168.4.0/22</b>."],
+["IPv6 FE80::/10 kaunsa type?","Link-local address."],
+["EUI-64 mein kya kya hota hai?","MAC ke beech FFFE daalna aur 7th bit flip karna."],
+["Duplex mismatch ke symptoms?","Late collisions, CRC errors, slow link (link up rehta hai)."],
+["Hypervisor Type 1 aur Type 2 ka example?","Type 1: ESXi, Hyper-V. Type 2: VirtualBox, VMware Workstation."],
+["Wi-Fi 2.4 GHz mein non-overlapping channels?","1, 6, 11."]
+]]);
+QZ.push(["Module 2: Network Access",[
+["Switch port ko VLAN mein kaise daalte hain?","<code>switchport mode access</code> + <code>switchport access vlan 10</code>."],
+["Native VLAN kya hai aur mismatch ho to kya hota hai?","Trunk par untagged VLAN. Mismatch → CDP errors, VLAN leak, security risk."],
+["DTP mein auto + auto ka result?","Access (trunk nahi banta)."],
+["Router-on-a-stick mein sub-interface par kaunsi command zaroori?","<code>encapsulation dot1q VLAN-ID</code> + IP address."],
+["STP mein Root Bridge kaise chunta hai?","Lowest Bridge ID (priority + MAC). Default priority 32768."],
+["STP port roles aur Blocking port ka naam?","Root, Designated, Alternate (blocked). Root bridge ke saare ports designated."],
+["RSTP ke 3 states?","Discarding, Learning, Forwarding."],
+["PortFast aur BPDU Guard ek saath kyun?","PortFast tez forwarding; BPDU Guard port ko err-disable karta hai agar koi switch laga de (loop se bachao)."],
+["Dono taraf LACP passive ho to EtherChannel banega?","Nahi, kam se kam ek active hona chahiye."],
+["CDP aur LLDP ka fark?","CDP Cisco proprietary, LLDP open standard (IEEE 802.1AB)."],
+["Lightweight AP aur WLC ke beech kaunsa protocol?","CAPWAP."],
+["WLAN banate samay Layer 2 security mein kaunsi best choice?","WPA2/WPA3 with AES. Enterprise ho to 802.1X (RADIUS)."]
+]]);
+QZ.push(["Module 3: IP Connectivity",[
+["Router best route kaise chunta hai (order)?","1) Longest prefix match, 2) Lowest AD, 3) Lowest metric."],
+["AD: Static, OSPF, RIP, EIGRP, eBGP?","1, 110, 120, 90, 20."],
+["Floating static route kya hai?","Backup static route jiska AD zyada rakha jata hai taaki primary fail hone par hi use ho."],
+["OSPF neighbor ke liye kya match hona zaroori?","Area, subnet/mask, hello/dead timers, authentication, stub flag; RID unique."],
+["OSPF Router ID chunne ka order?","Manual router-id, highest loopback IP, highest active physical IP."],
+["DR/BDR election kaise hota hai?","Highest OSPF priority, tie par highest Router ID. Priority 0 = kabhi DR nahi. Non-preemptive."],
+["Default OSPF hello aur dead timers (broadcast)?","10 s aur 40 s."],
+["Gigabit link ki OSPF cost default mein kitni aur kyun problem?","1 (reference BW 100 Mbps). FastEthernet aur Gigabit same cost, isliye reference bandwidth badhao."],
+["Neighbor EXSTART par atka. Reason?","MTU mismatch (aam taur pe)."],
+["HSRP, VRRP, GLBP: kaun open standard aur kaun load-balance?","VRRP open standard. Sirf GLBP load-balance karta hai."],
+["HSRP default priority aur zyada priority wala kaun?","100. Zyada priority = Active."],
+["10.1.1.0/24 ka floating static kaise likhoge (AD 200)?","<code>ip route 10.1.1.0 255.255.255.0 NEXT-HOP 200</code>."]
+]]);
+QZ.push(["Module 4: IP Services",[
+["PAT aur Dynamic NAT ka fark?","PAT many-to-1 (ports se, <code>overload</code>), Dynamic NAT pool se 1-to-1."],
+["Inside Local aur Inside Global?","Inside Local = andar ka private IP. Inside Global = bahar dikhne wala public IP."],
+["DHCP DORA expand karo.","Discover, Offer, Request, Acknowledge."],
+["DHCP relay command?","<code>ip helper-address SERVER-IP</code> (client wale interface par)."],
+["Client ko 169.254.x.x mila matlab?","DHCP server nahi mila (APIPA)."],
+["NTP stratum 0 aur 1?","0 = reference clock (atomic/GPS), 1 = us se seedha juda server. Chhota = accurate."],
+["SNMP v3 ka fayda?","Authentication + encryption (v1/v2c plain-text community)."],
+["Syslog level 0 aur 7?","0 = Emergencies (sabse serious), 7 = Debugging."],
+["QoS mein Policing vs Shaping?","Policing excess traffic drop/re-mark karta hai; Shaping buffer karke delay karta hai."],
+["Voice ke liye DSCP aur queue?","EF (46), LLQ."],
+["TFTP vs FTP?","TFTP UDP 69 no auth. FTP TCP 20/21 with auth."]
+]]);
+QZ.push(["Module 5 & 6: Security aur Automation",[
+["Standard ACL kahan lagate hain?","Destination ke paas (sirf source dekhta hai)."],
+["Extended ACL kahan lagate hain?","Source ke paas."],
+["ACL ke end mein kya hota hai?","Implicit deny any."],
+["/26 ka wildcard mask?","0.0.0.63."],
+["Port security violation modes?","shutdown (default, err-disable), restrict (drop+log), protect (drop, no log)."],
+["DHCP Snooping kya rokta hai?","Rogue DHCP server (untrusted port ka Offer/ACK drop)."],
+["DAI kis attack se bachata hai?","ARP spoofing / poisoning (MITM)."],
+["RADIUS aur TACACS+ ke fark?","RADIUS: open, UDP, sirf password encrypt, auth+authz combined. TACACS+: Cisco, TCP 49, poora packet encrypt, AAA alag."],
+["WPA2 aur WPA3 ka encryption/handshake?","WPA2: AES-CCMP (PSK/802.1X). WPA3: SAE handshake, GCMP."],
+["Site-to-site vs Remote-access VPN?","Site-to-site: do networks, permanent tunnel. Remote-access: ek user client se."],
+["SDN mein Northbound aur Southbound API?","Northbound: app ↔ controller (REST). Southbound: controller ↔ devices (NETCONF, RESTCONF, OpenFlow)."],
+["HTTP verbs aur CRUD?","POST=Create, GET=Read, PUT/PATCH=Update, DELETE=Delete."],
+["Ansible, Puppet, Chef: agent aur method?","Ansible agentless push (SSH, YAML). Puppet/Chef agent-based pull."],
+["JSON mein { } aur [ ] kya?","{ } = object (key:value), [ ] = array (list)."]
+]]);
+const nav=document.getElementById('nav'),app=document.getElementById('app');
+const C=['#7a9e6b','#2f7d5b','#3f8f9b','#c9704a','#b88a3e','#8a6fa8','#5b7a99','#a0713f'],IC=['🌱','🧭','🔌','🌐','🧮','🛡️','🤖','📋'];
+let n='',h='';
+M.forEach((m,i)=>{n+=`<h4>${IC[i%8]} ${m[0]}</h4>`;h+=`<h2 class="mod" id="m${i}" style="--mc:${C[i%8]}">${IC[i%8]} ${m[0]}</h2>`;m[1].forEach((t,j)=>{const id=`t${i}_${j}`;n+=`<a href="#${id}" data-id="${id}">${t[0]}</a>`;h+=`<section class="card topic" id="${id}" style="--mc:${C[i%8]}"><h3>${t[0]}</h3>${t[1]}</section>`})});
+n+='<h4>🧪 Labs (Packet Tracer / GNS3)</h4>';
+h+=`<h2 class="mod" id="labs" style="--mc:#2f7d5b">🧪 Labs: Basic Se Advance</h2><div class="card"><b>Pehle setup:</b> Packet Tracer kholo → devices drag karo → cable se jodo → device par click → CLI tab → commands type karo. Hamesha <code>write memory</code> se save karo. <b>Copy-paste kam, khud type zyada.</b> Har lab ke baad ek galti daal ke troubleshoot karo.</div>`;
+L.forEach((l,i)=>{const id='l'+i;n+=`<a href="#${id}" data-id="${id}">${l[0]}</a>`;h+=`<details class="card lab topic" id="${id}"><summary>${l[0]}<span class="lvl">${l[1]}</span></summary>${l[2]}</details>`});
+n+='<h4>❓ Practice Q&amp;A</h4>';
+h+=`<h2 class="mod" id="qa" style="--mc:#c9704a">❓ Practice Q&amp;A (Pehle Khud Socho, Phir Answer Kholo)</h2>`;
+QZ.forEach((q,i)=>{const id='q'+i;n+=`<a href="#${id}" data-id="${id}">${q[0]}</a>`;h+=`<section class="card topic" id="${id}" style="--mc:#c9704a"><h3>${q[0]}</h3>${q[1].map(x=>`<details class="qa"><summary>${x[0]}</summary><div>${x[1]}</div></details>`).join('')}</section>`});
+h+=`<div class="card"><h3>🌿 Aage Ka Plan</h3><ul><li>Jo topics samajh nahi aaye unhe is guide mein search karke dobara padho.</li><li>Packet Tracer mein labs 1 se 20 bina dekhe karo.</li><li>Official Cisco exam topics page aur Cisco Press Official Cert Guide ko reference ke taur par rakho.</li><li>Mock exam do, jo galat hua uska topic dobara padho.</li></ul></div>`;
+nav.innerHTML=n;app.innerHTML=h;
+let dn={};try{dn=JSON.parse(localStorage.getItem('ccnaDone2')||'{}')}catch(e){}
+const tp=[...document.querySelectorAll('.topic')];
+function upd(){const c=tp.filter(e=>dn[e.id]).length;document.getElementById('pc').textContent='✓ '+c+'/'+tp.length;document.getElementById('bar').style.width=(c/tp.length*100)+'%';document.querySelectorAll('nav a[data-id]').forEach(a=>a.classList.toggle('dn2',!!dn[a.dataset.id]))}
+tp.forEach(e=>{const b=document.createElement('button');b.className='dn';b.textContent='✓ Padh liya';if(dn[e.id])e.classList.add('ok');b.onclick=ev=>{ev.preventDefault();ev.stopPropagation();dn[e.id]=!dn[e.id];e.classList.toggle('ok',dn[e.id]);try{localStorage.setItem('ccnaDone2',JSON.stringify(dn))}catch(x){}upd()};e.appendChild(b)});upd();
+document.getElementById('q').addEventListener('input',e=>{const v=e.target.value.toLowerCase();document.querySelectorAll('.topic').forEach(c=>c.classList.toggle('hide',!!v&&!c.textContent.toLowerCase().includes(v)));document.querySelectorAll('nav a[data-id]').forEach(a=>{const t=document.getElementById(a.dataset.id);a.classList.toggle('hide',!!t&&t.classList.contains('hide'))})});
+document.getElementById('th').onclick=()=>{const r=document.documentElement,d=matchMedia('(prefers-color-scheme:dark)').matches;const cur=r.dataset.theme||(d?'dark':'light');r.dataset.theme=cur==='dark'?'light':'dark'};
+</script></body></html>
