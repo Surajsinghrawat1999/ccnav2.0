@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html lang="hi-Latn" data-theme="dark"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>CCNA Hinglish Guide – Zero Se Expert</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@400;600;700&display=swap">
+<title>CCNA Hinglish Guide – Zero Se Expert</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@400;600;700&display=swap">
 <style>
 :root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#eef4fb;--card:#ffffff;--tx:#162336;--mu:#5c6f88;--ac:#2563eb;--ac2:#0284c7;--bd:#d4e1f0;--code:#0f172a;--cf:#dbeafe}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#040a18;--card:#08142c;--tx:#e2ecff;--mu:#87a3d4;--ac:#4f9cf9;--ac2:#38bdf8;--bd:#15294e;--code:#030712;--cf:#bfdbfe}}
@@ -11,12 +12,15 @@ body{margin:0;background:var(--bg);background-image:radial-gradient(circle at 8%
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:1px solid var(--bd);padding:10px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;box-shadow:0 2px 14px rgba(10,20,40,.14)}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
 header b{color:var(--ac);font:700 18px Fraunces,Georgia,serif}header input{flex:1;min-width:140px;padding:8px 14px;border:1px solid var(--bd);border-radius:99px;background:var(--bg);color:var(--tx)}
-.wrap{display:flex;max-width:1200px;margin:0 auto}
-nav{width:270px;flex:none;position:sticky;top:60px;align-self:flex-start;max-height:calc(100vh - 70px);overflow:auto;padding:14px;font-size:14px}
+.wrap{display:flex;width:100%;max-width:none;margin:0}
+nav{width:290px;flex:none;position:sticky;top:60px;align-self:flex-start;height:calc(100vh - 60px);overflow:auto;padding:14px 14px 24px;font-size:14px;border-right:1px solid var(--bd);scrollbar-width:thin;scrollbar-color:var(--bd) transparent}
+nav::-webkit-scrollbar{width:6px}
+nav::-webkit-scrollbar-thumb{background:var(--bd);border-radius:99px}
+nav::-webkit-scrollbar-track{background:transparent}
 nav h4{margin:14px 0 4px;color:var(--mu);font-size:12px;text-transform:uppercase}
 nav a{display:block;padding:4px 10px;color:var(--tx);text-decoration:none;border-radius:99px;transition:.2s}nav a:hover{background:color-mix(in srgb,var(--ac) 15%,transparent);color:var(--ac);transform:translateX(3px)}
 nav a.dn2::after{content:" ✓";color:var(--ac)}
-main{flex:1;min-width:0;padding:16px}
+main{flex:1;min-width:0;padding:16px 24px}
 .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 88% 15%,rgba(96,165,250,.32),transparent 42%),linear-gradient(135deg,#0a1938,#17377a 52%,#1d4ed8);color:#fff;border-radius:22px;padding:30px 26px;margin-bottom:22px;border:1px solid rgba(96,165,250,.28);box-shadow:0 12px 34px rgba(4,12,34,.5)}
 .hero h1{margin:0 0 6px;font:700 28px/1.25 Fraunces,Georgia,serif;text-shadow:0 1px 6px rgba(0,0,0,.25)}.hero p{margin:4px 0;text-shadow:0 1px 4px rgba(0,0,0,.25)}
 h2.mod{margin:44px 0 12px;font:700 22px/1.3 Fraunces,Georgia,serif;display:flex;align-items:center;gap:10px;padding:12px 18px;border-radius:16px;background:color-mix(in srgb,var(--mc,var(--ac2)) 16%,var(--card));border:1px solid color-mix(in srgb,var(--mc,var(--ac2)) 40%,transparent)}
@@ -91,6 +95,24 @@ nav a.active{background:color-mix(in srgb,var(--ac) 18%,transparent);color:var(-
 .qz-btns{display:flex;gap:8px;margin-top:8px}
 .qa.got{border-color:var(--ac)}
 .qa.rev{border-color:#f59e0b}
+.nav-tabs{display:flex;gap:5px;margin:4px 0 10px}
+.nav-tabs button{flex:1;padding:5px 4px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--mu);font:700 11.5px Nunito,system-ui;cursor:pointer}
+.nav-tabs button.on{border-color:var(--ac);color:var(--ac);background:color-mix(in srgb,var(--ac) 14%,var(--bg))}
+nav h4{cursor:pointer;display:flex;justify-content:space-between;align-items:center;user-select:none}
+nav h4::after{content:"▾";font-size:11px;opacity:.75}
+nav h4.fold::after{content:"▸"}
+nav a.mfold{display:none}
+nav a.star::before{content:"⭐ "}
+.topic-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.topic-actions .dn{margin-top:0}
+.st-btn,.lab-hide{padding:6px 14px;border-radius:99px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer;font:700 13px Nunito,system-ui}
+.st-btn.on{border-color:#f59e0b;color:#f59e0b;background:color-mix(in srgb,#f59e0b 14%,transparent)}
+.lab-hide.on{border-color:var(--ac2);color:var(--ac2);background:color-mix(in srgb,var(--ac2) 14%,transparent)}
+.blur-cmd pre{filter:blur(6px);user-select:none;cursor:pointer;transition:filter .2s}
+.blur-cmd pre.rev-cmd{filter:none;user-select:text}
+.dash-tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;padding-top:10px;border-top:1px solid var(--bd)}
+.dash-tools button{padding:5px 12px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font:600 12px Nunito,system-ui;cursor:pointer}
+.dash-tools button:hover{border-color:var(--ac);color:var(--ac)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media(max-width:800px){
   #menuBtn{display:inline-flex;align-items:center;justify-content:center}
@@ -113,7 +135,7 @@ nav a.active{background:color-mix(in srgb,var(--ac) 18%,transparent);color:var(-
   <figure onclick="openTopic('t2_0')"><img src="images/vlan-stp.jpg" alt="VLAN 802.1Q Trunking and STP Loop Prevention"><figcaption>VLAN, Trunking &amp; STP</figcaption></figure>
   <figure onclick="openTopic('t3_4')"><img src="images/routing-nat.jpg" alt="OSPF Area 0 and NAT/PAT Translation"><figcaption>OSPF Routing &amp; NAT/PAT</figcaption></figure>
 </div></div>
-<div class="card"><h3>📊 Domain Progress Dashboard</h3><div id="dash" class="dash-grid"></div></div>
+<div class="card"><h3>📊 Domain Progress Dashboard</h3><div id="dash" class="dash-grid"></div><div class="dash-tools"><button type="button" id="expBtn">⬇ Export Progress</button><button type="button" id="impBtn">⬆ Import Progress</button><button type="button" id="rstBtn">↺ Reset Progress</button><input type="file" id="impFile" accept=".json" class="hide"></div></div>
 </div>
 <div id="searchResults" class="hide"></div>
 <div id="app"></div>
@@ -1322,15 +1344,17 @@ function getFig(title,id){
   if(id.startsWith('t1_'))return IMG_CARD("images/osi-tcpip.jpg","Network Fundamentals — OSI & TCP/IP Architecture");
   return IMG_CARD("images/network-devices.jpg","Core Networking Devices — Router, Switch, Firewall, AP, Server & Laptop");
 }
-let n=`<a href="#home" data-id="home">🏠 Home / Overview</a>`,h='';
-M.forEach((m,i)=>{const modLabel=`${IC[i%8]} ${m[0]}`;n+=`<h4>${modLabel}</h4>`;m[1].forEach((t,j)=>{const id=`t${i}_${j}`;n+=`<a href="#${id}" data-id="${id}">${t[0]}</a>`;h+=`<section class="card topic hide" id="${id}" data-mod="${modLabel.replace(/"/g,'&quot;')}" data-title="${t[0].replace(/"/g,'&quot;')}" style="--mc:${C[i%8]}"><div class="mod-crumb">${modLabel}</div><h3>${t[0]}</h3>${getFig(t[0],id)}${t[1]}</section>`})});
-n+='<h4>🧪 Labs (Packet Tracer / GNS3)</h4>';
-L.forEach((l,i)=>{const id='l'+i,modLabel='🧪 Labs (Packet Tracer / GNS3)';n+=`<a href="#${id}" data-id="${id}">${l[0]}</a>`;h+=`<section class="card topic hide" id="${id}" data-mod="${modLabel}" data-title="${l[0].replace(/"/g,'&quot;')}" style="--mc:#2563eb"><div class="mod-crumb">${modLabel}</div><h3>${l[0]}<span class="lvl">${l[1]}</span></h3>${getFig(l[0],id)}${LT}${l[2]}</section>`});
-n+='<h4>❓ Practice Q&amp;A</h4>';
+let n=`<div class="nav-tabs"><button type="button" class="on" data-nf="all">All</button><button type="button" data-nf="unread">Unread</button><button type="button" data-nf="star">⭐ Starred</button></div><a href="#home" data-id="home">🏠 Home / Overview</a>`,h='';
+M.forEach((m,i)=>{const modLabel=`${IC[i%8]} ${m[0]}`;n+=`<h4 data-mod="${modLabel.replace(/"/g,'&quot;')}">${modLabel}</h4>`;m[1].forEach((t,j)=>{const id=`t${i}_${j}`;n+=`<a href="#${id}" data-id="${id}">${t[0]}</a>`;h+=`<section class="card topic hide" id="${id}" data-mod="${modLabel.replace(/"/g,'&quot;')}" data-title="${t[0].replace(/"/g,'&quot;')}" style="--mc:${C[i%8]}"><div class="mod-crumb">${modLabel}</div><h3>${t[0]}</h3>${getFig(t[0],id)}${t[1]}</section>`})});
+n+='<h4 data-mod="labs">🧪 Labs (Packet Tracer / GNS3)</h4>';
+L.forEach((l,i)=>{const id='l'+i,modLabel='🧪 Labs (Packet Tracer / GNS3)';n+=`<a href="#${id}" data-id="${id}">${l[0]}</a>`;h+=`<section class="card topic lab-card hide" id="${id}" data-mod="${modLabel}" data-title="${l[0].replace(/"/g,'&quot;')}" style="--mc:#2563eb"><div class="mod-crumb">${modLabel}</div><h3>${l[0]}<span class="lvl">${l[1]}</span></h3>${getFig(l[0],id)}${LT}${l[2]}</section>`});
+n+='<h4 data-mod="qa">❓ Practice Q&amp;A</h4>';
 QZ.forEach((q,i)=>{const id='q'+i,modLabel='❓ Practice Q&amp;A';n+=`<a href="#${id}" data-id="${id}">${q[0]}</a>`;h+=`<section class="card topic hide" id="${id}" data-mod="${modLabel}" data-title="${q[0].replace(/"/g,'&quot;')}" style="--mc:#c9704a"><div class="mod-crumb">${modLabel}</div><h3>${q[0]}</h3><div class="qz-head"><span>Self-Test Mode: Answer socho, phir check karo</span><span class="qz-score" data-qsec="${id}">Score: 0/${q[1].length}</span></div>${q[1].map((x,qi)=>`<details class="qa" data-qid="${id}_${qi}"><summary>${x[0]}</summary><div>${x[1]}</div><div class="qz-btns"><button type="button" data-mark="got">✓ Got it</button><button type="button" class="sec" data-mark="rev">↻ Review</button></div></details>`).join('')}</section>`});
 nav.innerHTML=n;app.innerHTML=h;
 let dn={};try{dn=JSON.parse(localStorage.getItem('ccnaDone2')||'{}')}catch(e){}
+let stars={};try{stars=JSON.parse(localStorage.getItem('ccnaStar2')||'{}')}catch(e){}
 let qzState={};try{qzState=JSON.parse(localStorage.getItem('ccnaQz2')||'{}')}catch(e){}
+let navFilter='all';
 const tp=[...document.querySelectorAll('.topic')];
 let activeId='home';
 function closeNav(){nav.classList.remove('open');ovEl.classList.remove('open')}
@@ -1363,17 +1387,49 @@ app.addEventListener('click',e=>{
   updQz();
 });
 updQz();
-function upd(){const c=tp.filter(e=>dn[e.id]).length;document.getElementById('pc').textContent='✓ '+c+'/'+tp.length;document.getElementById('bar').style.width=(c/tp.length*100)+'%';document.querySelectorAll('nav a[data-id]').forEach(a=>a.classList.toggle('dn2',!!dn[a.dataset.id]));renderDash()}
+function upd(){const c=tp.filter(e=>dn[e.id]).length;document.getElementById('pc').textContent='✓ '+c+'/'+tp.length;document.getElementById('bar').style.width=(c/tp.length*100)+'%';document.querySelectorAll('nav a[data-id]').forEach(a=>{a.classList.toggle('dn2',!!dn[a.dataset.id]);a.classList.toggle('star',!!stars[a.dataset.id])});renderDash();applyNavFilter()}
 tp.forEach((e,idx)=>{
+  const act=document.createElement('div');act.className='topic-actions';
   const b=document.createElement('button');b.className='dn';b.textContent=dn[e.id]?'✓ Padh liya':'✓ Mark as Read';
   if(dn[e.id])e.classList.add('ok');
   b.onclick=ev=>{ev.preventDefault();ev.stopPropagation();dn[e.id]=!dn[e.id];e.classList.toggle('ok',dn[e.id]);b.textContent=dn[e.id]?'✓ Padh liya':'✓ Mark as Read';try{localStorage.setItem('ccnaDone2',JSON.stringify(dn))}catch(x){}upd()};
-  e.appendChild(b);
+  act.appendChild(b);
+  const sb=document.createElement('button');sb.className='st-btn'+(stars[e.id]?' on':'');sb.textContent=stars[e.id]?'⭐ Starred':'☆ Revise Later';
+  sb.onclick=()=>{stars[e.id]=!stars[e.id];sb.classList.toggle('on',!!stars[e.id]);sb.textContent=stars[e.id]?'⭐ Starred':'☆ Revise Later';try{localStorage.setItem('ccnaStar2',JSON.stringify(stars))}catch(x){}upd()};
+  act.appendChild(sb);
+  if(e.classList.contains('lab-card')){
+    const hb=document.createElement('button');hb.className='lab-hide';hb.textContent='🙈 Hide Commands';
+    hb.onclick=()=>{const on=e.classList.toggle('blur-cmd');hb.classList.toggle('on',on);hb.textContent=on?'👁️ Show Commands':'🙈 Hide Commands';e.querySelectorAll('pre').forEach(p=>p.classList.remove('rev-cmd'))};
+    act.appendChild(hb);
+  }
+  e.appendChild(act);
   const pg=document.createElement('div');pg.className='pager';
   if(idx>0){const pb=document.createElement('button');pb.textContent='← '+tp[idx-1].dataset.title;pb.onclick=()=>openTopic(tp[idx-1].id);pg.appendChild(pb)}else{pg.appendChild(document.createElement('span'))}
   if(idx<tp.length-1){const nb=document.createElement('button');nb.textContent=tp[idx+1].dataset.title+' →';nb.onclick=()=>openTopic(tp[idx+1].id);pg.appendChild(nb)}
   e.appendChild(pg);
 });
+const binCard=tp.find(t=>t.dataset.title.includes('Binary aur Hexadecimal'));
+if(binCard){
+  const cv=document.createElement('div');cv.className='drill-box';
+  cv.innerHTML=`<div class="qz-head"><span>🔢 Live Binary / CIDR / Wildcard Converter</span></div>
+    <div class="drill-grid">
+      <div><label>Decimal (0–255)</label><input id="cvDec" type="number" min="0" max="255" value="192"></div>
+      <div><label>Binary &amp; Hex</label><input id="cvBin" readonly></div>
+      <div><label>CIDR Prefix (/24–/32)</label><input id="cvPfx" type="number" min="24" max="32" value="26"></div>
+      <div><label>Mask / Wildcard / Hosts</label><input id="cvMask" readonly></div>
+    </div>`;
+  binCard.insertBefore(cv,binCard.querySelector('.topic-actions'));
+  const updConv=()=>{
+    const d=Math.max(0,Math.min(255,parseInt(document.getElementById('cvDec').value)||0));
+    document.getElementById('cvBin').value=d.toString(2).padStart(8,'0')+' (0x'+d.toString(16).toUpperCase().padStart(2,'0')+')';
+    const p=Math.max(24,Math.min(32,parseInt(document.getElementById('cvPfx').value)||24));
+    const blk=1<<(32-p),m4=256-blk,wc4=blk-1,h=p===32?1:p===31?2:blk-2;
+    document.getElementById('cvMask').value=`255.255.255.${m4} | WC .${wc4} | ${h} hosts`;
+  };
+  document.getElementById('cvDec').oninput=updConv;
+  document.getElementById('cvPfx').oninput=updConv;
+  updConv();
+}
 upd();
 const subCard=tp.find(t=>t.dataset.title.includes('Subnetting Step-by-Step'));
 if(subCard){
@@ -1387,7 +1443,7 @@ if(subCard){
       <div><label>Usable Hosts</label><input id="drHosts" placeholder="e.g. 62"></div>
     </div>
     <div class="drill-actions"><button type="button" id="drCheck">Check Answer</button><button type="button" class="sec" id="drNext">New Question ↻</button><span id="drMsg" style="font-size:13px;font-weight:700"></span></div>`;
-  subCard.insertBefore(db,subCard.querySelector('.dn'));
+  subCard.insertBefore(db,subCard.querySelector('.topic-actions'));
   let curDr={},streak=0,secLeft=30,drTimer=null;
   function newDrill(){
     clearInterval(drTimer);secLeft=30;
@@ -1444,6 +1500,7 @@ function openTopic(id,setHash=true,restoreScroll=false){
   setSaved('ccnaLastTopic',activeId);
   updateContinueBtn();
   document.querySelectorAll('nav a[data-id]').forEach(a=>a.classList.toggle('active',a.dataset.id===activeId));
+  syncNavAccordion();
   if(setHash&&location.hash!=='#'+activeId)history.pushState(null,'','#'+activeId);
   closeNav();
   const pos=restoreScroll?(getSaved('ccnaScrollPos',{})[activeId]||0):0;
@@ -1459,25 +1516,80 @@ window.addEventListener('scroll',()=>{
     setSaved('ccnaScrollPos',sp);
   },250);
 },{passive:true});
-function filterNav(v){
+function syncNavAccordion(){
+  const v=document.getElementById('q').value.trim();
+  if(v||navFilter!=='all'){[...nav.querySelectorAll('h4')].forEach(h4=>h4.classList.remove('fold'));[...nav.querySelectorAll('a[data-id]')].forEach(a=>a.classList.remove('mfold'));return}
+  let activeH4=null;
+  const activeLink=nav.querySelector(`a[data-id="${activeId}"]`);
+  if(activeLink){let el=activeLink.previousElementSibling;while(el&&el.tagName!=='H4')el=el.previousElementSibling;activeH4=el}
+  [...nav.querySelectorAll('h4')].forEach((h4,idx)=>{
+    const open=activeH4?h4===activeH4:idx===0;
+    h4.classList.toggle('fold',!open);
+    let el=h4.nextElementSibling;
+    while(el&&el.tagName!=='H4'){if(el.tagName==='A')el.classList.toggle('mfold',!open);el=el.nextElementSibling}
+  });
+}
+function applyNavFilter(){
+  const v=document.getElementById('q').value.trim().toLowerCase();
   const links=[...document.querySelectorAll('nav a[data-id]')];
   links.forEach(a=>{
     if(a.dataset.id==='home')return;
     const t=document.getElementById(a.dataset.id);
-    a.classList.toggle('hide',!!v&&!t.textContent.toLowerCase().includes(v));
+    const matchText=!v||t.textContent.toLowerCase().includes(v);
+    const matchTab=navFilter==='all'||(navFilter==='unread'&&!dn[a.dataset.id])||(navFilter==='star'&&!!stars[a.dataset.id]);
+    a.classList.toggle('hide',!(matchText&&matchTab));
   });
   [...nav.querySelectorAll('h4')].forEach(h4=>{
     let el=h4.nextElementSibling,any=false;
     while(el&&el.tagName!=='H4'){if(el.tagName==='A'&&!el.classList.contains('hide')){any=true;break}el=el.nextElementSibling}
-    h4.classList.toggle('hide',!!v&&!any);
+    h4.classList.toggle('hide',!any);
   });
+  syncNavAccordion();
 }
+function filterNav(v){applyNavFilter()}
 nav.addEventListener('click',e=>{
+  const tb=e.target.closest('.nav-tabs button[data-nf]');
+  if(tb){navFilter=tb.dataset.nf;nav.querySelectorAll('.nav-tabs button').forEach(b=>b.classList.toggle('on',b===tb));applyNavFilter();return}
+  const h4=e.target.closest('h4');
+  if(h4){
+    const fold=h4.classList.toggle('fold');
+    let el=h4.nextElementSibling;
+    while(el&&el.tagName!=='H4'){if(el.tagName==='A')el.classList.toggle('mfold',fold);el=el.nextElementSibling}
+    return;
+  }
   const a=e.target.closest('a[data-id]');
   if(!a)return;
   e.preventDefault();
   openTopic(a.dataset.id);
 });
+app.addEventListener('click',e=>{
+  const pre=e.target.closest('.blur-cmd pre');
+  if(pre)pre.classList.toggle('rev-cmd');
+});
+document.addEventListener('keydown',e=>{
+  const tag=(document.activeElement?.tagName||'');
+  if(e.key==='Escape'){if(document.getElementById('q').value){document.getElementById('q').value='';filterNav('');srEl.classList.add('hide');openTopic(activeId,false)}else closeNav();return}
+  if(tag==='INPUT'||tag==='TEXTAREA')return;
+  if(e.key==='/'){e.preventDefault();document.getElementById('q').focus()}
+  else if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+    const i=tp.findIndex(t=>t.id===activeId);
+    if(e.key==='ArrowRight'&&i<tp.length-1)openTopic(tp[i+1].id);
+    if(e.key==='ArrowLeft'&&i>0)openTopic(tp[i-1].id);
+  }
+});
+document.getElementById('expBtn').onclick=()=>{
+  const blob=new Blob([JSON.stringify({dn,stars,qzState,theme:document.documentElement.dataset.theme||'dark'},null,2)],{type:'application/json'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='ccna-progress.json';a.click();
+};
+document.getElementById('impBtn').onclick=()=>document.getElementById('impFile').click();
+document.getElementById('impFile').onchange=e=>{
+  const f=e.target.files[0];if(!f)return;
+  f.text().then(txt=>{try{const d=JSON.parse(txt);if(d.dn)dn=d.dn;if(d.stars)stars=d.stars;if(d.qzState)qzState=d.qzState;setSaved('ccnaDone2',dn);setSaved('ccnaStar2',stars);setSaved('ccnaQz2',qzState);location.reload()}catch(err){alert('Invalid progress JSON')}});
+};
+document.getElementById('rstBtn').onclick=()=>{
+  if(!confirm('Reset all read, starred, and quiz progress?'))return;
+  dn={};stars={};qzState={};setSaved('ccnaDone2',dn);setSaved('ccnaStar2',stars);setSaved('ccnaQz2',qzState);location.reload();
+};
 document.getElementById('homeBtn').onclick=e=>{e.preventDefault();openTopic('home')};
 document.getElementById('startBtn').onclick=e=>openTopic(e.currentTarget.dataset.go||'t0_0');
 window.addEventListener('hashchange',()=>openTopic(location.hash.slice(1)||'home',false));
