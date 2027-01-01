@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="hi-Latn"><head><meta charset="utf-8">
+<html lang="hi-Latn" data-theme="dark"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>CCNA Hinglish Guide – Zero Se Expert</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@400;600;700&display=swap">
 <style>
-:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f4f0e4;--card:#fffdf7;--tx:#2b3a2f;--mu:#6b7566;--ac:#2f7d5b;--ac2:#c9704a;--bd:#e3dcc6;--code:#23312a;--cf:#e6f2d9}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#131a16;--card:#1c2621;--tx:#e8efe6;--mu:#9fb0a3;--ac:#7fcf9f;--ac2:#e39a77;--bd:#2d3b33;--code:#0d1411;--cf:#d4ecd0}}
-:root[data-theme="dark"]{--bg:#131a16;--card:#1c2621;--tx:#e8efe6;--mu:#9fb0a3;--ac:#7fcf9f;--ac2:#e39a77;--bd:#2d3b33;--code:#0d1411;--cf:#d4ecd0}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#eef4fb;--card:#ffffff;--tx:#162336;--mu:#5c6f88;--ac:#2563eb;--ac2:#0284c7;--bd:#d4e1f0;--code:#0f172a;--cf:#dbeafe}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#040a18;--card:#08142c;--tx:#e2ecff;--mu:#87a3d4;--ac:#4f9cf9;--ac2:#38bdf8;--bd:#15294e;--code:#030712;--cf:#bfdbfe}}
+:root[data-theme="dark"]{--bg:#040a18;--card:#08142c;--tx:#e2ecff;--mu:#87a3d4;--ac:#4f9cf9;--ac2:#38bdf8;--bd:#15294e;--code:#030712;--cf:#bfdbfe}
 *{box-sizing:border-box}html{scroll-padding-top:70px}
-body{margin:0;background:var(--bg);background-image:radial-gradient(circle at 8% 0,rgba(168,198,134,.22),transparent 35%),radial-gradient(circle at 100% 45%,rgba(201,112,74,.1),transparent 40%);background-attachment:fixed;color:var(--tx);font:16px/1.75 Nunito,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:1px solid var(--bd);padding:10px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;box-shadow:0 2px 14px rgba(40,60,40,.08)}
+body{margin:0;background:var(--bg);background-image:radial-gradient(circle at 8% 0,rgba(37,99,235,.24),transparent 42%),radial-gradient(circle at 100% 45%,rgba(14,165,233,.15),transparent 45%);background-attachment:fixed;color:var(--tx);font:16px/1.75 Nunito,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:1px solid var(--bd);padding:10px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;box-shadow:0 2px 14px rgba(10,20,40,.14)}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
 header b{color:var(--ac);font:700 18px Fraunces,Georgia,serif}header input{flex:1;min-width:140px;padding:8px 14px;border:1px solid var(--bd);border-radius:99px;background:var(--bg);color:var(--tx)}
 .wrap{display:flex;max-width:1200px;margin:0 auto}
@@ -17,7 +17,7 @@ nav h4{margin:14px 0 4px;color:var(--mu);font-size:12px;text-transform:uppercase
 nav a{display:block;padding:4px 10px;color:var(--tx);text-decoration:none;border-radius:99px;transition:.2s}nav a:hover{background:color-mix(in srgb,var(--ac) 15%,transparent);color:var(--ac);transform:translateX(3px)}
 nav a.dn2::after{content:" ✓";color:var(--ac)}
 main{flex:1;min-width:0;padding:16px}
-.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 88% 15%,rgba(255,232,170,.5),transparent 38%),linear-gradient(135deg,#2c6a51,#4f8f68 55%,#86ad6c);color:#fff;border-radius:22px;padding:30px 26px;margin-bottom:22px;box-shadow:0 12px 32px rgba(47,111,85,.28)}
+.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 88% 15%,rgba(96,165,250,.32),transparent 42%),linear-gradient(135deg,#0a1938,#17377a 52%,#1d4ed8);color:#fff;border-radius:22px;padding:30px 26px;margin-bottom:22px;border:1px solid rgba(96,165,250,.28);box-shadow:0 12px 34px rgba(4,12,34,.5)}
 .hero h1{margin:0 0 6px;font:700 28px/1.25 Fraunces,Georgia,serif;text-shadow:0 1px 6px rgba(0,0,0,.25)}.hero p{margin:4px 0;text-shadow:0 1px 4px rgba(0,0,0,.25)}
 h2.mod{margin:44px 0 12px;font:700 22px/1.3 Fraunces,Georgia,serif;display:flex;align-items:center;gap:10px;padding:12px 18px;border-radius:16px;background:color-mix(in srgb,var(--mc,var(--ac2)) 16%,var(--card));border:1px solid color-mix(in srgb,var(--mc,var(--ac2)) 40%,transparent)}
 .card{background:var(--card);border:1px solid var(--bd);border-top:4px solid var(--mc,var(--ac2));border-radius:16px;padding:16px 20px;margin:14px 0;box-shadow:0 2px 8px rgba(40,60,40,.06)}
@@ -25,9 +25,9 @@ h2.mod{margin:44px 0 12px;font:700 22px/1.3 Fraunces,Georgia,serif;display:flex;
 .card h4{margin:18px 0 4px;font:700 16px Nunito,sans-serif;color:var(--ac2)}
 .card ul,.card ol{margin:6px 0;padding-left:22px}.card li{margin:3px 0}
 .tip,.warn,.exam{padding:8px 14px;border-radius:10px;margin:12px 0;font-size:14.5px}
-.tip{background:rgba(201,112,74,.11);border-left:4px solid var(--ac2)}
-.warn{background:rgba(200,60,60,.1);border-left:4px solid #c83c3c}
-.exam{background:rgba(47,125,91,.12);border-left:4px solid var(--ac)}
+.tip{background:color-mix(in srgb,var(--ac2) 12%,transparent);border-left:4px solid var(--ac2)}
+.warn{background:rgba(220,68,68,.12);border-left:4px solid #ef4444}
+.exam{background:color-mix(in srgb,var(--ac) 13%,transparent);border-left:4px solid var(--ac)}
 .tip::before{content:"💡 ";}.warn::before{content:"⚠️ Galti se bacho: ";font-weight:700}.exam::before{content:"🎯 Exam Point: ";font-weight:700}
 pre{background:var(--code);color:var(--cf);padding:12px;border-radius:8px;overflow-x:auto;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;margin:8px 0;white-space:pre}
 code{background:color-mix(in srgb,var(--ac) 14%,transparent);padding:1px 6px;border-radius:5px;font:13px ui-monospace,Menlo,Consolas,monospace}pre code{background:none;padding:0}
@@ -46,17 +46,57 @@ table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid 
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.chips span{background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.4);padding:3px 12px;border-radius:99px;font-size:13px}
 .card{animation:up .5s both}
 @keyframes up{from{opacity:0;transform:translateY(10px)}}
-.dn{display:block;margin-top:14px;padding:5px 14px;border-radius:99px;border:1px solid var(--ac);background:transparent;color:var(--ac);cursor:pointer;font:700 13px Nunito,system-ui}
+.dn{display:inline-block;margin-top:14px;padding:6px 16px;border-radius:99px;border:1px solid var(--ac);background:transparent;color:var(--ac);cursor:pointer;font:700 13px Nunito,system-ui}
 .ok .dn{background:var(--ac);color:var(--card)}.ok{border-top-color:var(--ac)}
+nav a.active{background:color-mix(in srgb,var(--ac) 18%,transparent);color:var(--ac);font-weight:700}
+.brand{display:flex;align-items:center;gap:6px;text-decoration:none;color:inherit;cursor:pointer}
+#menuBtn{display:none;padding:6px 10px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer;font-size:16px;line-height:1}
+#navOverlay{display:none}
+.pager{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px solid var(--bd)}
+.pager button{padding:7px 14px;border-radius:99px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer;font:600 13px Nunito,system-ui;max-width:48%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pager button:hover{border-color:var(--ac);color:var(--ac)}
+.mod-crumb{font-size:12.5px;font-weight:700;color:var(--ac2);text-transform:uppercase;letter-spacing:.3px;margin-bottom:6px}
+.sr-item{cursor:pointer;transition:transform .15s,border-color .15s}
+.sr-item:hover{transform:translateY(-2px);border-color:var(--ac)}
+.pre-wrap{position:relative}
+.copy-btn{position:absolute;top:6px;right:6px;padding:3px 9px;border-radius:6px;border:1px solid rgba(255,255,255,.22);background:rgba(0,0,0,.35);color:#fff;font:600 11px Nunito,system-ui;cursor:pointer;opacity:.75}
+.copy-btn:hover{opacity:1}
+.fig-box{margin:12px 0 16px;padding:12px 14px;border-radius:14px;background:color-mix(in srgb,var(--ac) 6%,var(--bg));border:1px solid var(--bd)}
+.fig-cap{font-size:12.5px;color:var(--mu);text-align:center;margin-top:6px;font-weight:600}
+.fig-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.fig-item{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px 8px;text-align:center}
+.fig-item b{display:block;font-size:13px;color:var(--ac);margin-top:4px}
+.fig-item span{display:block;font-size:11.5px;color:var(--mu);line-height:1.35;margin-top:2px}
+.topic-img{width:100%;max-width:720px;display:block;margin:0 auto;border-radius:12px;border:1px solid var(--bd);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.home-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:12px}
+.home-gallery figure{margin:0;background:var(--bg);border:1px solid var(--bd);border-radius:12px;padding:10px;cursor:pointer;transition:transform .15s,border-color .15s}
+.home-gallery figure:hover{transform:translateY(-2px);border-color:var(--ac)}
+.home-gallery img{width:100%;border-radius:8px;display:block}
+.home-gallery figcaption{font-size:12.5px;font-weight:700;color:var(--ac);text-align:center;margin-top:8px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-@media(max-width:800px){nav{display:none}}
+@media(max-width:800px){
+  #menuBtn{display:inline-flex;align-items:center;justify-content:center}
+  nav{display:block;position:fixed;top:0;left:0;bottom:0;width:285px;max-width:84vw;max-height:none;background:var(--card);z-index:30;transform:translateX(-105%);transition:transform .25s ease;box-shadow:4px 0 24px rgba(0,0,0,.22);padding-top:18px}
+  nav.open{transform:translateX(0)}
+  #navOverlay.open{display:block;position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:25}
+}
 </style></head><body>
-<header><div id="bar"></div>🌿 <b>CCNA</b> Hinglish Guide<input id="q" placeholder="Topic search karo (OSPF, VLAN, NAT, subnetting...)"><span id="pc" class="pc"></span><button id="th" style="padding:7px 10px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--tx)">🌓</button></header>
+<header><div id="bar"></div><button id="menuBtn" aria-label="Topics menu">☰</button><a href="#home" class="brand" id="homeBtn">🍀 <b>CCNA</b> Hinglish Guide</a><input id="q" placeholder="Topic search karo (OSPF, VLAN, NAT, subnetting...)"><span id="pc" class="pc"></span><button id="th" aria-label="Toggle dark/light theme" title="Theme badlo" style="padding:7px 10px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer">🌓</button></header>
+<div id="navOverlay"></div>
 <div class="wrap"><nav id="nav"></nav><main>
-<div class="hero"><span class="leaf l1">🍃</span><span class="leaf l2">🌿</span><h1>🌱 CCNA 200-301 – Zero Se Expert (Hinglish)</h1><div class="chips"><span>Zero knowledge se start</span><span>Detail + Brief</span><span>20 Labs</span><span>Practice Q&amp;A</span><span>Cheat Sheet</span></div>
+<div id="home">
+<div class="hero"><span class="leaf l1">🍀</span><span class="leaf l2">🍀</span><h1>🍀 CCNA 200-301 – Zero Se Expert (Hinglish)</h1><div class="chips"><span>Zero knowledge se start</span><span>Detail + Brief</span><span>20 Labs</span><span>Practice Q&amp;A</span><span>Cheat Sheet</span></div>
 <p>Aise padhao jaise tumhe networking ka kuch nahi pata. Har topic: <b>Kya hai → Kyun chahiye → Kaise kaam karta hai → Config → Verify → Exam point</b>.</p>
 <p style="font-size:14px;opacity:.92">Note: Official exam naam <b>CCNA 200-301</b> hai (blueprint v1.1). "v2.0" ke naam se jo syllabus milta hai, uske topics isi mein cover hain. Exam se pehle Cisco ki official exam-topics page ek baar check kar lena, kyunki Cisco blueprint update karta rehta hai.</p></div>
-<div class="card"><h3>📖 Is guide ko kaise padhein</h3><ol><li><b>Module 0</b> se shuru karo, chahe tumhe lagta ho tumhe pata hai. Wahan binary aur CLI hai jo baad mein kaam aayega.</li><li>Ek topic padho → <b>turant Packet Tracer mein try karo</b> → "✓ Padh liya" dabao.</li><li>Subnetting ko roz practice karo. Ye CCNA ki reedh ki haddi hai.</li><li>Har module ke end mein <b>Practice Q&amp;A</b> section hai. Pehle khud jawab socho, phir answer kholo.</li><li>Aakhri 2 hafte: saare labs bina dekhe dobara karo + mock tests.</li></ol></div>
+<div class="card"><h3>📖 Is guide ko kaise padhein</h3><ol><li>Left side menu se koi bhi topic click karo — sirf wahi topic khulega.</li><li><b>Module 0</b> se shuru karo, chahe tumhe lagta ho tumhe pata hai. Wahan binary aur CLI hai jo baad mein kaam aayega.</li><li>Ek topic padho → <b>turant Packet Tracer mein try karo</b> → "✓ Padh liya" dabao.</li><li>Subnetting ko roz practice karo. Ye CCNA ki reedh ki haddi hai.</li><li>Har module ke end mein <b>Practice Q&amp;A</b> section hai. Pehle khud jawab socho, phir answer kholo.</li></ol><button class="dn" id="startBtn">Module 0 se Shuru Karein →</button></div>
+<div class="card"><h3>🖼️ Visual Diagrams &amp; Hardware</h3><div class="home-gallery">
+  <figure onclick="openTopic('t0_4')"><img src="images/network-devices.jpg" alt="Network Devices: Router, Switch, Firewall, AP, Server, Laptop"><figcaption>Router, Switch, Firewall &amp; AP</figcaption></figure>
+  <figure onclick="openTopic('t1_3')"><img src="images/osi-tcpip.jpg" alt="OSI 7-Layer vs TCP/IP 4-Layer Model"><figcaption>OSI vs TCP/IP Model</figcaption></figure>
+  <figure onclick="openTopic('t2_0')"><img src="images/vlan-stp.jpg" alt="VLAN 802.1Q Trunking and STP Loop Prevention"><figcaption>VLAN, Trunking &amp; STP</figcaption></figure>
+  <figure onclick="openTopic('t3_4')"><img src="images/routing-nat.jpg" alt="OSPF Area 0 and NAT/PAT Translation"><figcaption>OSPF Routing &amp; NAT/PAT</figcaption></figure>
+</div></div>
+</div>
+<div id="searchResults" class="hide"></div>
 <div id="app"></div>
 </main></div>
 <script>
@@ -884,7 +924,7 @@ M.push(["7. Cheat Sheets, Troubleshooting aur Exam Tips",[
 
 ["Troubleshooting Ka Systematic Tarika",P("Network down hai. Ghabrao mat. Ek <b>process</b> follow karo:")+`<ol><li><b>Problem define karo</b>: kya kaam nahi kar raha? Kab se? Kya change hua? Sab ko ya ek ko?</li><li><b>Bottom-up</b>: Layer 1 se shuru.</li><li><b>Ek change ek baar</b>, test karo.</li><li><b>Document</b> karo.</li></ol><h4>Layer by layer checklist</h4>`+tbl([["Layer","Kya check karein","Command"],["<b>1 Physical</b>","Cable lagi? Link light? Interface down?","<code>show ip interface brief</code>, <code>show interfaces</code>"],["<b>2 Data Link</b>","VLAN, trunk, duplex, STP block, MAC table, port security err-disable","<code>show vlan brief</code>, <code>show interfaces trunk</code>, <code>show mac address-table</code>, <code>show spanning-tree</code>, <code>show port-security</code>"],["<b>3 Network</b>","IP/mask/gateway sahi? Route hai? ACL? NAT? OSPF neighbor?","<code>ping</code>, <code>traceroute</code>, <code>show ip route</code>, <code>show ip ospf neighbor</code>, <code>show access-lists</code>"],["<b>4+ Upper</b>","Port blocked? DNS? Service chal rahi?","<code>nslookup</code>, <code>telnet X 80</code>"]])+`<h4>Common problems → likely reason</h4>`+tbl([["Symptom","Reason"],["Interface administratively down","<code>no shutdown</code> bhool gaye"],["up/down","Encapsulation/clock/duplex/keepalive mismatch"],["Same VLAN ping nahi","Galat VLAN, trunk allowed list, subnet galat"],["Alag VLAN ping nahi","Gateway galat, ROAS/SVI nahi, <code>ip routing</code> nahi"],["Ping ek taraf se chalta, dusri se nahi","Return route nahi, ACL ek taraf"],["OSPF neighbor INIT/EXSTART","Timer/area/ACL/MTU mismatch"],["Internet nahi par LAN chal raha","Default route nahi, NAT galat, DNS galat"],["IP 169.254.x.x mila","DHCP server nahi pahunch raha"],["Port err-disabled","Port security violation / BPDU guard"],["Network slow + switch LED fast blink","Loop / broadcast storm (STP)"]])],
 
-["Exam Day Tips aur Common Traps",`<h4>Exam se pehle</h4><ul><li>Subnetting 30 second mein, ACL wildcard, OSPF show commands, VLAN/trunk config ratt lo.</li><li>Roz ek lab bina dekhe karo. Mock tests (Boson, Pearson, official Cisco Press guide, Jeremy's IT Lab on YouTube free).</li><li>Weak topics ki list banao aur dobara padho.</li></ul><h4>Exam mein</h4><ul><li><b>Time</b>: ~1 minute per question. Simulation par zyada time lagta hai, pehle simple wale karo.</li><li>Question dhyaan se padho: "NOT", "EXCEPT", "BEST" par dhyaan.</li><li>Diagram mein har link ka IP/VLAN dekho, kuch bhi assume mat karo.</li><li>MCQ mein eliminate karo: 2 galat answers pehle hata do.</li><li>Sim mein <code>?</code>, Tab, <code>show</code> commands use kar sakte ho. Config ke baad verify karo. Save mat bhoolo (<code>write memory</code> agar sim mein bola ho).</li></ul><h4>Common traps</h4><ul><li><b>Interface ko no shutdown</b> (router).</li><li><b>Wildcard</b> vs <b>subnet mask</b> mix karna.</li><li>ACL ka <b>implicit deny</b>, standard destination ke paas, extended source ke paas.</li><li>OSPF <b>network</b> command mein galat wildcard.</li><li>Trunk par native VLAN mismatch, allowed list mein VLAN missing.</li><li>PAgP aur LACP mode names mix karna.</li><li>AD value yaad na hona (Static 1, eBGP 20, EIGRP 90, OSPF 110, RIP 120).</li><li>2.4 GHz channels 1, 6, 11.</li><li>Port numbers (SSH 22, Telnet 23, DNS 53, DHCP 67/68, HTTPS 443, SNMP 161/162).</li></ul><div class="exam"><b>Last 3 din:</b> Naye topics mat seekho. Cheat sheet padho, ek full mock exam do, achhi neend lo. All the best! 🌿</div>`]
+["Exam Day Tips aur Common Traps",`<h4>Exam se pehle</h4><ul><li>Subnetting 30 second mein, ACL wildcard, OSPF show commands, VLAN/trunk config ratt lo.</li><li>Roz ek lab bina dekhe karo. Mock tests (Boson, Pearson, official Cisco Press guide, Jeremy's IT Lab on YouTube free).</li><li>Weak topics ki list banao aur dobara padho.</li></ul><h4>Exam mein</h4><ul><li><b>Time</b>: ~1 minute per question. Simulation par zyada time lagta hai, pehle simple wale karo.</li><li>Question dhyaan se padho: "NOT", "EXCEPT", "BEST" par dhyaan.</li><li>Diagram mein har link ka IP/VLAN dekho, kuch bhi assume mat karo.</li><li>MCQ mein eliminate karo: 2 galat answers pehle hata do.</li><li>Sim mein <code>?</code>, Tab, <code>show</code> commands use kar sakte ho. Config ke baad verify karo. Save mat bhoolo (<code>write memory</code> agar sim mein bola ho).</li></ul><h4>Common traps</h4><ul><li><b>Interface ko no shutdown</b> (router).</li><li><b>Wildcard</b> vs <b>subnet mask</b> mix karna.</li><li>ACL ka <b>implicit deny</b>, standard destination ke paas, extended source ke paas.</li><li>OSPF <b>network</b> command mein galat wildcard.</li><li>Trunk par native VLAN mismatch, allowed list mein VLAN missing.</li><li>PAgP aur LACP mode names mix karna.</li><li>AD value yaad na hona (Static 1, eBGP 20, EIGRP 90, OSPF 110, RIP 120).</li><li>2.4 GHz channels 1, 6, 11.</li><li>Port numbers (SSH 22, Telnet 23, DNS 53, DHCP 67/68, HTTPS 443, SNMP 161/162).</li></ul><div class="exam"><b>Last 3 din:</b> Naye topics mat seekho. Cheat sheet padho, ek full mock exam do, achhi neend lo. All the best! 🍀</div>`]
 ]]);
 
 QZ.push(["Module 0 & 1: Fundamentals",[
@@ -958,22 +998,251 @@ QZ.push(["Module 5 & 6: Security aur Automation",[
 ["Ansible, Puppet, Chef: agent aur method?","Ansible agentless push (SSH, YAML). Puppet/Chef agent-based pull."],
 ["JSON mein { } aur [ ] kya?","{ } = object (key:value), [ ] = array (list)."]
 ]]);
-const nav=document.getElementById('nav'),app=document.getElementById('app');
-const C=['#7a9e6b','#2f7d5b','#3f8f9b','#c9704a','#b88a3e','#8a6fa8','#5b7a99','#a0713f'],IC=['🌱','🧭','🔌','🌐','🧮','🛡️','🤖','📋'];
-let n='',h='';
-M.forEach((m,i)=>{n+=`<h4>${IC[i%8]} ${m[0]}</h4>`;h+=`<h2 class="mod" id="m${i}" style="--mc:${C[i%8]}">${IC[i%8]} ${m[0]}</h2>`;m[1].forEach((t,j)=>{const id=`t${i}_${j}`;n+=`<a href="#${id}" data-id="${id}">${t[0]}</a>`;h+=`<section class="card topic" id="${id}" style="--mc:${C[i%8]}"><h3>${t[0]}</h3>${t[1]}</section>`})});
+const nav=document.getElementById('nav'),app=document.getElementById('app'),homeEl=document.getElementById('home'),srEl=document.getElementById('searchResults'),ovEl=document.getElementById('navOverlay');
+const C=['#3b82f6','#2563eb','#0ea5e9','#6366f1','#0284c7','#8b5cf6','#38bdf8','#1d4ed8'],IC=['🍀','🧭','🔌','🌐','🧮','🛡️','🤖','📋'];
+const SVG_ICONS={
+  router:`<svg viewBox="0 0 80 56" width="76" height="54"><ellipse cx="40" cy="16" rx="28" ry="10" fill="color-mix(in srgb,var(--ac) 25%,var(--card))" stroke="var(--ac)" stroke-width="2"/><path d="M12 16v22c0 5.5 12.5 10 28 10s28-4.5 28-10V16" fill="color-mix(in srgb,var(--ac) 16%,var(--card))" stroke="var(--ac)" stroke-width="2"/><path d="M26 16l10-4m0 0l-3 3m3-3l-4-2M54 16l-10 4m0 0l3-3m-3 3l4 2M32 12l16 8M48 12l-16 8" stroke="var(--tx)" stroke-width="1.6" stroke-linecap="round"/></svg>`,
+  sw:`<svg viewBox="0 0 80 56" width="76" height="54"><rect x="8" y="14" width="64" height="28" rx="5" fill="color-mix(in srgb,var(--ac) 18%,var(--card))" stroke="var(--ac)" stroke-width="2"/><path d="M18 22h18m0 0l-4-3m4 3l-4 3M62 22H44m0 0l4-3m-4 3l4 3" stroke="var(--tx)" stroke-width="1.6" stroke-linecap="round"/><g fill="var(--ac2)"><rect x="14" y="31" width="6" height="6" rx="1"/><rect x="23" y="31" width="6" height="6" rx="1"/><rect x="32" y="31" width="6" height="6" rx="1"/><rect x="41" y="31" width="6" height="6" rx="1"/><rect x="50" y="31" width="6" height="6" rx="1"/><rect x="59" y="31" width="6" height="6" rx="1"/></g></svg>`,
+  l3sw:`<svg viewBox="0 0 80 56" width="76" height="54"><rect x="8" y="12" width="64" height="32" rx="6" fill="color-mix(in srgb,var(--ac2) 18%,var(--card))" stroke="var(--ac2)" stroke-width="2"/><circle cx="40" cy="28" r="10" fill="none" stroke="var(--ac)" stroke-width="1.8"/><path d="M22 28h36M40 16v24" stroke="var(--tx)" stroke-width="1.6" stroke-linecap="round"/></svg>`,
+  fw:`<svg viewBox="0 0 80 56" width="76" height="54"><rect x="12" y="14" width="56" height="30" rx="4" fill="color-mix(in srgb,#ef4444 16%,var(--card))" stroke="#ef4444" stroke-width="2"/><path d="M12 24h56M12 34h56M28 14v10M48 14v10M38 24v10M24 34v10M52 34v10" stroke="#ef4444" stroke-width="1.5"/><path d="M40 7c4 4 4 9 0 12-4-3-4-8 0-12z" fill="#f97316"/></svg>`,
+  ap:`<svg viewBox="0 0 80 56" width="76" height="54"><rect x="20" y="30" width="40" height="14" rx="7" fill="color-mix(in srgb,var(--ac) 20%,var(--card))" stroke="var(--ac)" stroke-width="2"/><circle cx="40" cy="37" r="2.5" fill="var(--ac2)"/><path d="M28 24a17 17 0 0 1 24 0M21 18a27 27 0 0 1 38 0" fill="none" stroke="var(--ac2)" stroke-width="2" stroke-linecap="round"/></svg>`,
+  modem:`<svg viewBox="0 0 80 56" width="76" height="54"><path d="M24 36h34a10 10 0 0 0 2-19.8A14 14 0 0 0 33 13a11 11 0 0 0-9 23z" fill="color-mix(in srgb,var(--ac) 16%,var(--card))" stroke="var(--ac)" stroke-width="2"/><circle cx="32" cy="28" r="2" fill="var(--ac2)"/><circle cx="40" cy="28" r="2" fill="var(--ac2)"/><circle cx="48" cy="28" r="2" fill="var(--ac2)"/></svg>`
+};
+const HW_GALLERY=`<div class="fig-box"><div class="fig-grid">
+  <div class="fig-item">${SVG_ICONS.router}<b>Router (L3)</b><span>IP dekh ke alag networks jode</span></div>
+  <div class="fig-item">${SVG_ICONS.sw}<b>Switch (L2)</b><span>MAC dekh ke same LAN jode</span></div>
+  <div class="fig-item">${SVG_ICONS.l3sw}<b>L3 Switch</b><span>Switch + SVI routing ASIC par</span></div>
+  <div class="fig-item">${SVG_ICONS.fw}<b>Firewall</b><span>Security rules, allow / deny</span></div>
+  <div class="fig-item">${SVG_ICONS.ap}<b>Access Point</b><span>Wired LAN ko Wi-Fi banaye</span></div>
+  <div class="fig-item">${SVG_ICONS.modem}<b>ISP / Cloud</b><span>WAN &amp; Internet connectivity</span></div>
+</div><div class="fig-cap">Cisco / Network Hardware Icons — Har device ka visual symbol aur role</div></div>`;
+
+const IMG_CARD=(src,cap)=>`<div class="fig-box"><img class="topic-img" src="${src}" alt="${cap}"><div class="fig-cap">${cap}</div></div>`;
+const FIGS=[
+  ["Network Kya Hota Hai?",IMG_CARD("images/network-devices.jpg","Core Networking Devices — Router, Switch, Firewall, Access Point, Server & Laptop")],
+  ["Devices Simple Bhasha Mein",IMG_CARD("images/network-devices.jpg","Core Networking Devices — Router, Switch, Firewall, Access Point, Server & Laptop")+HW_GALLERY],
+  ["Network Components:",IMG_CARD("images/network-devices.jpg","Core Networking Devices — Router, Switch, Firewall, Access Point, Server & Laptop")+HW_GALLERY],
+  ["OSI Model (7 Layers)",IMG_CARD("images/osi-tcpip.jpg","OSI 7-Layer Model vs TCP/IP 4-Layer Model & PDUs")],
+  ["TCP/IP Model",IMG_CARD("images/osi-tcpip.jpg","OSI 7-Layer Model vs TCP/IP 4-Layer Model & PDUs")],
+  ["Collision Domain vs Broadcast Domain",`<div class="fig-box"><div class="sc"><svg viewBox="0 0 580 125" width="580">
+    <rect x="10" y="12" width="170" height="98" rx="10" class="box"/><text x="95" y="34" text-anchor="middle" font-weight="700">Hub (L1)</text>
+    <text x="95" y="58" text-anchor="middle">1 Collision Domain</text><text x="95" y="78" text-anchor="middle">1 Broadcast Domain</text><text x="95" y="98" text-anchor="middle" fill="#ef4444">Collisions possible!</text>
+    <rect x="205" y="12" width="170" height="98" rx="10" class="box"/><text x="290" y="34" text-anchor="middle" font-weight="700">Switch (L2)</text>
+    <text x="290" y="58" text-anchor="middle">Har port = Alag Collision</text><text x="290" y="78" text-anchor="middle">1 Broadcast (per VLAN)</text><text x="290" y="98" text-anchor="middle" fill="var(--ac2)">Full-duplex = No collision</text>
+    <rect x="400" y="12" width="170" height="98" rx="10" class="box"/><text x="485" y="34" text-anchor="middle" font-weight="700">Router (L3)</text>
+    <text x="485" y="58" text-anchor="middle">Har port = Alag Collision</text><text x="485" y="78" text-anchor="middle">Har port = Alag Broadcast</text><text x="485" y="98" text-anchor="middle" fill="var(--ac)">Broadcasts ko rokta hai</text>
+  </svg></div><div class="fig-cap">Collision Domain vs Broadcast Domain — Hub, Switch aur Router</div></div>`],
+  ["Physical Layer: Cables",`<div class="fig-box"><div class="sc"><svg viewBox="0 0 580 120" width="580">
+    <rect x="10" y="12" width="175" height="94" rx="10" class="box"/>
+    <line x1="28" y1="42" x2="165" y2="42" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
+    <text x="97" y="29" text-anchor="middle" font-weight="700">UTP Copper (RJ-45)</text>
+    <text x="97" y="66" text-anchor="middle">Max 100m | Electrical</text><text x="97" y="84" text-anchor="middle">Cat5e / Cat6 / Cat6a</text>
+    <rect x="202" y="12" width="175" height="94" rx="10" class="box"/>
+    <line x1="220" y1="42" x2="358" y2="42" stroke="#eab308" stroke-width="3" stroke-linecap="round"/>
+    <text x="290" y="29" text-anchor="middle" font-weight="700">Single-Mode Fiber (SMF)</text>
+    <text x="290" y="66" text-anchor="middle">9 µm core | Laser</text><text x="290" y="84" text-anchor="middle">10–100+ km (WAN)</text>
+    <rect x="395" y="12" width="175" height="94" rx="10" class="box"/>
+    <line x1="413" y1="42" x2="551" y2="42" stroke="#38bdf8" stroke-width="6" stroke-linecap="round"/>
+    <text x="482" y="29" text-anchor="middle" font-weight="700">Multi-Mode Fiber (MMF)</text>
+    <text x="482" y="66" text-anchor="middle">50/62.5 µm | LED</text><text x="482" y="84" text-anchor="middle">~550m (LAN/DC)</text>
+  </svg></div><div class="fig-cap">Copper vs Fiber Optic Cables — Core size, light source aur distance</div></div>`],
+  ["IPv4 Addressing: Basics Se",`<div class="fig-box"><div class="sc"><svg viewBox="0 0 560 95" width="560">
+    <rect x="20" y="18" width="370" height="38" rx="8" fill="color-mix(in srgb,var(--ac) 24%,var(--card))" stroke="var(--ac)" stroke-width="2"/>
+    <rect x="395" y="18" width="145" height="38" rx="8" fill="color-mix(in srgb,var(--ac2) 24%,var(--card))" stroke="var(--ac2)" stroke-width="2"/>
+    <text x="205" y="42" text-anchor="middle" font-weight="700">192 . 168 . 1  (Network = 24 bits)</text>
+    <text x="467" y="42" text-anchor="middle" font-weight="700">. 10 (Host = 8)</text>
+    <text x="280" y="78" text-anchor="middle">Subnet Mask: 255.255.255.0 (/24) → 1s = Network, 0s = Host</text>
+  </svg></div><div class="fig-cap">IPv4 32-bit Structure — Network Portion vs Host Portion</div></div>`],
+  ["VLAN: Poori Kahani",IMG_CARD("images/vlan-stp.jpg","VLAN Segmentation, 802.1Q Trunking & STP Loop Prevention")+`<div class="fig-box"><div class="sc"><svg viewBox="0 0 560 135" width="560">
+    <rect x="20" y="14" width="110" height="38" rx="8" class="box"/><text x="75" y="37" text-anchor="middle">PC1 (VLAN 10)</text>
+    <rect x="20" y="82" width="110" height="38" rx="8" class="box"/><text x="75" y="105" text-anchor="middle">PC2 (VLAN 20)</text>
+    <rect x="210" y="38" width="130" height="58" rx="10" class="box"/><text x="275" y="64" text-anchor="middle" font-weight="700">Switch</text><text x="275" y="82" text-anchor="middle">2 Broadcast Domains</text>
+    <rect x="430" y="14" width="110" height="38" rx="8" class="box"/><text x="485" y="37" text-anchor="middle">PC3 (VLAN 10)</text>
+    <rect x="430" y="82" width="110" height="38" rx="8" class="box"/><text x="485" y="105" text-anchor="middle">PC4 (VLAN 20)</text>
+    <line x1="130" y1="33" x2="210" y2="55" stroke="var(--ac)" stroke-width="2"/><line x1="340" y1="55" x2="430" y2="33" stroke="var(--ac)" stroke-width="2"/>
+    <line x1="130" y1="101" x2="210" y2="80" stroke="var(--ac2)" stroke-width="2" stroke-dasharray="5 3"/><line x1="340" y1="80" x2="430" y2="101" stroke="var(--ac2)" stroke-width="2" stroke-dasharray="5 3"/>
+  </svg></div><div class="fig-cap">Ek hi Switch par VLAN 10 (Sales) aur VLAN 20 (HR) logically alag</div></div>`],
+  ["Trunking, 802.1Q",IMG_CARD("images/vlan-stp.jpg","VLAN Segmentation, 802.1Q Trunking & STP Loop Prevention")+`<div class="fig-box"><div class="sc"><svg viewBox="0 0 560 110" width="560">
+    <rect x="20" y="30" width="100" height="44" rx="8" class="box"/><text x="70" y="56" text-anchor="middle" font-weight="700">SW1</text>
+    <rect x="440" y="30" width="100" height="44" rx="8" class="box"/><text x="490" y="56" text-anchor="middle" font-weight="700">SW2</text>
+    <line x1="120" y1="52" x2="440" y2="52" stroke="var(--ac)" stroke-width="4"/>
+    <rect x="175" y="20" width="90" height="24" rx="5" fill="var(--ac)"/><text x="220" y="36" text-anchor="middle" fill="#fff">802.1Q: V10</text>
+    <rect x="295" y="20" width="90" height="24" rx="5" fill="var(--ac2)"/><text x="340" y="36" text-anchor="middle" fill="#fff">802.1Q: V20</text>
+    <text x="280" y="88" text-anchor="middle">Trunk Link: Ek cable par multiple VLANs (4-byte 802.1Q Tag)</text>
+  </svg></div><div class="fig-cap">802.1Q Trunking — Har frame par VLAN ID tag lagta hai (Native VLAN untagged)</div></div>`],
+  ["STP: Spanning Tree",IMG_CARD("images/vlan-stp.jpg","VLAN Segmentation, 802.1Q Trunking & STP Loop Prevention")+`<div class="fig-box"><div class="sc"><svg viewBox="0 0 560 155" width="560">
+    <rect x="215" y="10" width="130" height="38" rx="8" class="box"/><text x="280" y="33" text-anchor="middle" font-weight="700">👑 SW1 (Root)</text>
+    <rect x="55" y="102" width="120" height="38" rx="8" class="box"/><text x="115" y="125" text-anchor="middle" font-weight="700">SW2</text>
+    <rect x="385" y="102" width="120" height="38" rx="8" class="box"/><text x="445" y="125" text-anchor="middle" font-weight="700">SW3</text>
+    <line x1="235" y1="48" x2="125" y2="102" stroke="var(--ac)" stroke-width="2.2"/>
+    <line x1="325" y1="48" x2="435" y2="102" stroke="var(--ac)" stroke-width="2.2"/>
+    <line x1="175" y1="121" x2="385" y2="121" stroke="#ef4444" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="160" y="74">DP → RP</text><text x="360" y="74">DP → RP</text>
+    <text x="280" y="115" text-anchor="middle" fill="#ef4444" font-weight="700">✕ Blocked (Alternate) — No Loop!</text>
+  </svg></div><div class="fig-cap">STP Loop Prevention — Redundant link ko block karke loop rokta hai</div></div>`],
+  ["EtherChannel:",`<div class="fig-box"><div class="sc"><svg viewBox="0 0 560 100" width="560">
+    <rect x="30" y="24" width="110" height="50" rx="8" class="box"/><text x="85" y="53" text-anchor="middle" font-weight="700">SW1</text>
+    <rect x="420" y="24" width="110" height="50" rx="8" class="box"/><text x="475" y="53" text-anchor="middle" font-weight="700">SW2</text>
+    <line x1="140" y1="36" x2="420" y2="36" stroke="var(--ac)" stroke-width="2"/>
+    <line x1="140" y1="50" x2="420" y2="50" stroke="var(--ac)" stroke-width="2"/>
+    <line x1="140" y1="64" x2="420" y2="64" stroke="var(--ac)" stroke-width="2"/>
+    <ellipse cx="280" cy="50" rx="48" ry="24" fill="none" stroke="var(--ac2)" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="280" y="92" text-anchor="middle">Po1 = 3 physical links combined → Zyada bandwidth + STP ek link maanta hai</text>
+  </svg></div><div class="fig-cap">EtherChannel (LACP / PAgP) — Multiple links ko ek logical Port-Channel banana</div></div>`],
+  ["Wireless Fundamentals",`<div class="fig-box"><div class="sc"><svg viewBox="0 0 560 115" width="560">
+    <path d="M40 90 Q105 10 170 90" fill="color-mix(in srgb,var(--ac) 20%,transparent)" stroke="var(--ac)" stroke-width="2.5"/>
+    <path d="M205 90 Q270 10 335 90" fill="color-mix(in srgb,var(--ac2) 20%,transparent)" stroke="var(--ac2)" stroke-width="2.5"/>
+    <path d="M370 90 Q435 10 500 90" fill="color-mix(in srgb,var(--ac) 20%,transparent)" stroke="var(--ac)" stroke-width="2.5"/>
+    <text x="105" y="106" text-anchor="middle" font-weight="700">Channel 1</text>
+    <text x="270" y="106" text-anchor="middle" font-weight="700">Channel 6</text>
+    <text x="435" y="106" text-anchor="middle" font-weight="700">Channel 11</text>
+  </svg></div><div class="fig-cap">2.4 GHz Non-Overlapping Channels (1, 6, 11) — Interference se bachne ke liye</div></div>`],
+  ["OSPF: Concepts",IMG_CARD("images/routing-nat.jpg","OSPF Area 0 Multi-Router Mesh & NAT/PAT Translation")+`<div class="fig-box"><div class="sc"><svg viewBox="0 0 560 140" width="560">
+    <rect x="220" y="12" width="120" height="36" rx="8" class="box"/><text x="280" y="34" text-anchor="middle" font-weight="700">R1 (DR)</text>
+    <rect x="40" y="88" width="120" height="36" rx="8" class="box"/><text x="100" y="110" text-anchor="middle" font-weight="700">R2 (BDR)</text>
+    <rect x="400" y="88" width="120" height="36" rx="8" class="box"/><text x="460" y="110" text-anchor="middle" font-weight="700">R3 (DROTHER)</text>
+    <line x1="230" y1="48" x2="120" y2="88" stroke="var(--ac)" stroke-width="2"/>
+    <line x1="330" y1="48" x2="440" y2="88" stroke="var(--ac)" stroke-width="2"/>
+    <line x1="160" y1="106" x2="400" y2="106" stroke="var(--ac2)" stroke-width="2"/>
+    <text x="280" y="86" text-anchor="middle" font-weight="700">Area 0 (Backbone)</text>
+  </svg></div><div class="fig-cap">OSPF Area 0 — Hello 10s / Dead 40s, DR/BDR election multi-access par</div></div>`],
+  ["FHRP: HSRP",`<div class="fig-box"><div class="sc"><svg viewBox="0 0 560 130" width="560">
+    <rect x="20" y="45" width="90" height="36" rx="8" class="box"/><text x="65" y="67" text-anchor="middle">PC (.10)</text>
+    <rect x="155" y="42" width="105" height="42" rx="8" fill="color-mix(in srgb,var(--ac2) 18%,var(--card))" stroke="var(--ac2)" stroke-width="2"/><text x="207" y="60" text-anchor="middle" font-weight="700">Virtual GW</text><text x="207" y="76" text-anchor="middle">.254 (VIP)</text>
+    <rect x="315" y="14" width="120" height="36" rx="8" class="box"/><text x="375" y="36" text-anchor="middle" font-weight="700">R1 (Active .2)</text>
+    <rect x="315" y="80" width="120" height="36" rx="8" class="box"/><text x="375" y="102" text-anchor="middle">R2 (Standby .3)</text>
+    <rect x="470" y="45" width="75" height="36" rx="8" class="box"/><text x="507" y="67" text-anchor="middle">ISP</text>
+    <line x1="110" y1="63" x2="155" y2="63" stroke="var(--ac)" stroke-width="2"/>
+    <line x1="260" y1="55" x2="315" y2="32" stroke="var(--ac)" stroke-width="2"/>
+    <line x1="260" y1="72" x2="315" y2="98" stroke="var(--mu)" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <line x1="435" y1="32" x2="470" y2="58" stroke="var(--ac)" stroke-width="2"/>
+    <line x1="435" y1="98" x2="470" y2="68" stroke="var(--mu)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  </svg></div><div class="fig-cap">HSRP Virtual Gateway — R1 fail hone par R2 turant .254 take-over karta hai</div></div>`],
+  ["NAT aur PAT",IMG_CARD("images/routing-nat.jpg","OSPF Area 0 Multi-Router Mesh & NAT/PAT Translation")+`<div class="fig-box"><div class="sc"><svg viewBox="0 0 560 110" width="560">
+    <rect x="15" y="15" width="125" height="32" rx="6" class="box"/><text x="77" y="35" text-anchor="middle">192.168.1.10</text>
+    <rect x="15" y="62" width="125" height="32" rx="6" class="box"/><text x="77" y="82" text-anchor="middle">192.168.1.11</text>
+    <rect x="200" y="28" width="150" height="54" rx="10" class="box"/><text x="275" y="51" text-anchor="middle" font-weight="700">NAT/PAT Router</text><text x="275" y="69" text-anchor="middle">203.0.113.5 :port</text>
+    <rect x="420" y="36" width="120" height="38" rx="8" class="box"/><text x="480" y="59" text-anchor="middle" font-weight="700">Internet 8.8.8.8</text>
+    <line x1="140" y1="31" x2="200" y2="48" stroke="var(--ac)" stroke-width="2"/>
+    <line x1="140" y1="78" x2="200" y2="62" stroke="var(--ac)" stroke-width="2"/>
+    <line x1="350" y1="55" x2="420" y2="55" stroke="var(--ac2)" stroke-width="2.5"/>
+  </svg></div><div class="fig-cap">PAT (NAT Overload) — Kai Private IPs ek Public IP + alag Ports se bahar jaate hain</div></div>`],
+  ["Layer 2 Security:",`<div class="fig-box"><div class="sc"><svg viewBox="0 0 560 110" width="560">
+    <rect x="20" y="34" width="125" height="40" rx="8" class="box"/><text x="82" y="58" text-anchor="middle">Rogue DHCP ❌</text>
+    <rect x="210" y="28" width="140" height="52" rx="10" class="box"/><text x="280" y="50" text-anchor="middle" font-weight="700">Switch</text><text x="280" y="68" text-anchor="middle">Snooping + DAI</text>
+    <rect x="415" y="34" width="125" height="40" rx="8" class="box"/><text x="477" y="58" text-anchor="middle">Real DHCP ✓</text>
+    <line x1="145" y1="54" x2="210" y2="54" stroke="#ef4444" stroke-width="2" stroke-dasharray="4 3"/>
+    <line x1="350" y1="54" x2="415" y2="54" stroke="var(--ac)" stroke-width="2.5"/>
+    <text x="177" y="42" text-anchor="middle" fill="#ef4444">Untrusted</text>
+    <text x="382" y="42" text-anchor="middle" fill="var(--ac2)">Trusted</text>
+  </svg></div><div class="fig-cap">DHCP Snooping &amp; DAI — Untrusted port se fake DHCP Offer / ARP drop</div></div>`],
+  ["VPN aur IPsec",`<div class="fig-box"><div class="sc"><svg viewBox="0 0 560 105" width="560">
+    <rect x="15" y="32" width="110" height="40" rx="8" class="box"/><text x="70" y="56" text-anchor="middle" font-weight="700">HQ Router</text>
+    <rect x="180" y="22" width="200" height="60" rx="30" fill="color-mix(in srgb,var(--ac) 16%,var(--card))" stroke="var(--ac2)" stroke-width="2" stroke-dasharray="5 3"/><text x="280" y="48" text-anchor="middle" font-weight="700">🔒 IPsec Encrypted Tunnel</text><text x="280" y="66" text-anchor="middle">ESP + IKEv2 (Internet)</text>
+    <rect x="435" y="32" width="110" height="40" rx="8" class="box"/><text x="490" y="56" text-anchor="middle" font-weight="700">Branch Router</text>
+    <line x1="125" y1="52" x2="180" y2="52" stroke="var(--ac)" stroke-width="2"/>
+    <line x1="380" y1="52" x2="435" y2="52" stroke="var(--ac)" stroke-width="2"/>
+  </svg></div><div class="fig-cap">Site-to-Site IPsec VPN — Public Internet ke upar encrypted tunnel</div></div>`]
+];
+function getFig(title,id){
+  const f=FIGS.find(x=>title.includes(x[0]));
+  if(f)return f[1];
+  const tl=title.toLowerCase();
+  if(tl.includes('vlan')||tl.includes('stp')||tl.includes('etherchannel')||tl.includes('trunk')||tl.includes('roas')||tl.includes('svi'))
+    return IMG_CARD("images/vlan-stp.jpg","Switching, VLANs, 802.1Q Trunking & STP Loop Prevention");
+  if(tl.includes('ospf')||tl.includes('route')||tl.includes('routing')||tl.includes('nat')||tl.includes('dhcp')||tl.includes('dns')||tl.includes('ipv6')||tl.includes('hsrp'))
+    return IMG_CARD("images/routing-nat.jpg","Routing, OSPF Area 0 & NAT/PAT Translation");
+  if(tl.includes('osi')||tl.includes('tcp')||tl.includes('mac')||tl.includes('ethernet')||tl.includes('icmp')||tl.includes('packet')||tl.includes('subnet')||tl.includes('vlsm')||tl.includes('binary'))
+    return IMG_CARD("images/osi-tcpip.jpg","OSI 7-Layer vs TCP/IP Model, Packets & Addressing");
+  if(id.startsWith('t2_'))return IMG_CARD("images/vlan-stp.jpg","Network Access — VLANs, Trunking & STP");
+  if(id.startsWith('t3_')||id.startsWith('t4_'))return IMG_CARD("images/routing-nat.jpg","IP Connectivity & Services — Routing, OSPF & NAT");
+  if(id.startsWith('t1_'))return IMG_CARD("images/osi-tcpip.jpg","Network Fundamentals — OSI & TCP/IP Architecture");
+  return IMG_CARD("images/network-devices.jpg","Core Networking Devices — Router, Switch, Firewall, AP, Server & Laptop");
+}
+let n=`<a href="#home" data-id="home">🏠 Home / Overview</a>`,h='';
+M.forEach((m,i)=>{const modLabel=`${IC[i%8]} ${m[0]}`;n+=`<h4>${modLabel}</h4>`;m[1].forEach((t,j)=>{const id=`t${i}_${j}`;n+=`<a href="#${id}" data-id="${id}">${t[0]}</a>`;h+=`<section class="card topic hide" id="${id}" data-mod="${modLabel.replace(/"/g,'&quot;')}" data-title="${t[0].replace(/"/g,'&quot;')}" style="--mc:${C[i%8]}"><div class="mod-crumb">${modLabel}</div><h3>${t[0]}</h3>${getFig(t[0],id)}${t[1]}</section>`})});
 n+='<h4>🧪 Labs (Packet Tracer / GNS3)</h4>';
-h+=`<h2 class="mod" id="labs" style="--mc:#2f7d5b">🧪 Labs: Basic Se Advance</h2><div class="card"><b>Pehle setup:</b> Packet Tracer kholo → devices drag karo → cable se jodo → device par click → CLI tab → commands type karo. Hamesha <code>write memory</code> se save karo. <b>Copy-paste kam, khud type zyada.</b> Har lab ke baad ek galti daal ke troubleshoot karo.</div>`;
-L.forEach((l,i)=>{const id='l'+i;n+=`<a href="#${id}" data-id="${id}">${l[0]}</a>`;h+=`<details class="card lab topic" id="${id}"><summary>${l[0]}<span class="lvl">${l[1]}</span></summary>${l[2]}</details>`});
+L.forEach((l,i)=>{const id='l'+i,modLabel='🧪 Labs (Packet Tracer / GNS3)';n+=`<a href="#${id}" data-id="${id}">${l[0]}</a>`;h+=`<section class="card topic hide" id="${id}" data-mod="${modLabel}" data-title="${l[0].replace(/"/g,'&quot;')}" style="--mc:#2563eb"><div class="mod-crumb">${modLabel}</div><h3>${l[0]}<span class="lvl">${l[1]}</span></h3>${getFig(l[0],id)}${LT}${l[2]}</section>`});
 n+='<h4>❓ Practice Q&amp;A</h4>';
-h+=`<h2 class="mod" id="qa" style="--mc:#c9704a">❓ Practice Q&amp;A (Pehle Khud Socho, Phir Answer Kholo)</h2>`;
-QZ.forEach((q,i)=>{const id='q'+i;n+=`<a href="#${id}" data-id="${id}">${q[0]}</a>`;h+=`<section class="card topic" id="${id}" style="--mc:#c9704a"><h3>${q[0]}</h3>${q[1].map(x=>`<details class="qa"><summary>${x[0]}</summary><div>${x[1]}</div></details>`).join('')}</section>`});
-h+=`<div class="card"><h3>🌿 Aage Ka Plan</h3><ul><li>Jo topics samajh nahi aaye unhe is guide mein search karke dobara padho.</li><li>Packet Tracer mein labs 1 se 20 bina dekhe karo.</li><li>Official Cisco exam topics page aur Cisco Press Official Cert Guide ko reference ke taur par rakho.</li><li>Mock exam do, jo galat hua uska topic dobara padho.</li></ul></div>`;
+QZ.forEach((q,i)=>{const id='q'+i,modLabel='❓ Practice Q&amp;A';n+=`<a href="#${id}" data-id="${id}">${q[0]}</a>`;h+=`<section class="card topic hide" id="${id}" data-mod="${modLabel}" data-title="${q[0].replace(/"/g,'&quot;')}" style="--mc:#c9704a"><div class="mod-crumb">${modLabel}</div><h3>${q[0]}</h3>${q[1].map(x=>`<details class="qa"><summary>${x[0]}</summary><div>${x[1]}</div></details>`).join('')}</section>`});
 nav.innerHTML=n;app.innerHTML=h;
 let dn={};try{dn=JSON.parse(localStorage.getItem('ccnaDone2')||'{}')}catch(e){}
 const tp=[...document.querySelectorAll('.topic')];
+let activeId='home';
+function closeNav(){nav.classList.remove('open');ovEl.classList.remove('open')}
+document.getElementById('menuBtn').onclick=()=>{nav.classList.toggle('open');ovEl.classList.toggle('open')};
+ovEl.onclick=closeNav;
 function upd(){const c=tp.filter(e=>dn[e.id]).length;document.getElementById('pc').textContent='✓ '+c+'/'+tp.length;document.getElementById('bar').style.width=(c/tp.length*100)+'%';document.querySelectorAll('nav a[data-id]').forEach(a=>a.classList.toggle('dn2',!!dn[a.dataset.id]))}
-tp.forEach(e=>{const b=document.createElement('button');b.className='dn';b.textContent='✓ Padh liya';if(dn[e.id])e.classList.add('ok');b.onclick=ev=>{ev.preventDefault();ev.stopPropagation();dn[e.id]=!dn[e.id];e.classList.toggle('ok',dn[e.id]);try{localStorage.setItem('ccnaDone2',JSON.stringify(dn))}catch(x){}upd()};e.appendChild(b)});upd();
-document.getElementById('q').addEventListener('input',e=>{const v=e.target.value.toLowerCase();document.querySelectorAll('.topic').forEach(c=>c.classList.toggle('hide',!!v&&!c.textContent.toLowerCase().includes(v)));document.querySelectorAll('nav a[data-id]').forEach(a=>{const t=document.getElementById(a.dataset.id);a.classList.toggle('hide',!!t&&t.classList.contains('hide'))})});
-document.getElementById('th').onclick=()=>{const r=document.documentElement,d=matchMedia('(prefers-color-scheme:dark)').matches;const cur=r.dataset.theme||(d?'dark':'light');r.dataset.theme=cur==='dark'?'light':'dark'};
+tp.forEach((e,idx)=>{
+  const b=document.createElement('button');b.className='dn';b.textContent=dn[e.id]?'✓ Padh liya':'✓ Mark as Read';
+  if(dn[e.id])e.classList.add('ok');
+  b.onclick=ev=>{ev.preventDefault();ev.stopPropagation();dn[e.id]=!dn[e.id];e.classList.toggle('ok',dn[e.id]);b.textContent=dn[e.id]?'✓ Padh liya':'✓ Mark as Read';try{localStorage.setItem('ccnaDone2',JSON.stringify(dn))}catch(x){}upd()};
+  e.appendChild(b);
+  const pg=document.createElement('div');pg.className='pager';
+  if(idx>0){const pb=document.createElement('button');pb.textContent='← '+tp[idx-1].dataset.title;pb.onclick=()=>openTopic(tp[idx-1].id);pg.appendChild(pb)}else{pg.appendChild(document.createElement('span'))}
+  if(idx<tp.length-1){const nb=document.createElement('button');nb.textContent=tp[idx+1].dataset.title+' →';nb.onclick=()=>openTopic(tp[idx+1].id);pg.appendChild(nb)}
+  e.appendChild(pg);
+});
+upd();
+document.querySelectorAll('pre').forEach(pre=>{
+  const w=document.createElement('div');w.className='pre-wrap';pre.parentNode.insertBefore(w,pre);w.appendChild(pre);
+  const cb=document.createElement('button');cb.className='copy-btn';cb.textContent='Copy';
+  cb.onclick=()=>{navigator.clipboard?.writeText(pre.textContent).then(()=>{cb.textContent='Copied!';setTimeout(()=>cb.textContent='Copy',1200)})};
+  w.appendChild(cb);
+});
+function openTopic(id,setHash=true){
+  const qEl=document.getElementById('q');
+  if(qEl.value){qEl.value='';filterNav('')}
+  srEl.classList.add('hide');
+  const target=id&&id!=='home'?document.getElementById(id):null;
+  tp.forEach(c=>c.classList.add('hide'));
+  if(target){
+    homeEl.classList.add('hide');
+    target.classList.remove('hide');
+    activeId=target.id;
+  }else{
+    homeEl.classList.remove('hide');
+    activeId='home';
+  }
+  document.querySelectorAll('nav a[data-id]').forEach(a=>a.classList.toggle('active',a.dataset.id===activeId));
+  if(setHash&&location.hash!=='#'+activeId)history.pushState(null,'','#'+activeId);
+  closeNav();
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function filterNav(v){
+  const links=[...document.querySelectorAll('nav a[data-id]')];
+  links.forEach(a=>{
+    if(a.dataset.id==='home')return;
+    const t=document.getElementById(a.dataset.id);
+    a.classList.toggle('hide',!!v&&!t.textContent.toLowerCase().includes(v));
+  });
+  [...nav.querySelectorAll('h4')].forEach(h4=>{
+    let el=h4.nextElementSibling,any=false;
+    while(el&&el.tagName!=='H4'){if(el.tagName==='A'&&!el.classList.contains('hide')){any=true;break}el=el.nextElementSibling}
+    h4.classList.toggle('hide',!!v&&!any);
+  });
+}
+nav.addEventListener('click',e=>{
+  const a=e.target.closest('a[data-id]');
+  if(!a)return;
+  e.preventDefault();
+  openTopic(a.dataset.id);
+});
+document.getElementById('homeBtn').onclick=e=>{e.preventDefault();openTopic('home')};
+document.getElementById('startBtn').onclick=()=>openTopic('t0_0');
+window.addEventListener('hashchange',()=>openTopic(location.hash.slice(1)||'home',false));
+document.getElementById('q').addEventListener('input',e=>{
+  const v=e.target.value.trim().toLowerCase();
+  filterNav(v);
+  if(!v){srEl.classList.add('hide');openTopic(activeId,false);return}
+  homeEl.classList.add('hide');tp.forEach(c=>c.classList.add('hide'));
+  const matches=tp.filter(c=>c.textContent.toLowerCase().includes(v));
+  srEl.innerHTML=`<div class="card"><h3>🔍 Search Results (${matches.length})</h3>${matches.length?'':'<p>Koi topic nahi mila. Kuch aur search karo.</p>'}</div>`+
+    matches.map(c=>`<div class="card sr-item" data-open="${c.id}"><div class="mod-crumb">${c.dataset.mod}</div><h3>${c.dataset.title}</h3></div>`).join('');
+  srEl.classList.remove('hide');
+});
+srEl.addEventListener('click',e=>{const it=e.target.closest('[data-open]');if(it)openTopic(it.dataset.open)});
+try{const st=localStorage.getItem('ccnaTheme');if(st)document.documentElement.dataset.theme=st}catch(e){}
+document.getElementById('th').onclick=()=>{const r=document.documentElement;const next=(r.dataset.theme||'dark')==='dark'?'light':'dark';r.dataset.theme=next;try{localStorage.setItem('ccnaTheme',next)}catch(e){}};
+openTopic(location.hash.slice(1)||'home',false);
 </script></body></html>
